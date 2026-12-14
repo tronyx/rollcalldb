@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { findDuplicates } from '../scripts/lib/duplicates.mjs';
 import { matchKey, ofdKeys } from '../scripts/lib/keys.mjs';
-import { loadUpstream } from '../scripts/lib/upstream.mjs';
+import { loadUpstream, parseSpoolmanDb } from '../scripts/lib/upstream.mjs';
 
 const fixturePath = (name) =>
 	new URL(`./fixtures/${name}`, import.meta.url).pathname.replace(/^\/(\w:)/, '$1');
@@ -117,8 +117,16 @@ test('the product line matches too', () => {
 	// OFD: Prusament, "Prusament PLA" -> product PLA; "PETG" product "Prusa Orange" has no line.
 	const json = addition({ brand: 'Esun', material: 'PLA', product: 'PLA+ Silk', color: 'Duo' });
 	assert.deepEqual(findDuplicates([file('p', json)], upstream), []);
-	const dup = addition({ brand: 'Esun', material: 'pla', product: 'PLA', color: 'Black' });
+	const dup = addition({ brand: 'Esun', material: 'PLA+', product: 'PLA+', color: 'Black' });
 	assert.equal(findDuplicates([file('p', dup)], upstream).length, 1);
+});
+
+test('a PLA is not a duplicate of a PLA+ in the same color', () => {
+	// OFD has eSUN "PLA+" Black with material PLA: the product name makes it a PLA+.
+	const plain = addition({ brand: 'eSUN', material: 'PLA', product: 'PLA-Silk', color: 'Black' });
+	assert.deepEqual(findDuplicates([file('p', plain)], upstream), []);
+	const plus = addition({ brand: 'eSUN', material: 'PLA', product: 'PLA Plus', color: 'Black' });
+	assert.equal(findDuplicates([file('p', plus)], upstream).length, 1);
 });
 
 test('two additions with the same key fail, each naming the other', () => {
@@ -258,4 +266,19 @@ test('a record without a line between two named lines blocks no named line', () 
 		findDuplicates([file('m.json', matte({ product: '' }))], [silk, glow, plain]).length,
 		3
 	);
+});
+
+test('a SpoolmanDB material read as its code keeps its +', () => {
+	// SpoolmanDB's "ABS+" is code ABS, but the key is an ABS+ one.
+	const row = (material, name) => ({
+		id: `geeetech_${material.toLowerCase()}_${name.toLowerCase()}_1000_175_n`,
+		manufacturer: 'GEEETECH',
+		material,
+		name,
+		weight: 1000,
+		diameter: 1.75
+	});
+	const [plus, plain] = parseSpoolmanDb([row('ABS+', 'Red'), row('ABS', 'Red')]);
+	assert.deepEqual(plus.keys, ['geeetech|abs+|red']);
+	assert.deepEqual(plain.keys, ['geeetech|abs|red']);
 });
