@@ -1,0 +1,9 @@
+{
+  "submitted_by": "octocat",
+  "upstream_value_seen": { "nozzle_temp_c": [190, 220] },
+  "evidence_url": "https://example.com/products/pla-matte",
+  "reason": "The maker's page says 200-230 °C",
+  "fields": { "nozzle_temp_c": [200, 230] },
+  "upstream_id": "zzz-pla-matte",
+  "source": "ofd"
+}

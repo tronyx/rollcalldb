@@ -1,0 +1,8 @@
+{
+  "photo_url": "https://github.com/user-attachments/assets/0f0f0f0f-aaaa-bbbb-cccc-123456789abc",
+  "evidence_url": "https://example.com/products/forest",
+  "reason": "The label says Forest Green",
+  "fields": { "color": "Forest Green" },
+  "upstream_id": "spoolmandb:aaa-forest",
+  "source": "spoolmandb"
+}
