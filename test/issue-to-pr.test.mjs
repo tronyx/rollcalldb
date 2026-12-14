@@ -268,7 +268,21 @@ test('a new addition never replaces a file that is already there', () => {
 		r.problems[0].message,
 		/already added as data\/additions\/sunlu\/pla-matte-black\.json/
 	);
-	assert.match(r.problems[0].message, /rollcall:additions\/sunlu\/pla-matte-black/);
+	// The id as Rollcall shows it.
+	assert.match(r.problems[0].message, /rollcall:data\/additions\/sunlu\/pla-matte-black\.json/);
+});
+
+test('a correction to an addition that is not there shows what the id looks like', () => {
+	const r = run(
+		rc({ 'Filament id': 'rollcall:data/additions/sunlu/nothing.json' }),
+		['correction'],
+		{
+			additions: [existingAddition]
+		}
+	);
+	assert.equal(r.ok, false);
+	assert.match(r.problems[0].message, /is not an addition in this repository/);
+	assert.match(r.problems[0].message, /rollcall:data\/additions\/<brand>\/<file>\.json/);
 });
 
 test('a second correction for the same record is a problem', () => {

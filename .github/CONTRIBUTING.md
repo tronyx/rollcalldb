@@ -65,14 +65,14 @@ Only the weight and diameter are needed. Leave off the values at the end that yo
 
 ### Correct a filament
 
-| Field                                                                                     | What to write                                                                             |
-| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| **Filament id** (required)                                                                | The id Rollcall shows for the filament. See below.                                        |
-| **What to change** (required)                                                             | One change per line, as `field = new value`. See below.                                   |
-| **Correct brand**, **Correct material**, **Correct product line**, **Correct color name** | Only if the name is wrong. See [Renaming](#renaming).                                     |
-| **Reason** (required)                                                                     | What is wrong, and where the right value comes from.                                      |
-| **Evidence link** (required)                                                              | An `https://` link to the maker's page, data sheet or other proof of the right value.     |
-| **Photo of the label or box**                                                             | Drag an image in. Needed for a rename if the evidence link isn't on the brand's own site. |
+| Field                                                                                     | What to write                                                                               |
+| ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| **Filament id** (required)                                                                | The id Rollcall shows for the filament. See below.                                          |
+| **What to change**                                                                        | One change per line, as `field = new value`. Leave it empty for a rename alone. See below.  |
+| **Correct brand**, **Correct material**, **Correct product line**, **Correct color name** | Only if the name is wrong. See [Renaming](#renaming). Give at least one change or one name. |
+| **Reason** (required)                                                                     | What is wrong, and where the right value comes from.                                        |
+| **Evidence link** (required)                                                              | An `https://` link to the maker's page, data sheet or other proof of the right value.       |
+| **Photo of the label or box**                                                             | Drag an image in. Needed for a rename if the evidence link isn't on the brand's own site.   |
 
 The **Filament id** says which filament to correct:
 
@@ -192,7 +192,7 @@ To make the change:
 
 - **Real products.** The filament is sold now, or was sold before. Mark one that's no longer made with `discontinued`.
 - **Values from the source.** Every value comes from the label, the box or the maker's page. Leave out a value rather than guess it.
-- **No duplicates.** An addition can't match a filament in OFD, in SpoolmanDB or in this repository. A barcode can only be used once. If the filament is there with wrong values, send a correction instead.
+- **No duplicates.** An addition can't match a filament in OFD, in SpoolmanDB or in this repository. Another product line in the same color is a filament of its own: `PLA Matte` and `PLA Silk` in Black are two. A barcode can only be used once. If the filament is there with wrong values, send a correction instead.
 - **Nothing personal.** No prices, shops, notes, lot numbers or where you bought it.
 - **New materials are fine.** A material code the catalogs don't have yet is allowed. The pull request gets the `new material` label, so the maintainer can check it isn't a typo.
 

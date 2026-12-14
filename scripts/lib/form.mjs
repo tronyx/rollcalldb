@@ -270,7 +270,21 @@ function buildCorrection(raw, labelOf, problems) {
 			: 'ofd';
 
 	const fields = {};
+	const before = problems.length;
 	parseChanges(text('field_changes'), labelOf.get('field_changes'), fields, problems);
+	// The form can't require one or the other, so both boxes are optional.
+	const renames = Object.keys(RENAMES).filter((id) => oneLine(text(id)));
+	if (Object.keys(fields).length === 0 && renames.length === 0 && problems.length === before) {
+		const names = Object.keys(RENAMES)
+			.map((id) => `"${labelOf.get(id)}"`)
+			.join(', ');
+		problems.push(
+			problem(
+				labelOf.get('field_changes'),
+				`needs at least one change, or fill in a name to fix in ${names}`
+			)
+		);
+	}
 	for (const [id, key] of Object.entries(RENAMES)) {
 		const value = oneLine(text(id));
 		if (!value) continue;

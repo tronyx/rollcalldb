@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { load } from 'js-yaml';
 import { parseIssue } from '../scripts/lib/form.mjs';
 
 // An issue body as GitHub renders an issue form: a "### Label" heading, a blank
@@ -338,6 +340,35 @@ test('a correction with no changes or a repeated field is a problem', () => {
 		'correction'
 	);
 	assert.ok(twice.problems.some((p) => /twice|already/.test(p.message)));
+});
+
+test('a rename alone, without What to change, is a correction', () => {
+	// GitHub can't require "one or the other", so the form requires neither.
+	const form = load(
+		readFileSync(new URL('../.github/ISSUE_TEMPLATE/correct-filament.yml', import.meta.url), 'utf8')
+	);
+	const changes = form.body.find((i) => i.id === 'field_changes');
+	assert.notEqual(changes.validations?.required, true);
+
+	const s = replace(replace(correction, 'What to change', null), 'Correct color name', 'Jet Black');
+	const { json, file, problems } = parseIssue(render(s), 'correction');
+	assert.equal(problems, undefined, JSON.stringify(problems));
+	assert.equal(file, 'data/corrections/ofd/v-galaxy-black.json');
+	assert.deepEqual(json.fields, { color: 'Jet Black' });
+});
+
+test('a correction with neither a change nor a rename says to give one', () => {
+	const { problems } = parseIssue(
+		render(replace(correction, 'What to change', null)),
+		'correction'
+	);
+	assert.equal(problems.length, 1, JSON.stringify(problems));
+	assert.equal(problems[0].field, 'What to change');
+	assert.match(problems[0].message, /at least one change/);
+	assert.match(problems[0].message, /Correct brand/);
+	// Blank lines alone are no change either.
+	const blank = parseIssue(render(replace(correction, 'What to change', '\n\n')), 'correction');
+	assert.match(blank.problems[0].message, /at least one change/);
 });
 
 test('the checks on a correction come back as problems', () => {
