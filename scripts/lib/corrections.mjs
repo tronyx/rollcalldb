@@ -74,6 +74,24 @@ function currentValue(target, key) {
 }
 
 /**
+ * The current values of the fields a correction changes, as the record has
+ * them now (null where it has none): what to store as upstream_value_seen
+ * when the correction is filed. Undefined when there is no such upstream
+ * record, or the correction is to one of this repository's own additions.
+ * @param {any} correction
+ * @param {import('./upstream.mjs').UpstreamRecord[]} upstream
+ * @returns {Record<string, unknown> | undefined}
+ */
+export function valuesSeen(correction, upstream) {
+	if (!isObject(correction?.fields) || correction.source === 'rollcall') return undefined;
+	const target = findTarget(correction, upstream, []);
+	if (!target) return undefined;
+	return Object.fromEntries(
+		Object.keys(correction.fields).map((k) => [k, currentValue(target, k) ?? null])
+	);
+}
+
+/**
  * The fields of a correction whose upstream value has changed since the
  * correction was filed (upstream_value_seen no longer equals it), with the
  * value seen then and the value now. A missing value counts as null. When the
@@ -127,6 +145,29 @@ function hostnameOf(url) {
 	} catch {
 		return null;
 	}
+}
+
+/**
+ * An identity correction needs a photo, or an evidence_url on the brand's own
+ * site (a domain listed in data/brands.json for the brand as it is or as it
+ * will be).
+ * @returns {Problem[]}
+ */
+export function checkEvidence(correction, brandNow, brandNext, brands, path = '') {
+	if (correction.photo_url) return [];
+	const host = hostnameOf(correction.evidence_url);
+	const domains = [...new Set([...domainsFor(brands, brandNow), ...domainsFor(brands, brandNext)])];
+	if (host && domains.some((d) => host === d || host.endsWith(`.${d}`))) return [];
+	const known = domains.length
+		? `the brand's known sites are ${domains.join(', ')}`
+		: `no site is listed for ${brandNow}${brandNext !== brandNow ? ` or ${brandNext}` : ''} in data/brands.json`;
+	return [
+		{
+			path,
+			field: 'evidence_url',
+			message: `${host ? `is on ${host}` : 'is not a valid address'}, which is not the brand's own site (${known}); use a page on the brand's site, or attach a photo of the label or box as photo_url`
+		}
+	];
 }
 
 const describe = (r) =>
@@ -184,22 +225,7 @@ export function checkCorrectionAgainst(correction, upstream, additions, brands, 
 			if (Object.hasOwn(correction.fields, k)) next[k] = text(correction.fields[k]);
 
 		// Evidence: the brand's own site, or a photo.
-		if (!correction.photo_url) {
-			const host = hostnameOf(correction.evidence_url);
-			const domains = [
-				...new Set([...domainsFor(brands, target.brand), ...domainsFor(brands, next.brand)])
-			];
-			const onSite = host && domains.some((d) => host === d || host.endsWith(`.${d}`));
-			if (!onSite) {
-				const known = domains.length
-					? `the brand's known sites are ${domains.join(', ')}`
-					: `no site is listed for ${target.brand}${next.brand !== target.brand ? ` or ${next.brand}` : ''} in data/brands.json`;
-				add(
-					'evidence_url',
-					`${host ? `is on ${host}` : 'is not a valid address'}, which is not the brand's own site (${known}); use a page on the brand's site, or attach a photo of the label or box as photo_url`
-				);
-			}
-		}
+		problems.push(...checkEvidence(correction, target.brand, next.brand, brands, path));
 
 		// Collision: the new keys must not belong to another record.
 		const now = ofdKeys(target.brand, target.material, target.product, target.color);
