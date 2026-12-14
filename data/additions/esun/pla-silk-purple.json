@@ -1,0 +1,23 @@
+{
+  "brand": "eSUN",
+  "material": "PLA",
+  "product": "PLA-Silk",
+  "color": "Purple",
+  "color_hex": "#6120AC",
+  "finish": "silk",
+  "density_g_cm3": 1.21,
+  "nozzle_temp_c": [190, 230],
+  "bed_temp_c": [45, 60],
+  "drying": {
+    "temp_c": 50,
+    "time_min": 480
+  },
+  "sizes": [
+    {
+      "weight_g": 1000,
+      "diameter_mm": 1.75,
+      "empty_spool_g": 140
+    }
+  ],
+  "submitted_by": "tronyx"
+}
