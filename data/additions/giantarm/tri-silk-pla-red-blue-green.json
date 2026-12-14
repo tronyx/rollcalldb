@@ -1,0 +1,24 @@
+{
+  "brand": "GIANTARM",
+  "material": "PLA",
+  "product": "Tri Silk PLA",
+  "color": "Red Blue Green",
+  "color_hexes": ["#FF0000", "#008000", "#0000FF"],
+  "multi_color": "coextruded",
+  "finish": "silk",
+  "density_g_cm3": 1.24,
+  "nozzle_temp_c": [190, 230],
+  "bed_temp_c": [45, 65],
+  "drying": {
+    "temp_c": 50,
+    "time_min": 480
+  },
+  "sizes": [
+    {
+      "weight_g": 1000,
+      "diameter_mm": 1.75
+    }
+  ],
+  "source_url": "https://www.amazon.com/dp/B0C7QZZ4JP",
+  "submitted_by": "tronyx"
+}

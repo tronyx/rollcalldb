@@ -1,0 +1,23 @@
+{
+  "brand": "MarsWork",
+  "material": "PLA",
+  "product": "PLA Basic",
+  "color": "Bright Green",
+  "color_hex": "#2E8B57",
+  "density_g_cm3": 1.24,
+  "nozzle_temp_c": [190, 230],
+  "bed_temp_c": [35, 60],
+  "print_speed_mm_s": [50, 400],
+  "drying": {
+    "temp_c": 50,
+    "time_min": 480
+  },
+  "sizes": [
+    {
+      "weight_g": 1000,
+      "diameter_mm": 1.75
+    }
+  ],
+  "source_url": "https://www.amazon.com/dp/B0FQVCCGGC",
+  "submitted_by": "tronyx"
+}
