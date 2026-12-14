@@ -1,6 +1,6 @@
 # Notices
 
-Rollcall DB is built on two filament databases, both under the MIT license. Their notices are kept here, and data derived from them keeps them.
+The Rollcall Filament Database is built on two filament databases, both under the MIT license. Their notices are kept here, and data derived from them keeps them.
 
 ## Open Filament Database
 

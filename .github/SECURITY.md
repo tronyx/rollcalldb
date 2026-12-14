@@ -25,7 +25,7 @@ This project is maintained by one volunteer in their spare time, so please allow
 
 ## 🎯 Scope
 
-Rollcall DB is a set of data files with scripts and workflows that check them. These are in scope:
+The Rollcall Filament Database is a set of data files with scripts and workflows that check them. These are in scope:
 
 - **The repository's workflows:** anything that could expose its secrets, or let someone else's code run with its permissions, including through the text of an issue or a pull request.
 - **The scripts:** a data file or an issue form entry that makes a script run code, read or write a file outside the repository, or fetch an address it shouldn't.
