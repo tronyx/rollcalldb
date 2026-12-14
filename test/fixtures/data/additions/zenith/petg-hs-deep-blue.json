@@ -1,0 +1,22 @@
+{
+  "source_url": "https://example.com/products/petg-blue",
+  "sizes": [
+    {
+      "barcodes": ["6938936716518"],
+      "spool_dimensions_mm": { "hub": 53, "width": 65, "outer": 200 },
+      "spool_material": "cardboard",
+      "empty_spool_g": 150,
+      "diameter_mm": 1.75,
+      "weight_g": 1000
+    }
+  ],
+  "drying": { "time_min": 240, "temp_c": 65 },
+  "nozzle_temp_c": [230, 250],
+  "finish": "glossy",
+  "color_hex": "#1E3A8A",
+  "color": "Deep Blue",
+  "product": "PETG HS",
+  "material": "PETG",
+  "brand": "Zenith",
+  "submitted_by": "octocat"
+}

@@ -10,6 +10,7 @@
   },
   "scripts": {
     "check": "prettier --check . && markdownlint-cli2 \"**/*.md\" \"#node_modules\" && node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
     "test": "node --test"
   },
   "devDependencies": {

@@ -1,0 +1,49 @@
+{
+  "version": "2026.12.14.3",
+  "generated_at": "2026-12-14T09:30:00.000Z",
+  "additions": [
+    {
+      "id": "rollcall:data/additions/acme/red.json",
+      "brand": "Acme",
+      "material": "PLA",
+      "product": "",
+      "color": "Red",
+      "color_hex": "#FF0000",
+      "sizes": [{ "weight_g": 1000, "diameter_mm": 1.75 }]
+    },
+    {
+      "id": "rollcall:data/additions/zenith/petg-hs-deep-blue.json",
+      "brand": "Zenith",
+      "material": "PETG",
+      "product": "PETG HS",
+      "color": "Deep Blue",
+      "color_hex": "#1E3A8A",
+      "finish": "glossy",
+      "nozzle_temp_c": [230, 250],
+      "drying": { "temp_c": 65, "time_min": 240 },
+      "sizes": [
+        {
+          "weight_g": 1000,
+          "diameter_mm": 1.75,
+          "empty_spool_g": 150,
+          "spool_material": "cardboard",
+          "spool_dimensions_mm": { "outer": 200, "width": 65, "hub": 53 },
+          "barcodes": ["6938936716518"]
+        }
+      ],
+      "source_url": "https://example.com/products/petg-blue"
+    }
+  ],
+  "corrections": [
+    {
+      "upstream_id": "spoolmandb:aaa-forest",
+      "fields": { "color": "Forest Green" },
+      "identity": true
+    },
+    {
+      "upstream_id": "zzz-pla-matte",
+      "fields": { "nozzle_temp_c": [200, 230] },
+      "identity": false
+    }
+  ]
+}

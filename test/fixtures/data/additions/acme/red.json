@@ -1,0 +1,9 @@
+{
+  "submitted_by": "octocat",
+  "sizes": [{ "diameter_mm": 1.75, "weight_g": 1000 }],
+  "color_hex": "#FF0000",
+  "color": "Red",
+  "product": "",
+  "material": "PLA",
+  "brand": "Acme"
+}

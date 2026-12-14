@@ -6,47 +6,12 @@
 // file path or an https address) and against the other additions; it also
 // checks every correction against the record it corrects.
 
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { join, relative, resolve } from 'node:path';
-import { checkAddition, checkCorrection } from './lib/rules.mjs';
-import { checkBrands, checkCorrectionAgainst } from './lib/corrections.mjs';
+import { existsSync, readFileSync } from 'node:fs';
+import { relative, resolve } from 'node:path';
+import { checkCorrectionAgainst } from './lib/corrections.mjs';
+import { checkFile, jsonFilesUnder, kindOf } from './lib/files.mjs';
 import { findDuplicates } from './lib/duplicates.mjs';
 import { loadUpstream } from './lib/upstream.mjs';
-
-function jsonFilesUnder(dir) {
-	const found = [];
-	for (const entry of readdirSync(dir, { withFileTypes: true })) {
-		const full = join(dir, entry.name);
-		if (entry.isDirectory()) found.push(...jsonFilesUnder(full));
-		else if (entry.name.endsWith('.json')) found.push(full);
-	}
-	return found;
-}
-
-function kindOf(file) {
-	const p = file.replace(/\\/g, '/');
-	if (/(^|\/)data\/additions\//.test(p)) return 'addition';
-	if (/(^|\/)data\/corrections\//.test(p)) return 'correction';
-	if (/(^|\/)data\/brands\.json$/.test(p)) return 'brands';
-	return null;
-}
-
-function checkFile(file) {
-	const kind = kindOf(file);
-	if (!kind) {
-		return [
-			{ path: file, field: '(path)', message: 'is not under data/additions/ or data/corrections/' }
-		];
-	}
-	let obj;
-	try {
-		obj = JSON.parse(readFileSync(file, 'utf8'));
-	} catch (err) {
-		return [{ path: file, field: '(file)', message: `is not valid JSON: ${err.message}` }];
-	}
-	if (kind === 'brands') return checkBrands(obj, file);
-	return kind === 'addition' ? checkAddition(obj, file) : checkCorrection(obj, file);
-}
 
 const argv = process.argv.slice(2);
 const args = [];
