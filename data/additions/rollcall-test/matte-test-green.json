@@ -1,0 +1,24 @@
+{
+  "brand": "Rollcall Test",
+  "material": "PLA",
+  "product": "Matte",
+  "color": "Test Green",
+  "color_hex": "#2E7D32",
+  "finish": "matte",
+  "density_g_cm3": 1.24,
+  "nozzle_temp_c": [200, 220],
+  "bed_temp_c": [50, 60],
+  "drying": {
+    "temp_c": 50,
+    "time_min": 240
+  },
+  "sizes": [
+    {
+      "weight_g": 1000,
+      "diameter_mm": 1.75,
+      "empty_spool_g": 180,
+      "spool_material": "cardboard"
+    }
+  ],
+  "submitted_by": "tronyx"
+}
