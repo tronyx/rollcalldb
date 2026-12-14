@@ -17,10 +17,22 @@ const splitWhitespace = (s) => s.split(WS_RUN).filter((w) => w !== '');
 // eq_ignore_ascii_case: only A-Z fold.
 const asciiLower = (s) => s.replace(/[A-Z]/g, (c) => c.toLowerCase());
 
-/** Only letters and digits, lowercase. */
+/**
+ * The words of a name with "Plus" as "+" and a "+" joined to the word
+ * before it: "PLA Plus" and "PLA +" are both "PLA+".
+ */
+const plusWords = (p) =>
+	splitWhitespace(
+		splitWhitespace(p)
+			.map((w) => (asciiLower(w) === 'plus' ? '+' : w))
+			.join(' ')
+			.replace(/ \+/g, '+')
+	);
+
+/** Only letters, digits and "+", lowercase: PLA and PLA+ are two materials. */
 const squash = (p) =>
-	Array.from(p)
-		.filter((c) => ALPHANUMERIC.test(c))
+	Array.from(plusWords(p).join(' '))
+		.filter((c) => c === '+' || ALPHANUMERIC.test(c))
 		// One character at a time, like Rust: no final-sigma rule.
 		.map((c) => c.toLowerCase())
 		.join('');
@@ -38,8 +50,10 @@ export function matchKey(brand, material, color) {
  * name, is no line ('').
  */
 export function productLine(product, brand, material) {
-	const drop = new Set([...splitWhitespace(brand), material].map(squash));
-	return splitWhitespace(product ?? '')
+	const drop = new Set(
+		[...splitWhitespace(brand), material, keyMaterial(material, product)].map(squash)
+	);
+	return plusWords(product ?? '')
 		.map(squash)
 		.filter((w) => w && !drop.has(w))
 		.join('');
@@ -56,14 +70,26 @@ export const recordLine = (source, brand, material, product) =>
 export const sameLine = (a, b) => a === '' || b === '' || a === b;
 
 /**
+ * The material as keys see it: a product named "Standard PLA+" or "PLA
+ * Plus" is a PLA+ even when its material is PLA, as the Open Filament
+ * Database often has it.
+ */
+export function keyMaterial(material, product) {
+	const m = squash(material);
+	if (m === '' || m.endsWith('+')) return material;
+	return plusWords(product ?? '').some((w) => squash(w) === `${m}+`) ? `${material}+` : material;
+}
+
+/**
  * A color's keys: by its name, and by its product line (without the
  * material word) and name: "PolyLite PETG", "Blue" is also "PolyLite Blue".
  */
 export function ofdKeys(brand, material, product, color) {
-	const keys = [matchKey(brand, material, color)];
-	const lowerMaterial = asciiLower(material);
-	const line = splitWhitespace(product).filter((w) => asciiLower(w) !== lowerMaterial);
-	if (line.length > 0) keys.push(matchKey(brand, material, `${line.join(' ')} ${color}`));
+	const key = keyMaterial(material, product);
+	const keys = [matchKey(brand, key, color)];
+	const drop = new Set([material, key].map(asciiLower));
+	const line = plusWords(product).filter((w) => !drop.has(asciiLower(w)));
+	if (line.length > 0) keys.push(matchKey(brand, key, `${line.join(' ')} ${color}`));
 	return keys;
 }
 

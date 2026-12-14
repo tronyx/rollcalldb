@@ -12,6 +12,7 @@ import {
 	matchKey,
 	materialCode,
 	ofdKeys,
+	keyMaterial,
 	ofdMaterialCode,
 	productName,
 	rustTrim as trim
@@ -237,7 +238,7 @@ export function parseSpoolmanDb(rows) {
 		// The row id ends with the weight, diameter and spool type.
 		const parts = String(r.id).split('_');
 		const colorId = parts.slice(0, Math.max(parts.length - 3, 1)).join('_');
-		const key = matchKey(brand, material, name);
+		const key = matchKey(brand, keyMaterial(material, String(r.material)), name);
 		if (index.has(key)) {
 			if (size) records[index.get(key)].sizes.push(size);
 			continue;
