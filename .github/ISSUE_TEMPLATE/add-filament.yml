@@ -1,0 +1,212 @@
+name: 🧵 Add a filament
+description: A filament that isn't in the Open Filament Database or SpoolmanDB yet.
+labels: ['addition']
+# The ids below are the names Rollcall's "Share this filament" link fills in,
+# and scripts/lib/form.mjs reads the labels. Change one, change the other.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding a filament! Rollcall checks what you write here and opens a pull request for you. If something is wrong, it comments below to say what to fix. Edit this issue and it checks again.
+
+        **Every value must come from the label, the box or the maker's page.** If Rollcall's AI read the values for you, check each one before you send it. Leave a box empty when you don't know the value.
+
+        Please don't add prices, notes, lot numbers or where you bought it.
+
+  - type: input
+    id: brand
+    attributes:
+      label: Brand
+      description: The maker, as the maker writes it.
+      placeholder: Sunlu
+    validations:
+      required: true
+
+  - type: input
+    id: material
+    attributes:
+      label: Material
+      description: The material code, such as PLA, PETG, ABS, TPU or PLA-CF.
+      placeholder: PLA
+    validations:
+      required: true
+
+  - type: input
+    id: product
+    attributes:
+      label: Product line
+      description: The name of the product line, without the color. Leave it empty if the maker has none.
+      placeholder: PLA Matte
+
+  - type: input
+    id: color
+    attributes:
+      label: Color name
+      description: The color, as the maker names it.
+      placeholder: Black
+    validations:
+      required: true
+
+  - type: input
+    id: color_hex
+    attributes:
+      label: Color (hex)
+      description: One color, as a # and six digits. Leave it empty for a multi-color filament.
+      placeholder: '#1B1B1B'
+
+  - type: input
+    id: color_hexes
+    attributes:
+      label: Colors (hex), for a multi-color filament
+      description: Two to eight colors in order, separated by spaces.
+      placeholder: '#FF0000 #0000FF'
+
+  - type: dropdown
+    id: multi_color
+    attributes:
+      label: Multi-color type
+      description: Only for a multi-color filament.
+      options:
+        - Not stated
+        - coextruded
+        - gradient
+      default: 0
+
+  - type: dropdown
+    id: finish
+    attributes:
+      label: Finish
+      options:
+        - Not stated
+        - glossy
+        - matte
+        - silk
+        - translucent
+        - sparkle
+        - glow
+        - marble
+        - wood
+        - carbon
+      default: 0
+
+  - type: dropdown
+    id: translucent
+    attributes:
+      label: Translucent
+      options:
+        - Not stated
+        - 'Yes'
+        - 'No'
+      default: 0
+
+  - type: dropdown
+    id: glow
+    attributes:
+      label: Glows in the dark
+      options:
+        - Not stated
+        - 'Yes'
+        - 'No'
+      default: 0
+
+  - type: input
+    id: density_g_cm3
+    attributes:
+      label: Density (g/cm³)
+      description: A number between 0.8 and 3.
+      placeholder: '1.24'
+
+  - type: input
+    id: td_value
+    attributes:
+      label: Transmission distance (TD)
+      description: The TD value, a number from 0.1 to 100.
+      placeholder: '0.5'
+
+  - type: input
+    id: nozzle_temp_min
+    attributes:
+      label: Nozzle temperature, lowest (°C)
+      placeholder: '190'
+
+  - type: input
+    id: nozzle_temp_max
+    attributes:
+      label: Nozzle temperature, highest (°C)
+      placeholder: '230'
+
+  - type: input
+    id: bed_temp_min
+    attributes:
+      label: Bed temperature, lowest (°C)
+      placeholder: '50'
+
+  - type: input
+    id: bed_temp_max
+    attributes:
+      label: Bed temperature, highest (°C)
+      placeholder: '60'
+
+  - type: input
+    id: speed_min
+    attributes:
+      label: Print speed, lowest (mm/s)
+      placeholder: '40'
+
+  - type: input
+    id: speed_max
+    attributes:
+      label: Print speed, highest (mm/s)
+      placeholder: '300'
+
+  - type: input
+    id: drying_temp
+    attributes:
+      label: Drying temperature (°C)
+      description: A number from 30 to 120.
+      placeholder: '55'
+
+  - type: input
+    id: drying_time
+    attributes:
+      label: Drying time (minutes)
+      description: A number from 30 to 2880.
+      placeholder: '360'
+
+  - type: dropdown
+    id: abrasive
+    attributes:
+      label: Abrasive
+      description: Wears a brass nozzle, as carbon fiber and glow fillers do.
+      options:
+        - Not stated
+        - 'Yes'
+        - 'No'
+      default: 0
+
+  - type: textarea
+    id: sizes
+    attributes:
+      label: Sizes
+      description: |
+        One line for each size, in this order, separated by commas:
+        weight in g, diameter in mm (1.75, 2.85 or 3), empty spool in g, spool material (plastic, cardboard or none), refill (yes or no), spool size as outer×width×hub in mm, barcodes separated by spaces.
+        Only the weight and diameter are needed. To skip a value in the middle, leave it empty.
+      placeholder: |
+        1000, 1.75, 150, cardboard, no, 200×65×53, 6938936716518
+        250, 1.75
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: Maker's product page
+      description: An https:// link to the filament on the maker's website.
+      placeholder: https://www.example.com/products/pla-matte
+
+  - type: textarea
+    id: ai_note
+    attributes:
+      label: Where the values came from
+      description: Say if Rollcall's AI read any of the values. Delete this if you copied them from the label, box or maker's page yourself.

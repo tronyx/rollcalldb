@@ -1,0 +1,189 @@
+name: Issue to pull request
+
+# An issue made from the "Add a filament" or "Correct a filament" form has the
+# label addition or correction. This turns it into a pull request: it reads the
+# form, writes the file, runs the checks, and then either
+#
+# - pushes the branch submission/<issue number>, opens a pull request into
+#   develop (or finds the one that is open), and starts the Validate workflow on
+#   the branch, whose result shows on the pull request as "Check data"; or
+# - writes one comment on the issue saying what to fix, and nothing else.
+#
+# Editing the issue runs it again: the branch is made again from develop with
+# the new file, and the same comment or pull request is updated, never a second.
+#
+# Workflows for issues run from the default branch, develop, with its copy of
+# this file and of the scripts. The issue text is whatever a stranger typed, so
+# it is only ever read by scripts/issue-to-pr.mjs from the event file. It is
+# never put in a command line: nothing here writes ${{ github.event.issue.* }}
+# into a script. What the script produces (the title, for one) reaches the
+# commands only through env:.
+#
+# The built-in token is the only credential. The repository setting Actions >
+# General > "Allow GitHub Actions to create and approve pull requests" must be
+# on, or the pull request can't be opened.
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write # push the submission branch
+  pull-requests: write
+  issues: write # the comment and the labels
+  actions: write # start Validate on the branch
+
+# One run at a time for each issue; a newer edit replaces a run in progress.
+concurrency:
+  group: issue-to-pr-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    name: Check the submission
+    # An open issue made from one of the forms. Adding some other label (the
+    # ones this workflow adds, for one) does nothing.
+    if: >-
+      github.repository == 'tronyx/rollcalldb' &&
+      github.event.issue.state == 'open' &&
+      (contains(github.event.issue.labels.*.name, 'addition') ||
+      contains(github.event.issue.labels.*.name, 'correction')) &&
+      (github.event.action != 'labeled' ||
+      github.event.label.name == 'addition' ||
+      github.event.label.name == 'correction')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BASE: develop
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: develop
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      # Reads the issue from the event file, writes the file, runs the checks.
+      # No token here: this step handles the stranger's text.
+      - name: Check the submission
+        id: check
+        run: node scripts/issue-to-pr.mjs --comment-file "$RUNNER_TEMP/problems.md"
+
+      # The comment this workflow wrote earlier, if any, found by its hidden
+      # marker and by being the Actions bot's, so no one else's comment is
+      # ever edited.
+      - name: Find the earlier comment
+        id: comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ steps.check.outputs.number }}
+        run: |
+          id=$(gh api --paginate "repos/$GH_REPO/issues/$NUMBER/comments" \
+            --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | contains("<!-- rollcalldb:issue-to-pr -->"))) | .id' | sed -n 1p)
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+
+      - name: Say what to fix
+        if: steps.check.outputs.ok != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ steps.check.outputs.number }}
+          COMMENT_ID: ${{ steps.comment.outputs.id }}
+        run: |
+          if [ -n "$COMMENT_ID" ]; then
+            gh api --method PATCH "repos/$GH_REPO/issues/comments/$COMMENT_ID" -F body="@$RUNNER_TEMP/problems.md" > /dev/null
+          else
+            gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/problems.md"
+          fi
+
+      # The branch is made again from develop each time, with only the one file
+      # on it. The token is given to git for this command alone.
+      - name: Push the branch
+        if: steps.check.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ steps.check.outputs.number }}
+          FILE: ${{ steps.check.outputs.file }}
+          OLD_FILE: ${{ steps.check.outputs.old_file }}
+          TITLE: ${{ steps.check.outputs.title }}
+          COAUTHOR: ${{ steps.check.outputs.coauthor }}
+        run: |
+          branch="submission/$NUMBER"
+          git switch --force-create "$branch"
+          # Only the file, and the old path when a rename moved it.
+          git add -A -- "$FILE" ${OLD_FILE:+"$OLD_FILE"}
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "$TITLE" -m "Closes #$NUMBER" -m "Co-authored-by: $COAUTHOR"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" \
+            push --force "https://github.com/$GH_REPO.git" "$branch"
+
+      - name: Open the pull request, or update it
+        id: pr
+        if: steps.check.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ steps.check.outputs.number }}
+          LOGIN: ${{ steps.check.outputs.login }}
+          TITLE: ${{ steps.check.outputs.title }}
+          LABELS: ${{ steps.check.outputs.labels }}
+        run: |
+          branch="submission/$NUMBER"
+          pr=$(gh pr list --head "$branch" --base "$BASE" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$pr" ]; then
+            body=$(printf 'Closes #%s\n\nMade from issue #%s, submitted by %s. The **Check data** status below is the full check against the Open Filament Database and SpoolmanDB. Review the file, then merge.\n' "$NUMBER" "$NUMBER" "$LOGIN")
+            gh pr create --base "$BASE" --head "$branch" --title "$TITLE" --body "$body"
+            pr=$(gh pr list --head "$branch" --base "$BASE" --state open --json number --jq '.[0].number')
+          else
+            gh pr edit "$pr" --title "$TITLE"
+          fi
+          echo "number=$pr" >> "$GITHUB_OUTPUT"
+
+          # Labels from the checks, on the issue and the pull request. An old
+          # one that no longer applies (the rename was taken out) comes off.
+          have=$(gh issue view "$NUMBER" --json labels --jq '.labels[].name')
+          for label in "identity" "new material"; do
+            if printf '%s' ",$LABELS," | grep -qF ",$label,"; then
+              case "$label" in
+                identity) desc="Renames a brand, material, product line or color" ; color=D93F0B ;;
+                *) desc="A material code not in the catalogs yet: check it is not a typo" ; color=FBCA04 ;;
+              esac
+              gh label create "$label" --description "$desc" --color "$color" --force
+              gh issue edit "$NUMBER" --add-label "$label"
+              gh pr edit "$pr" --add-label "$label"
+            elif printf '%s\n' "$have" | grep -qxF "$label"; then
+              gh issue edit "$NUMBER" --remove-label "$label"
+              gh pr edit "$pr" --remove-label "$label"
+            fi
+          done
+
+      # Pull requests opened with the built-in token don't start their own
+      # checks, so Validate is started by hand, from develop's copy of it, on
+      # the branch. It posts "Check data" on the branch's commit.
+      - name: Start the full check on the branch
+        if: steps.check.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ steps.check.outputs.number }}
+        run: gh workflow run validate.yml --ref "$BASE" -f ref="submission/$NUMBER"
+
+      # The comment about the problems stays, so the issue has one comment
+      # throughout, and says they are fixed.
+      - name: Mark the earlier comment fixed
+        if: steps.check.outputs.ok == 'true' && steps.comment.outputs.id != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          COMMENT_ID: ${{ steps.comment.outputs.id }}
+          PR: ${{ steps.pr.outputs.number }}
+        run: |
+          body=$(printf '<!-- rollcalldb:issue-to-pr -->\nThe checks pass now. The pull request is #%s.\n' "$PR")
+          gh api --method PATCH "repos/$GH_REPO/issues/comments/$COMMENT_ID" -f body="$body" > /dev/null

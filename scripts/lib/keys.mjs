@@ -66,7 +66,7 @@ export function productName(brand, name) {
 }
 
 // materials.rs: the codes Rollcall ships with.
-const SHIPPED = new Set(
+export const SHIPPED = new Set(
 	(
 		'PLA PLA+ PLA-SILK PLA-MATTE PLA-CF PETG PETG-CF PCTG PET PET-CF ABS ABS-GF ASA ASA-CF TPU TPE ' +
 		'PA PA6 PA12 PA-CF PA6-CF PA6-GF PA12-CF PAHT-CF PPA-CF PC PC-ABS PC-CF PP PP-CF PP-GF PPS ' +
