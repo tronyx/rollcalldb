@@ -1,0 +1,32 @@
+{
+  "brand": "Sunlu",
+  "material": "PLA",
+  "product": "PLA Matte",
+  "color": "Morandi Green",
+  "color_hex": "#7A8B6F",
+  "finish": "matte",
+  "translucent": false,
+  "glow": false,
+  "density_g_cm3": 1.24,
+  "td_value": 2.1,
+  "nozzle_temp_c": [190, 220],
+  "bed_temp_c": [50, 60],
+  "print_speed_mm_s": [30, 200],
+  "drying": { "temp_c": 50, "time_min": 240 },
+  "abrasive": false,
+  "discontinued": false,
+  "sizes": [
+    {
+      "weight_g": 1000,
+      "diameter_mm": 1.75,
+      "empty_spool_g": 150,
+      "spool_material": "cardboard",
+      "refill": false,
+      "spool_dimensions_mm": { "outer": 200, "width": 65, "hub": 53 },
+      "barcodes": ["6938936716518"],
+      "discontinued": false
+    }
+  ],
+  "source_url": "https://example.com/products/pla-matte",
+  "submitted_by": "octocat"
+}

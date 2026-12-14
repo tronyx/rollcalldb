@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tronyx.github.io/rollcalldb/schema/addition.schema.json",
+  "title": "Rollcall filament addition",
+  "description": "A filament missing from the Open Filament Database and SpoolmanDB. One file per filament.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["brand", "material", "product", "color", "sizes"],
+  "properties": {
+    "brand": { "$ref": "#/$defs/name" },
+    "material": { "$ref": "#/$defs/name" },
+    "product": { "type": "string", "maxLength": 100 },
+    "color": { "$ref": "#/$defs/name" },
+    "color_hex": { "$ref": "#/$defs/hex" },
+    "color_hexes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/hex" }
+    },
+    "multi_color": { "enum": ["coextruded", "gradient"] },
+    "finish": {
+      "enum": [
+        "glossy",
+        "matte",
+        "silk",
+        "translucent",
+        "sparkle",
+        "glow",
+        "marble",
+        "wood",
+        "carbon"
+      ]
+    },
+    "translucent": { "type": "boolean" },
+    "glow": { "type": "boolean" },
+    "density_g_cm3": { "type": "number", "minimum": 0.8, "maximum": 3.0 },
+    "td_value": { "type": "number", "minimum": 0.1, "maximum": 100 },
+    "nozzle_temp_c": { "$ref": "#/$defs/nozzleRange" },
+    "bed_temp_c": { "$ref": "#/$defs/bedRange" },
+    "print_speed_mm_s": { "$ref": "#/$defs/speedRange" },
+    "drying": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "temp_c": { "type": "number", "minimum": 30, "maximum": 120 },
+        "time_min": { "type": "number", "minimum": 30, "maximum": 2880 }
+      }
+    },
+    "abrasive": { "type": "boolean" },
+    "discontinued": { "type": "boolean" },
+    "sizes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/size" }
+    },
+    "source_url": { "$ref": "#/$defs/httpsUrl" },
+    "submitted_by": { "type": "string", "minLength": 1, "maxLength": 100 }
+  },
+  "$defs": {
+    "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9A-F]{6}$",
+      "x-message": "must be a color like #7A8B6F: a # and six hex digits, in uppercase"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "maxLength": 2000,
+      "x-message": "must be an https:// address"
+    },
+    "nozzleRange": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number", "minimum": 150, "maximum": 450 },
+      "x-message": "must be [min, max] in °C, each between 150 and 450"
+    },
+    "bedRange": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number", "minimum": 0, "maximum": 150 },
+      "x-message": "must be [min, max] in °C, each between 0 and 150"
+    },
+    "speedRange": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number", "minimum": 1, "maximum": 1000 },
+      "x-message": "must be [min, max] in mm/s, each between 1 and 1000"
+    },
+    "size": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["weight_g", "diameter_mm"],
+      "properties": {
+        "weight_g": { "type": "number", "minimum": 50, "maximum": 10000 },
+        "diameter_mm": { "enum": [1.75, 2.85, 3], "x-message": "must be 1.75, 2.85 or 3" },
+        "empty_spool_g": { "type": "number", "minimum": 0, "maximum": 1000 },
+        "spool_material": { "enum": ["plastic", "cardboard", "none"] },
+        "refill": { "type": "boolean" },
+        "spool_dimensions_mm": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "outer": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000 },
+            "width": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000 },
+            "hub": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000 }
+          }
+        },
+        "barcodes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^([0-9]{12}|[0-9]{13})$",
+            "x-message": "must be 12 digits (UPC-A) or 13 digits (EAN-13)"
+          }
+        },
+        "discontinued": { "type": "boolean" }
+      }
+    }
+  }
+}
