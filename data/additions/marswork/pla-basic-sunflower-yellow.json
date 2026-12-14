@@ -1,0 +1,15 @@
+{
+  "brand": "MarsWork",
+  "material": "PLA",
+  "product": "PLA Basic",
+  "color": "Sunflower Yellow",
+  "color_hex": "#FFD700",
+  "sizes": [
+    {
+      "weight_g": 1000,
+      "diameter_mm": 1.75
+    }
+  ],
+  "source_url": "https://www.marswork3d.com/products/pla-basic",
+  "submitted_by": "tronyx"
+}

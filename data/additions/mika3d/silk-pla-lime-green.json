@@ -1,0 +1,23 @@
+{
+  "brand": "MIKA3D",
+  "material": "PLA",
+  "product": "Silk PLA",
+  "color": "Lime Green",
+  "color_hex": "#89F336",
+  "finish": "silk",
+  "density_g_cm3": 1.24,
+  "nozzle_temp_c": [200, 235],
+  "bed_temp_c": [55, 55],
+  "drying": {
+    "temp_c": 45,
+    "time_min": 300
+  },
+  "sizes": [
+    {
+      "weight_g": 1000,
+      "diameter_mm": 1.75
+    }
+  ],
+  "source_url": "https://www.amazon.com/dp/B0BLYXDHQJ",
+  "submitted_by": "tronyx"
+}
