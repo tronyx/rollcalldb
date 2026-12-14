@@ -1,0 +1,24 @@
+version: 2
+updates:
+  # The actions in .github/workflows, so CI doesn't break when GitHub retires
+  # an old major version. Third-party actions are pinned to a commit with the
+  # version in a comment; Dependabot moves both to each new release.
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']
+
+  # The checks' packages. All of them are build tools (devDependencies),
+  # pinned to exact versions so every run is the same.
+  - package-ecosystem: npm
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+    groups:
+      packages:
+        update-types: ['minor', 'patch']

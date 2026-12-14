@@ -1,0 +1,13 @@
+# Node
+node_modules/
+
+# Built by npm run build
+/dist/
+
+# Env
+.env
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

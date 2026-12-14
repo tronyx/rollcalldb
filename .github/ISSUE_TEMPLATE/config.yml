@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🧵 Rollcall's issues
+    url: https://github.com/tronyx/rollcall/issues
+    about: Bugs and ideas for the Rollcall app itself. This repository is only for filament data.
+  - name: 📖 Read Rollcall's guide
+    url: https://docs.rollcallapp.dev/
+    about: Installation, configuration and how Rollcall uses this database.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/tronyx/rollcalldb/security/advisories/new
+    about: Privately, so it can be fixed before it's public. Please don't open an issue for it.
