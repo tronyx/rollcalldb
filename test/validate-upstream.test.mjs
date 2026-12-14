@@ -78,3 +78,49 @@ test('a ./ or absolute path is the same file as the data/ walk finds', () => {
 		assert.equal(checked.status, 0, `${arg}: ${checked.stdout}${checked.stderr}`);
 	}
 });
+
+function writeData(dir, path, json) {
+	const full = join(dir, 'data', path);
+	mkdirSync(join(full, '..'), { recursive: true });
+	writeFileSync(full, typeof json === 'string' ? json : JSON.stringify(json));
+}
+const correctionFile = {
+	source: 'ofd',
+	upstream_id: 'v-galaxy-black',
+	fields: { nozzle_temp_c: [210, 230] },
+	reason: 'The maker says so',
+	evidence_url: 'https://example.com/page'
+};
+const CORRECTION = 'corrections/ofd/v-galaxy-black.json';
+
+test('--upstream checks corrections against upstream; without it they are not', () => {
+	const dir = repoWith({});
+	writeData(dir, CORRECTION, { ...correctionFile, upstream_id: 'v-galaxy-black' });
+	writeData(dir, 'brands.json', {});
+	assert.equal(run(dir, '--upstream', ...upstreamArgs).status, 0);
+	writeData(dir, 'corrections/ofd/gone.json', { ...correctionFile, upstream_id: 'gone' });
+	assert.equal(run(dir).status, 0);
+	const checked = run(dir, '--upstream', ...upstreamArgs);
+	assert.equal(checked.status, 1, checked.stdout);
+	assert.match(checked.stdout, /data[\\/]corrections[\\/]ofd[\\/]gone\.json: upstream_id/);
+});
+
+test('an identity correction needs a listed domain or a photo', () => {
+	const dir = repoWith({});
+	const rename = { ...correctionFile, fields: { color: 'Galaxy Night' } };
+	writeData(dir, CORRECTION, rename);
+	writeData(dir, 'brands.json', { Prusament: ['prusament.com'] });
+	assert.equal(run(dir, '--upstream', ...upstreamArgs).status, 1);
+	writeData(dir, CORRECTION, { ...rename, evidence_url: 'https://prusament.com/x' });
+	assert.equal(run(dir, '--upstream', ...upstreamArgs).status, 0);
+});
+
+test('brands.json is checked as data, not as a record', () => {
+	const dir = repoWith({});
+	writeData(dir, 'brands.json', { Prusament: ['https://prusament.com'] });
+	const result = run(dir);
+	assert.equal(result.status, 1);
+	assert.match(result.stdout, /data[\\/]brands\.json: "Prusament"/);
+	writeData(dir, 'brands.json', { Prusament: ['prusament.com'] });
+	assert.equal(run(dir).status, 0);
+});

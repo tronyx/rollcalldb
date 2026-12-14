@@ -3,11 +3,13 @@
 //
 // With --upstream it also checks every addition against the Open Filament
 // Database and SpoolmanDB (downloaded; or --ofd and --spoolmandb, each a
-// file path or an https address) and against the other additions.
+// file path or an https address) and against the other additions; it also
+// checks every correction against the record it corrects.
 
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import { checkAddition, checkCorrection } from './lib/rules.mjs';
+import { checkBrands, checkCorrectionAgainst } from './lib/corrections.mjs';
 import { findDuplicates } from './lib/duplicates.mjs';
 import { loadUpstream } from './lib/upstream.mjs';
 
@@ -25,6 +27,7 @@ function kindOf(file) {
 	const p = file.replace(/\\/g, '/');
 	if (/(^|\/)data\/additions\//.test(p)) return 'addition';
 	if (/(^|\/)data\/corrections\//.test(p)) return 'correction';
+	if (/(^|\/)data\/brands\.json$/.test(p)) return 'brands';
 	return null;
 }
 
@@ -41,6 +44,7 @@ function checkFile(file) {
 	} catch (err) {
 		return [{ path: file, field: '(file)', message: `is not valid JSON: ${err.message}` }];
 	}
+	if (kind === 'brands') return checkBrands(obj, file);
 	return kind === 'addition' ? checkAddition(obj, file) : checkCorrection(obj, file);
 }
 
@@ -61,7 +65,7 @@ let files;
 if (args.length > 0) {
 	files = args;
 } else if (existsSync('data')) {
-	// data/brands.json and other support files are not records.
+	// Other support files under data/ are not records.
 	files = jsonFilesUnder('data').filter((f) => kindOf(f));
 } else {
 	files = [];
@@ -109,6 +113,27 @@ if (options.upstream) {
 	findDuplicates(additions, upstream)
 		.filter((p) => known.has(p.path))
 		.forEach(report);
+
+	// Corrections: the record exists, each field changes something, and
+	// identity changes have evidence and do not collide.
+	let brands = {};
+	if (existsSync('data/brands.json')) {
+		try {
+			brands = JSON.parse(readFileSync('data/brands.json', 'utf8'));
+		} catch {
+			// Reported above as not valid JSON.
+		}
+	}
+	for (const file of files) {
+		if (kindOf(file) !== 'correction') continue;
+		let json;
+		try {
+			json = JSON.parse(readFileSync(file, 'utf8'));
+		} catch {
+			continue;
+		}
+		checkCorrectionAgainst(json, upstream, additions, brands, file).forEach(report);
+	}
 }
 if (count > 0) {
 	console.log(`\n${count} problem${count === 1 ? '' : 's'} in ${files.length} file(s).`);

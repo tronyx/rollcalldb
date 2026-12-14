@@ -17,6 +17,12 @@
       "maxLength": 2000,
       "x-message": "must be an https:// address"
     },
+    "photo_url": {
+      "type": "string",
+      "pattern": "^https://github\\.com/user-attachments/[^\\s]+$",
+      "maxLength": 2000,
+      "x-message": "must be an image attached to the issue (https://github.com/user-attachments/…)"
+    },
     "upstream_value_seen": { "type": "object" },
     "submitted_by": { "type": "string", "minLength": 1, "maxLength": 100 }
   }
