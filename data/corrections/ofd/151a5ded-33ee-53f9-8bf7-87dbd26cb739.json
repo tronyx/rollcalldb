@@ -1,0 +1,13 @@
+{
+  "source": "ofd",
+  "upstream_id": "151a5ded-33ee-53f9-8bf7-87dbd26cb739",
+  "fields": {
+    "nozzle_temp_c": [220, 250]
+  },
+  "reason": "Test of the correction form; please ignore.",
+  "evidence_url": "https://polymaker.com/",
+  "upstream_value_seen": {
+    "nozzle_temp_c": [230, 260]
+  },
+  "submitted_by": "tronyx"
+}
