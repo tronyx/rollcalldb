@@ -1,0 +1,25 @@
+{
+  "version": "test",
+  "brands": [{ "id": "b-1", "name": "Acme" }],
+  "materials": [{ "id": "m-1", "brand_id": "b-1", "material": "PLA" }],
+  "filaments": [
+    { "id": "f-1", "brand_id": "b-1", "material_id": "m-1", "name": "Acme PolyLite PLA" }
+  ],
+  "variants": [
+    { "id": "v-acme-blue", "filament_id": "f-1", "name": "Blue", "color_hex": "#0000FF" }
+  ],
+  "sizes": [
+    {
+      "variant_id": "v-acme-blue",
+      "filament_weight": 1000,
+      "diameter": 1.75,
+      "ean": "6938936716518"
+    },
+    {
+      "variant_id": "v-acme-blue",
+      "filament_weight": 500,
+      "diameter": 1.75,
+      "gtin": "036000291452"
+    }
+  ]
+}
