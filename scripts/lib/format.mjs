@@ -78,3 +78,6 @@ export function catalogOf(additions, corrections, now, commitsToday) {
 
 /** The text of the file: 2-space JSON and a final newline. */
 export const serialize = (catalog) => JSON.stringify(catalog, null, 2) + '\n';
+
+/** An addition's keys in the schema's order, as the files under data/ have them. */
+export const inSchemaOrder = (json) => ordered(json, additionSchema);

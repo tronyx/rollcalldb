@@ -1,6 +1,6 @@
 # 📜 Changelog
 
-The notable changes to Rollcall DB, newest first.
+The notable changes to the Rollcall Filament Database, newest first.
 
 Changes waiting on `develop` are listed under **Unreleased**.
 

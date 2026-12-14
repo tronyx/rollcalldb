@@ -13,8 +13,9 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { staleDetails } from './lib/corrections.mjs';
+import { sameAsUpstream, upstreamLines } from './lib/duplicates.mjs';
 import { jsonFilesUnder, kindOf } from './lib/files.mjs';
-import { ofdKeys } from './lib/keys.mjs';
+import { ofdKeys, recordLine } from './lib/keys.mjs';
 import { loadUpstream } from './lib/upstream.mjs';
 
 export const ISSUE_TITLE = 'Weekly check';
@@ -38,6 +39,7 @@ export function buildWeeklyReport({ corrections, additions, upstream }) {
 	}
 
 	const nowUpstream = [];
+	const lineOf = upstreamLines(upstream);
 	for (const { path, json } of additions) {
 		if (!json || typeof json !== 'object') continue;
 		const keys = ofdKeys(
@@ -46,7 +48,11 @@ export function buildWeeklyReport({ corrections, additions, upstream }) {
 			text(json.product),
 			text(json.color)
 		);
-		const matches = upstream.filter((r) => r.keys.some((k) => keys.includes(k)));
+		// Another product line in the same color is a filament of its own.
+		const line = recordLine('rollcall', text(json.brand), text(json.material), text(json.product));
+		const matches = upstream.filter(
+			(r) => r.keys.some((k) => keys.includes(k)) && sameAsUpstream(line, lineOf.get(r))
+		);
 		if (matches.length > 0) nowUpstream.push({ path, matches });
 	}
 

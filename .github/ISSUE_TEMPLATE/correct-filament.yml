@@ -25,15 +25,13 @@ body:
     attributes:
       label: What to change
       description: |
-        One change per line, as `field = new value`. Numbers, true, false and lists such as [200, 230] are written as they are. Text is written without quotes.
+        One change per line, as `field = new value`. Leave it empty if you only fix a name (see Renaming below), but give at least one change or one name. Numbers, true, false and lists such as [200, 230] are written as they are. Text is written without quotes.
         Fields: nozzle_temp_c, bed_temp_c, print_speed_mm_s (each as [min, max]), drying.temp_c, drying.time_min, density_g_cm3, td_value, finish, translucent, glow, abrasive, discontinued, color_hex, color_hexes, multi_color.
         For one size, give its weight and diameter: sizes[1000,1.75].empty_spool_g. Size fields: weight_g, empty_spool_g, spool_material, refill, spool_dimensions_mm, barcodes, discontinued.
       placeholder: |
         nozzle_temp_c = [200, 230]
         sizes[1000,1.75].empty_spool_g = 150
         finish = matte
-    validations:
-      required: true
 
   - type: markdown
     attributes:
