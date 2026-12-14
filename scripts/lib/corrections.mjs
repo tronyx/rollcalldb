@@ -74,21 +74,42 @@ function currentValue(target, key) {
 }
 
 /**
- * The keys of `fields` whose upstream value has changed since the correction
- * was filed (upstream_value_seen no longer equals it). A missing value counts
- * as null. When the target is gone, every field.
+ * The fields of a correction whose upstream value has changed since the
+ * correction was filed (upstream_value_seen no longer equals it), with the
+ * value seen then and the value now. A missing value counts as null. When the
+ * target is gone, every field, with `gone` set and no current value.
+ * @param {any} correction
+ * @param {import('./upstream.mjs').UpstreamRecord[]} upstream
+ * @param {{ path: string, json: any }[]} [additions] for rollcall: corrections
+ * @returns {{ field: string, seen: unknown, current: unknown, gone: boolean }[]}
+ */
+export function staleDetails(correction, upstream, additions = []) {
+	const keys = isObject(correction?.fields) ? Object.keys(correction.fields) : [];
+	const seen = isObject(correction?.upstream_value_seen) ? correction.upstream_value_seen : {};
+	const target = findTarget(correction, upstream, additions);
+	if (!target) {
+		return keys.map((field) => ({ field, seen: seen[field] ?? null, current: null, gone: true }));
+	}
+	return keys
+		.filter(
+			(k) => Object.hasOwn(seen, k) && !isDeepStrictEqual(seen[k], currentValue(target, k) ?? null)
+		)
+		.map((field) => ({
+			field,
+			seen: seen[field],
+			current: currentValue(target, field) ?? null,
+			gone: false
+		}));
+}
+
+/**
+ * The keys of `fields` that are stale: see staleDetails.
  * @param {any} correction
  * @param {import('./upstream.mjs').UpstreamRecord[]} upstream
  * @param {{ path: string, json: any }[]} [additions] for rollcall: corrections
  */
 export function staleFields(correction, upstream, additions = []) {
-	const keys = isObject(correction?.fields) ? Object.keys(correction.fields) : [];
-	const target = findTarget(correction, upstream, additions);
-	if (!target) return keys;
-	const seen = isObject(correction.upstream_value_seen) ? correction.upstream_value_seen : {};
-	return keys.filter(
-		(k) => Object.hasOwn(seen, k) && !isDeepStrictEqual(seen[k], currentValue(target, k) ?? null)
-	);
+	return staleDetails(correction, upstream, additions).map((d) => d.field);
 }
 
 /** @returns {string[]} the bare domains known for a brand, matched by letters and digits */
