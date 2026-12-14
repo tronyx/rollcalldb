@@ -6,6 +6,10 @@ Changes waiting on `develop` are listed under **Unreleased**.
 
 ## Unreleased
 
+### Changed
+
+- **Matching**: PLA and PLA+ (and any material with a `+`) are two materials, so a PLA is no longer a duplicate of a PLA+ in the same color. "Plus" counts as `+`, and a filament whose product name says PLA+ is a PLA+ even when its material is PLA, as the Open Filament Database often has it.
+
 ### Added
 
 - **Repository**: the repository's setup: license and notices (the Open Filament Database and SpoolmanDB), code of conduct, security policy, pull request template, issue chooser, Dependabot, and the Prettier and markdownlint checks (`npm run check`).

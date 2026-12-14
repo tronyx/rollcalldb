@@ -1,7 +1,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { matchKey, materialCode, ofdKeys, productLine, productName } from '../scripts/lib/keys.mjs';
+import {
+	keyMaterial,
+	matchKey,
+	materialCode,
+	ofdKeys,
+	productLine,
+	productName
+} from '../scripts/lib/keys.mjs';
 
 const cases = JSON.parse(
 	readFileSync(new URL('./fixtures/match-keys.json', import.meta.url), 'utf8')
@@ -15,7 +22,7 @@ for (const [i, c] of cases.entries()) {
 	test(`ofdKeys case ${i}: ${c.brand} | ${c.material} | ${c.product} | ${c.color}`, () => {
 		const keys = ofdKeys(c.brand, c.material, c.product, c.color);
 		assert.deepEqual(keys, c.keys);
-		assert.equal(matchKey(c.brand, c.material, c.color), c.keys[0]);
+		assert.equal(matchKey(c.brand, keyMaterial(c.material, c.product), c.color), c.keys[0]);
 	});
 }
 
@@ -57,7 +64,31 @@ test('a product line drops the brand and material words', () => {
 	assert.equal(productLine('PLA Basic', 'Sunlu', 'PLA'), 'basic');
 	assert.equal(productLine('PolyLite PETG', 'Polymaker', 'PETG'), 'polylite');
 	assert.equal(productLine('Prusament PLA Blend', 'Prusament', 'PLA'), 'blend');
-	assert.equal(productLine('Bambu PLA Silk+', 'Bambu Lab', 'PLA'), 'silk');
+	assert.equal(productLine('Bambu PLA Silk+', 'Bambu Lab', 'PLA'), 'silk+');
+});
+
+test('a PLA+ product line drops the PLA+ too, however it is written', () => {
+	assert.equal(productLine('PLA Plus', 'ELEGOO', 'PLA'), '');
+	assert.equal(productLine('PLA +', 'ELEGOO', 'PLA'), '');
+	assert.equal(productLine('Silk PLA+', 'SUNLU', 'PLA'), 'silk');
+	assert.equal(productLine('PLA+ Pro', 'eSUN', 'PLA+'), 'pro');
+});
+
+test('the material keys see: a PLA named PLA+ or PLA Plus is a PLA+', () => {
+	assert.equal(keyMaterial('PLA', 'Standard PLA+'), 'PLA+');
+	assert.equal(keyMaterial('PLA', 'RAPID PLA Plus'), 'PLA+');
+	assert.equal(keyMaterial('ABS', 'ABS +'), 'ABS+');
+	assert.equal(keyMaterial('PLA', 'PLA-Silk'), 'PLA');
+	assert.equal(keyMaterial('PLA', 'PLA Silk+'), 'PLA');
+	assert.equal(keyMaterial('PLA+', 'PLA'), 'PLA+');
+	assert.equal(keyMaterial('PLA', ''), 'PLA');
+	assert.equal(keyMaterial('', 'PLA+'), '');
+});
+
+test('PLA and PLA+ have different keys; Plus is +', () => {
+	assert.notEqual(matchKey('eSUN', 'PLA', 'Blue'), matchKey('eSUN', 'PLA+', 'Blue'));
+	assert.equal(matchKey('eSUN', 'PLA Plus', 'Blue'), matchKey('eSUN', 'PLA+', 'Blue'));
+	assert.equal(matchKey('Surplus', 'PLA', 'Plum'), 'surplus|pla|plum');
 });
 
 test('only the material, or no product name, is no line', () => {
