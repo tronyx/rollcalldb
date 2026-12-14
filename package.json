@@ -9,7 +9,7 @@
     "node": ">=24"
   },
   "scripts": {
-    "check": "prettier --check . && markdownlint-cli2 \"**/*.md\" \"#node_modules\"",
+    "check": "prettier --check . && markdownlint-cli2 \"**/*.md\" \"#node_modules\" && node scripts/validate.mjs",
     "test": "node --test"
   },
   "devDependencies": {
