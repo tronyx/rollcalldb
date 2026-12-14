@@ -1,9 +1,15 @@
 // Checks every addition and correction under data/, or only the files given.
 // Prints each problem and exits 1 if there are any.
+//
+// With --upstream it also checks every addition against the Open Filament
+// Database and SpoolmanDB (downloaded; or --ofd and --spoolmandb, each a
+// file path or an https address) and against the other additions.
 
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, relative, resolve } from 'node:path';
 import { checkAddition, checkCorrection } from './lib/rules.mjs';
+import { findDuplicates } from './lib/duplicates.mjs';
+import { loadUpstream } from './lib/upstream.mjs';
 
 function jsonFilesUnder(dir) {
 	const found = [];
@@ -38,7 +44,19 @@ function checkFile(file) {
 	return kind === 'addition' ? checkAddition(obj, file) : checkCorrection(obj, file);
 }
 
-const args = process.argv.slice(2);
+const argv = process.argv.slice(2);
+const args = [];
+const options = { upstream: false, ofd: undefined, spoolmandb: undefined };
+for (let i = 0; i < argv.length; i++) {
+	if (argv[i] === '--upstream') options.upstream = true;
+	else if (argv[i] === '--ofd' || argv[i] === '--spoolmandb') {
+		if (argv[i + 1] === undefined) {
+			console.error(`${argv[i]} needs a file path or an https address`);
+			process.exit(2);
+		}
+		options[argv[i].slice(2)] = argv[++i];
+	} else args.push(argv[i]);
+}
 let files;
 if (args.length > 0) {
 	files = args;
@@ -55,11 +73,42 @@ if (files.length === 0) {
 }
 
 let count = 0;
-for (const file of files) {
-	for (const p of checkFile(file)) {
-		count++;
-		console.log(`${p.path}: ${p.field} ${p.message}`);
+const report = (p) => {
+	count++;
+	console.log(`${p.path}: ${p.field} ${p.message}`);
+};
+for (const file of files) checkFile(file).forEach(report);
+
+if (options.upstream) {
+	// Every addition is context, so a changed file is also checked against
+	// the ones not in this run; only problems in the checked files are shown.
+	// One spelling per file: relative to here, forward slashes.
+	const norm = (f) => relative(process.cwd(), resolve(f)).replace(/\\/g, '/');
+	const known = new Set(files.map(norm));
+	const additionFiles = new Set(files.map(norm).filter((f) => kindOf(f) === 'addition'));
+	if (existsSync('data')) {
+		for (const f of jsonFilesUnder('data')) {
+			if (kindOf(f) === 'addition') additionFiles.add(norm(f));
+		}
 	}
+	const additions = [];
+	for (const path of additionFiles) {
+		try {
+			additions.push({ path, json: JSON.parse(readFileSync(path, 'utf8')) });
+		} catch {
+			// Reported above as not valid JSON, if it is one of the checked files.
+		}
+	}
+	let upstream;
+	try {
+		upstream = await loadUpstream({ ofd: options.ofd, spoolmandb: options.spoolmandb });
+	} catch (err) {
+		console.error(`Could not load the upstream catalogs: ${err.message}`);
+		process.exit(2);
+	}
+	findDuplicates(additions, upstream)
+		.filter((p) => known.has(p.path))
+		.forEach(report);
 }
 if (count > 0) {
 	console.log(`\n${count} problem${count === 1 ? '' : 's'} in ${files.length} file(s).`);
