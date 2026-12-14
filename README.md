@@ -1,4 +1,4 @@
-# 🧵 Rollcall DB
+# 🧵 Rollcall Filament Database
 
 A community filament database for [Rollcall](https://github.com/tronyx/rollcall), the self-hosted inventory for your 3D-printing filament.
 
@@ -37,4 +37,4 @@ Don't open an issue to report a security vulnerability, because issues are publi
 
 [MIT](LICENSE.md).
 
-Rollcall DB builds on the Open Filament Database (SimplyPrint ApS and the Open Filament Database contributors) and SpoolmanDB (Donkie), both under the MIT license. Their notices are in [NOTICE.md](NOTICE.md).
+The Rollcall Filament Database builds on the Open Filament Database (SimplyPrint ApS and the Open Filament Database contributors) and SpoolmanDB (Donkie), both under the MIT license. Their notices are in [NOTICE.md](NOTICE.md).
