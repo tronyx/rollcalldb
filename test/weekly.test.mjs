@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildWeeklyReport } from '../scripts/weekly.mjs';
+import { ofdKeys } from '../scripts/lib/keys.mjs';
 import { loadUpstream } from '../scripts/lib/upstream.mjs';
 
 const fixturePath = (name) =>
@@ -99,6 +100,56 @@ test('an addition now upstream is listed with the upstream record', () => {
 	assert.match(report.markdown, /v-galaxy-black/);
 	assert.match(report.markdown, /Galaxy Black/);
 	assert.match(report.markdown, /gaps/);
+});
+
+test('an addition in another product line of an upstream color is not listed', () => {
+	const silk = {
+		id: 'v-sunlu-silk-black',
+		source: 'ofd',
+		brand: 'Sunlu',
+		material: 'PLA',
+		product: 'PLA Silk',
+		color: 'Black',
+		keys: ofdKeys('Sunlu', 'PLA', 'PLA Silk', 'Black'),
+		sizes: [],
+		fields: {}
+	};
+	const matte = addition({ brand: 'Sunlu', product: 'PLA Matte', color: 'Black' });
+	const report = buildWeeklyReport({
+		corrections: [],
+		additions: [{ path: 'data/additions/sunlu/pla-matte-black.json', json: matte }],
+		upstream: [silk]
+	});
+	assert.equal(report.items, 0);
+	// The same line is.
+	const same = buildWeeklyReport({
+		corrections: [],
+		additions: [
+			{ path: 'data/additions/sunlu/pla-silk-black.json', json: { ...matte, product: 'PLA Silk' } }
+		],
+		upstream: [silk]
+	});
+	assert.equal(same.items, 1);
+});
+
+test("an upstream record without a line in a named line's group does not list another line", () => {
+	const rec = (id, source, product) => ({
+		id,
+		source,
+		brand: 'Sunlu',
+		material: 'PLA',
+		product,
+		color: 'Black',
+		keys: source === 'spoolmandb' ? ['sunlu|pla|black'] : ofdKeys('Sunlu', 'PLA', product, 'Black'),
+		sizes: [],
+		fields: {}
+	});
+	const silk = rec('v-sunlu-silk-black', 'ofd', 'PLA Silk');
+	const plain = rec('spoolmandb:sunlu_pla_black', 'spoolmandb', 'PLA');
+	const matte = addition({ brand: 'Sunlu', product: 'PLA Matte', color: 'Black' });
+	const additions = [{ path: 'data/additions/sunlu/pla-matte-black.json', json: matte }];
+	assert.equal(buildWeeklyReport({ corrections: [], additions, upstream: [silk, plain] }).items, 0);
+	assert.equal(buildWeeklyReport({ corrections: [], additions, upstream: [plain] }).items, 1);
 });
 
 test('both lists count together', () => {

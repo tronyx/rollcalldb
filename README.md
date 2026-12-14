@@ -17,7 +17,7 @@ Rollcall reads this database as a third catalog source, after OFD and SpoolmanDB
 2. Additions show up in search as their own entries.
 3. If OFD or SpoolmanDB later adds the same filament, theirs wins, and the addition only fills in values they don't have.
 
-Rollcall refreshes its catalog every day, so a change merged here reaches Rollcall users within a day.
+Changes are merged into `develop` and published when `develop` is merged into `main`. Rollcall refreshes its catalog every day, so a change reaches Rollcall users within a day of being published.
 
 ## 📦 The published file
 

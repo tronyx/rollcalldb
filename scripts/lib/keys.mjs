@@ -17,18 +17,43 @@ const splitWhitespace = (s) => s.split(WS_RUN).filter((w) => w !== '');
 // eq_ignore_ascii_case: only A-Z fold.
 const asciiLower = (s) => s.replace(/[A-Z]/g, (c) => c.toLowerCase());
 
+/** Only letters and digits, lowercase. */
+const squash = (p) =>
+	Array.from(p)
+		.filter((c) => ALPHANUMERIC.test(c))
+		// One character at a time, like Rust: no final-sigma rule.
+		.map((c) => c.toLowerCase())
+		.join('');
+
 /** Brand, material and color with only letters and digits, lowercase, joined by `|`. */
 export function matchKey(brand, material, color) {
-	return [brand, material, color]
-		.map((p) =>
-			Array.from(p)
-				.filter((c) => ALPHANUMERIC.test(c))
-				// One character at a time, like Rust: no final-sigma rule.
-				.map((c) => c.toLowerCase())
-				.join('')
-		)
-		.join('|');
+	return [brand, material, color].map(squash).join('|');
 }
+
+/**
+ * A product line as names compare, like Rollcall's findMatch
+ * (frontend/src/lib/util/shareFilament.ts) and its catalog search: without
+ * the brand's words and the material word, squashed like a key ("Sunlu PLA
+ * Matte" and "PLA Matte" are both "matte"). Only the material, or no product
+ * name, is no line ('').
+ */
+export function productLine(product, brand, material) {
+	const drop = new Set([...splitWhitespace(brand), material].map(squash));
+	return splitWhitespace(product ?? '')
+		.map(squash)
+		.filter((w) => w && !drop.has(w))
+		.join('');
+}
+
+/** A record's product line: SpoolmanDB names none, its product being the material. */
+export const recordLine = (source, brand, material, product) =>
+	source === 'spoolmandb' ? '' : productLine(product, brand, material);
+
+/**
+ * Two product lines are of one filament when they're the same or either is
+ * none: "PLA Matte" and "PLA Silk" in Black are two filaments.
+ */
+export const sameLine = (a, b) => a === '' || b === '' || a === b;
 
 /**
  * A color's keys: by its name, and by its product line (without the

@@ -129,7 +129,7 @@ function editAddition({ json: correction, upstream, additions, existing, brands 
 		return fail({
 			path: '(issue)',
 			field: 'upstream_id',
-			message: `"${id}" is not an addition in this repository; the id looks like rollcall:additions/brand/filament`
+			message: `"${id}" is not an addition in this repository; the id looks like rollcall:data/additions/<brand>/<file>.json`
 		});
 	}
 	const { json, problems } = applyFields(target, correction.fields);
@@ -216,7 +216,7 @@ export function evaluate({
 		return fail({
 			path: file,
 			field: '(path)',
-			message: `was already added as ${file}. To change it, use Correct a filament with the id rollcall:${pathKey(file)}`
+			message: `was already added as ${file}. To change it, use Correct a filament with the id rollcall:${file}`
 		});
 	}
 	if (template === 'correction' && corrections.some((c) => c.path === file)) {

@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { findDuplicates } from '../scripts/lib/duplicates.mjs';
+import { matchKey, ofdKeys } from '../scripts/lib/keys.mjs';
 import { loadUpstream } from '../scripts/lib/upstream.mjs';
 
 const fixturePath = (name) =>
@@ -177,4 +178,84 @@ test('a range with one end keeps it as [min, null] or [null, max]', async () => 
 	assert.equal('nozzle_temp_c' in f('v-none'), false);
 	assert.equal('bed_temp_c' in f('v-none'), false);
 	assert.equal('print_speed_mm_s' in f('v-none'), false);
+});
+
+// Upstream records as loadUpstream makes them, for Sunlu's lines.
+const record = (id, source, product, color) => ({
+	id,
+	source,
+	brand: 'Sunlu',
+	material: 'PLA',
+	product,
+	color,
+	keys:
+		source === 'spoolmandb'
+			? [matchKey('Sunlu', 'PLA', color)]
+			: ofdKeys('Sunlu', 'PLA', product, color),
+	sizes: [],
+	fields: {}
+});
+const matte = (change = {}) =>
+	addition({ brand: 'Sunlu', material: 'PLA', product: 'PLA Matte', color: 'Black', ...change });
+
+test('another product line in the same color is a filament of its own', () => {
+	const silk = record('v-sunlu-silk-black', 'ofd', 'PLA Silk', 'Black');
+	assert.deepEqual(findDuplicates([file('data/additions/sunlu/m.json', matte())], [silk]), []);
+	// With the brand in the product name, too.
+	const named = matte({ product: 'Sunlu PLA Matte' });
+	assert.deepEqual(findDuplicates([file('data/additions/sunlu/m.json', named)], [silk]), []);
+});
+
+test('the same product line, or a record without one, is still a duplicate', () => {
+	const same = record('v-sunlu-matte-black', 'ofd', 'PLA Matte', 'Black');
+	const problems = findDuplicates([file('m.json', matte())], [same]);
+	assert.equal(problems.length, 1, JSON.stringify(problems));
+	assert.match(problems[0].message, /v-sunlu-matte-black/);
+
+	const plain = record('spoolmandb:sunlu_pla_black', 'spoolmandb', 'PLA', 'Black');
+	const plainProblems = findDuplicates([file('m.json', matte())], [plain]);
+	assert.equal(plainProblems.length, 1, JSON.stringify(plainProblems));
+	assert.match(plainProblems[0].message, /spoolmandb:sunlu_pla_black/);
+
+	// An addition without a line matches any line.
+	const silk = record('v-sunlu-silk-black', 'ofd', 'PLA Silk', 'Black');
+	assert.equal(findDuplicates([file('m.json', matte({ product: '' }))], [silk]).length, 1);
+	assert.equal(findDuplicates([file('m.json', matte({ product: 'PLA' }))], [silk]).length, 1);
+});
+
+test('two additions in other product lines of one color are both fine', () => {
+	const a = file('a.json', matte());
+	const b = file('b.json', matte({ product: 'PLA Silk' }));
+	assert.deepEqual(findDuplicates([a, b], []), []);
+	const c = file('c.json', matte({ product: 'PLA' }));
+	assert.equal(findDuplicates([a, c], []).length, 2);
+	const d = file('d.json', matte({ product: 'Sunlu PLA Matte' }));
+	assert.equal(findDuplicates([a, d], []).length, 2);
+});
+
+// Rollcall's search folds a record without a line into the hit of the named
+// line it shares a key with, so it stands for that line there.
+test('a record without a line that shares a key with a named line belongs to that line', () => {
+	const silk = record('v-sunlu-silk-black', 'ofd', 'PLA Silk', 'Black');
+	const plain = record('spoolmandb:sunlu_pla_black', 'spoolmandb', 'PLA', 'Black');
+	assert.deepEqual(findDuplicates([file('m.json', matte())], [silk, plain]), []);
+	// Alone, it still blocks any line.
+	assert.equal(findDuplicates([file('m.json', matte())], [plain]).length, 1);
+	// An addition without a line is still the same as both.
+	const none = findDuplicates([file('m.json', matte({ product: '' }))], [silk, plain]);
+	assert.equal(none.length, 2, JSON.stringify(none));
+	// The same line as the one it belongs to is still a duplicate of both.
+	const same = findDuplicates([file('m.json', matte({ product: 'PLA Silk' }))], [silk, plain]);
+	assert.equal(same.length, 2, JSON.stringify(same));
+});
+
+test('a record without a line between two named lines blocks no named line', () => {
+	const silk = record('v-sunlu-silk-black', 'ofd', 'PLA Silk', 'Black');
+	const glow = record('v-sunlu-glow-black', 'ofd', 'PLA Glow', 'Black');
+	const plain = record('spoolmandb:sunlu_pla_black', 'spoolmandb', 'PLA', 'Black');
+	assert.deepEqual(findDuplicates([file('m.json', matte())], [silk, glow, plain]), []);
+	assert.equal(
+		findDuplicates([file('m.json', matte({ product: '' }))], [silk, glow, plain]).length,
+		3
+	);
 });

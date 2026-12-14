@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { matchKey, materialCode, ofdKeys, productName } from '../scripts/lib/keys.mjs';
+import { matchKey, materialCode, ofdKeys, productLine, productName } from '../scripts/lib/keys.mjs';
 
 const cases = JSON.parse(
 	readFileSync(new URL('./fixtures/match-keys.json', import.meta.url), 'utf8')
@@ -46,4 +46,24 @@ test('SpoolmanDB material names become Rollcall codes', () => {
 	assert.equal(materialCode('PLA+'), 'PLA+');
 	assert.equal(materialCode('PEKK'), 'PEKK');
 	assert.equal(materialCode(' pla '), 'PLA');
+});
+
+// The same cases as Rollcall's findMatch tests (frontend/src/lib/util/shareFilament.test.ts).
+test('a product line drops the brand and material words', () => {
+	assert.equal(productLine('PLA Matte', 'Sunlu', 'PLA'), 'matte');
+	assert.equal(productLine('Sunlu PLA Matte', 'Sunlu', 'PLA'), 'matte');
+	assert.equal(productLine('PLA Silk', 'SUNLU', 'pla'), 'silk');
+	assert.equal(productLine('PLA Glow', 'Sunlu', 'PLA'), 'glow');
+	assert.equal(productLine('PLA Basic', 'Sunlu', 'PLA'), 'basic');
+	assert.equal(productLine('PolyLite PETG', 'Polymaker', 'PETG'), 'polylite');
+	assert.equal(productLine('Prusament PLA Blend', 'Prusament', 'PLA'), 'blend');
+	assert.equal(productLine('Bambu PLA Silk+', 'Bambu Lab', 'PLA'), 'silk');
+});
+
+test('only the material, or no product name, is no line', () => {
+	assert.equal(productLine('PLA', 'Sunlu', 'PLA'), '');
+	assert.equal(productLine('', 'Sunlu', 'PLA'), '');
+	assert.equal(productLine(null, 'Sunlu', 'PLA'), '');
+	assert.equal(productLine(undefined, 'Sunlu', 'PLA'), '');
+	assert.equal(productLine('Sunlu', 'Sunlu', 'PLA'), '');
 });
