@@ -1,0 +1,91 @@
+name: ✏️ Correct a filament
+description: A wrong value in a filament Rollcall shows from the Open Filament Database or SpoolmanDB.
+labels: ['correction']
+# The ids below are the names Rollcall's "Suggest a correction" link fills in,
+# and scripts/lib/form.mjs reads the labels. Change one, change the other.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for fixing a value! Rollcall checks what you write here and opens a pull request for you. If something is wrong, it comments below to say what to fix. Edit this issue and it checks again.
+
+        **Every new value must come from the label, the box or the maker's page.** If Rollcall's AI read the values for you, check each one before you send it.
+
+  - type: input
+    id: upstream_id
+    attributes:
+      label: Filament id
+      description: The id Rollcall shows for the filament. For a filament only in SpoolmanDB it starts with `spoolmandb:`. For one added in this repository it starts with `rollcall:`.
+      placeholder: sunlu-pla-matte-black
+    validations:
+      required: true
+
+  - type: textarea
+    id: field_changes
+    attributes:
+      label: What to change
+      description: |
+        One change per line, as `field = new value`. Numbers, true, false and lists such as [200, 230] are written as they are. Text is written without quotes.
+        Fields: nozzle_temp_c, bed_temp_c, print_speed_mm_s (each as [min, max]), drying.temp_c, drying.time_min, density_g_cm3, td_value, finish, translucent, glow, abrasive, discontinued, color_hex, color_hexes, multi_color.
+        For one size, give its weight and diameter: sizes[1000,1.75].empty_spool_g. Size fields: weight_g, empty_spool_g, spool_material, refill, spool_dimensions_mm, barcodes, discontinued.
+      placeholder: |
+        nozzle_temp_c = [200, 230]
+        sizes[1000,1.75].empty_spool_g = 150
+        finish = matte
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Renaming (only if the name is wrong)
+
+        Fill in only the names that are wrong. A rename needs proof: a link on the brand's own website, or a photo of the label or box below. It can't make the filament the same as another one.
+
+  - type: input
+    id: new_brand
+    attributes:
+      label: Correct brand
+      description: The brand as the maker writes it.
+
+  - type: input
+    id: new_material
+    attributes:
+      label: Correct material
+      description: The material code, such as PLA or PETG.
+
+  - type: input
+    id: new_product
+    attributes:
+      label: Correct product line
+      description: The product line, without the color.
+
+  - type: input
+    id: new_color
+    attributes:
+      label: Correct color name
+      description: The color, as the maker names it.
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: What is wrong, and where the right value comes from.
+      placeholder: The maker's page says 200–230 °C.
+    validations:
+      required: true
+
+  - type: input
+    id: evidence_url
+    attributes:
+      label: Evidence link
+      description: An https:// link to the maker's page, data sheet or other proof of the right value.
+      placeholder: https://www.example.com/products/pla-matte
+    validations:
+      required: true
+
+  - type: textarea
+    id: photo
+    attributes:
+      label: Photo of the label or box
+      description: Drag an image in here. Needed for a rename if the evidence link is not on the brand's own website.

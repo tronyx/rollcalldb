@@ -1,0 +1,32 @@
+{
+  "version": "test",
+  "brands": [{ "id": "b-1", "name": "Acme" }],
+  "materials": [{ "id": "m-1", "brand_id": "b-1", "material": "PLA" }],
+  "filaments": [
+    {
+      "id": "f-max",
+      "brand_id": "b-1",
+      "material_id": "m-1",
+      "name": "Max Only",
+      "max_print_temperature": 220,
+      "max_bed_temperature": 60,
+      "max_print_speed": 150
+    },
+    {
+      "id": "f-min",
+      "brand_id": "b-1",
+      "material_id": "m-1",
+      "name": "Min Only",
+      "min_print_temperature": 190,
+      "min_bed_temperature": 0,
+      "min_print_speed": 30
+    },
+    { "id": "f-none", "brand_id": "b-1", "material_id": "m-1", "name": "None" }
+  ],
+  "variants": [
+    { "id": "v-max", "filament_id": "f-max", "name": "Red" },
+    { "id": "v-min", "filament_id": "f-min", "name": "Red" },
+    { "id": "v-none", "filament_id": "f-none", "name": "Red" }
+  ],
+  "sizes": []
+}

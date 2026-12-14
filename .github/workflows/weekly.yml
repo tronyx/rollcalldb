@@ -1,0 +1,43 @@
+name: Weekly check
+
+# Mondays, lists what needs a look and keeps one issue, "Weekly check", in
+# step with it: corrections whose upstream value has changed since they were
+# filed, and additions the Open Filament Database or SpoolmanDB now have. The
+# issue is opened or updated when there is something to list, and closed when
+# there is not.
+#
+# GitHub only runs the schedule on the default branch, develop, from its copy
+# of this file, and pauses it after 60 days without repository activity.
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+# Only the issue is written.
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    name: Weekly check
+    if: github.repository == 'tronyx/rollcalldb'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Check, and open, update or close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: node scripts/weekly.mjs --issue

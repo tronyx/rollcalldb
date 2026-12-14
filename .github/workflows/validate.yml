@@ -1,0 +1,142 @@
+name: Validate
+
+# Checks the files and the workflows themselves: formatting, Markdown, the
+# workflows (Lint), and every addition and correction, with the tests and the
+# checks against the live Open Filament Database and SpoolmanDB (Check data).
+#
+# A pull request opened by a workflow with the workflow's own token doesn't
+# start pull_request runs. So the workflow that turns a submission into a pull
+# request starts this one by hand on the branch (Run workflow, with the branch
+# in ref), and the result is posted on that branch's newest commit as a
+# commit status named "Check data", which is what the pull request shows.
+on:
+  pull_request:
+  push:
+    branches: [main, develop]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: The branch name or commit to check
+        required: true
+        type: string
+
+# Every job can only read the repository, except the two small jobs at the end
+# that write the commit status when the run is started by hand. They run no
+# code from the checked-out files, so that code can't forge the status.
+#
+# Actions from anyone but GitHub are pinned to a commit, not a tag, since a
+# tag can be moved to other code. The comment after each pin is its version,
+# which Dependabot reads and updates along with the commit.
+#
+# Every checkout has persist-credentials: false, so the workflow's token isn't
+# left in the checked-out repository's git settings. No job pushes with git.
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ inputs.ref || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Resolves the ref to one commit, marks it as running, and hands its SHA to
+  # every other job, so the status lands on exactly the commit that was
+  # checked even if the branch moves meanwhile. No checkout. Skipped unless
+  # started by hand; the jobs that need it then use the run's own commit.
+  status-start:
+    name: Mark the commit as running
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      statuses: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      REF: ${{ inputs.ref }}
+    outputs:
+      sha: ${{ steps.mark.outputs.sha }}
+    steps:
+      - id: mark
+        run: |
+          sha=$(gh api "repos/$GH_REPO/commits/$REF" --jq .sha)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          gh api "repos/$GH_REPO/statuses/$sha" -f state=pending -f context="Check data" \
+            -f description="Running" -f target_url="$GITHUB_SERVER_URL/$GH_REPO/actions/runs/$GITHUB_RUN_ID"
+
+  lint:
+    name: Lint
+    needs: status-start
+    if: always() && (needs.status-start.result == 'success' || needs.status-start.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.status-start.outputs.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Check the formatting
+        run: npx prettier --check .
+      # With the settings in .markdownlint.json.
+      - name: Lint the Markdown files
+        run: npx markdownlint-cli2 "**/*.md" "#node_modules"
+      # This workflow, including shellcheck on its scripts. Pinned, so a new
+      # release with new checks can't suddenly fail the job, and to its digest,
+      # since an image tag can be moved too. Dependabot doesn't update images
+      # used this way, so update the tag and digest by hand.
+      - name: Lint the workflows
+        uses: docker://rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667
+        with:
+          args: -color
+
+  check:
+    name: Check data
+    needs: status-start
+    if: always() && (needs.status-start.result == 'success' || needs.status-start.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.status-start.outputs.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      # Every file, against the live catalogs. A change in them can fail this
+      # on a commit that didn't touch the data; the weekly check lists those.
+      - name: Check the data against upstream
+        run: node scripts/validate.mjs --upstream
+
+  # Whatever happened to Lint and Check data, including a cancelled run. The
+  # status is success only when both passed.
+  status-end:
+    name: Post the result on the commit
+    needs: [lint, check, status-start]
+    if: always() && github.event_name == 'workflow_dispatch' && needs.status-start.outputs.sha != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      statuses: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      SHA: ${{ needs.status-start.outputs.sha }}
+      LINT: ${{ needs.lint.result }}
+      CHECK: ${{ needs.check.result }}
+    steps:
+      - run: |
+          if [ "$LINT" = success ] && [ "$CHECK" = success ]; then
+            state=success
+            description="The data is fine"
+          else
+            state=failure
+            description="The check did not pass"
+          fi
+          gh api "repos/$GH_REPO/statuses/$SHA" -f state="$state" -f context="Check data" \
+            -f description="$description" -f target_url="$GITHUB_SERVER_URL/$GH_REPO/actions/runs/$GITHUB_RUN_ID"

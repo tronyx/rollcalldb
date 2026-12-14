@@ -1,0 +1,14 @@
+{
+  "source": "ofd",
+  "upstream_id": "sunlu-pla-matte-morandi-green",
+  "fields": {
+    "sizes[1000,1.75].empty_spool_g": 150,
+    "nozzle_temp_c": [200, 230],
+    "drying.time_min": 240,
+    "color_hex": "#7A8B6F"
+  },
+  "reason": "The maker's page says 200-230 °C",
+  "evidence_url": "https://example.com/products/pla-matte",
+  "upstream_value_seen": { "nozzle_temp_c": [190, 220] },
+  "submitted_by": "octocat"
+}
