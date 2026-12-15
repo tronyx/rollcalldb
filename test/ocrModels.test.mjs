@@ -113,3 +113,14 @@ test('check: with no folder yet, the first download is written', async () => {
 	const result = await check({ dir, urls, fetch: fakeFetch(same), today: '2027-01-04' });
 	assert.deepEqual(result, { changed: true, folder: '2027-01-04' });
 });
+
+test('check: a failure on the second download only writes nothing', async () => {
+	const dir = makeDir();
+	const served = { ...same, [urls['text-detection.onnx']]: Buffer.from('changed') };
+	const failSecond = async (url) =>
+		url === urls['text-recognition.onnx']
+			? { ok: false, status: 500, arrayBuffer: async () => new ArrayBuffer(0) }
+			: fakeFetch(served)(url);
+	await assert.rejects(check({ dir, urls, fetch: failSecond, today: '2027-01-04' }), /500/);
+	assert.deepEqual(readdirSync(dir), ['2026-12-15']);
+});

@@ -45,8 +45,25 @@ jobs:
           cache: npm
       - run: npm ci
 
+      # A model pull request that is still open is the one to deal with. Without
+      # this, every week would open another one, with a new folder, for the same
+      # new files.
+      - name: Look for an open model pull request
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          open=$(gh pr list --base "$BASE" --state open --json number,headRefName \
+            --jq '[.[] | select(.headRefName | startswith("ocr-models-")) | "#\(.number)"] | join(", ")')
+          if [ -n "$open" ]; then
+            echo "A model pull request is still open ($open). Nothing to do until it is merged or closed."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Download the models and compare
         id: models
+        if: steps.open.outputs.skip != 'true'
         run: node scripts/ocr-models.mjs
 
       # A run on the same day that already pushed the branch, or has its pull
@@ -92,5 +109,6 @@ jobs:
           FOLDER: ${{ steps.models.outputs.folder }}
         run: |
           branch="ocr-models-$FOLDER"
+          # shellcheck disable=SC2016 # the backticks are Markdown, not a command
           body=$(printf 'The OCR model files at the author'\''s site have changed. This adds them in a new folder, `ocr/%s/`, with a `SHA256SUMS` file. Older folders are not changed.\n\nBefore merging:\n\n- Rollcall pins one folder and the hashes of its files, so it has to be changed to the new folder and hashes, and tested with them.\n- Checks do not start on a pull request opened by this workflow. Start them by hand (Actions, Validate, Run workflow, with the branch `%s`).\n' "$FOLDER" "$branch")
           gh pr create --base "$BASE" --head "$branch" --title "New OCR models $FOLDER" --body "$body"
