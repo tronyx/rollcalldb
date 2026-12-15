@@ -9,6 +9,8 @@ Each dated folder holds one version of the files, with a `SHA256SUMS` file in `s
 
 A dated folder is never changed or deleted, so a Rollcall release that points at one folder keeps working. A new version of the models gets a new folder. Once released, the files are served at `https://tronyx.github.io/rollcalldb/ocr/<date>/<file>`.
 
+Every Monday the OCR models workflow downloads the author's two files and compares their hashes with the newest folder's `SHA256SUMS`. When either differs, it opens a pull request into `develop` that adds a new dated folder. Rollcall has to be changed to the new folder and hashes before that pull request is merged.
+
 ## License
 
 Ocrs models (<https://github.com/robertknight/ocrs-models>), trained on the HierText dataset by Google Research. Licensed under CC BY-SA 4.0.

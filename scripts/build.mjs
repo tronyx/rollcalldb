@@ -1,4 +1,5 @@
-// Builds dist/filaments.json, the file Rollcall reads, from data/.
+// Builds dist/filaments.json, the file Rollcall reads, from data/, and copies
+// the OCR model folders from ocr/ to dist/ocr/.
 //
 //   node scripts/build.mjs [--data <dir>] [--out <file>]
 //
