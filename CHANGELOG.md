@@ -6,6 +6,10 @@ Changes waiting on `develop` are listed under **Unreleased**.
 
 ## Unreleased
 
+### Fixed
+
+- **Matching**: SpoolmanDB names AzureFilm's ABS Plus "Plus BLACK" and so on under ABS, so since the PLA+ change it no longer matched the Open Filament Database's ABS Plus. A "Plus" in front of a SpoolmanDB color now also counts as part of the material, as Rollcall does (`test/fixtures/spoolmandb-keys.json` holds the cases both share).
+
 ### Changed
 
 - **Matching**: PLA and PLA+ (and any material with a `+`) are two materials, so a PLA is no longer a duplicate of a PLA+ in the same color. "Plus" counts as `+`, and a filament whose product name says PLA+ is a PLA+ even when its material is PLA, as the Open Filament Database often has it.
