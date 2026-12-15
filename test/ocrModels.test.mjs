@@ -7,6 +7,7 @@ import {
 	mkdtempSync,
 	readdirSync,
 	readFileSync,
+	unlinkSync,
 	writeFileSync
 } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -123,4 +124,54 @@ test('check: a failure on the second download only writes nothing', async () => 
 			: fakeFetch(served)(url);
 	await assert.rejects(check({ dir, urls, fetch: failSecond, today: '2027-01-04' }), /500/);
 	assert.deepEqual(readdirSync(dir), ['2026-12-15']);
+});
+
+test('check: a newest folder without SHA256SUMS is a clear error naming it', async () => {
+	const dir = makeDir();
+	unlinkSync(join(dir, '2026-12-15', 'SHA256SUMS'));
+	await assert.rejects(
+		check({ dir, urls, fetch: fakeFetch(same), today: '2027-01-04' }),
+		(err) =>
+			/2026-12-15/.test(err.message) &&
+			/SHA256SUMS/.test(err.message) &&
+			!/ENOENT/.test(err.message)
+	);
+	assert.deepEqual(readdirSync(dir), ['2026-12-15']);
+});
+
+/** A fetch that never answers but rejects when its signal aborts, like the real one. */
+const hangingFetch = (url, { signal } = {}) =>
+	new Promise((_, reject) => {
+		signal?.addEventListener('abort', () => reject(signal.reason));
+	});
+
+test('check: a download that takes too long is given up on with a clear error', async () => {
+	const dir = makeDir();
+	await assert.rejects(
+		check({ dir, urls, fetch: hangingFetch, today: '2027-01-04', timeoutMs: 20 }),
+		(err) => /text-detection\.onnx/.test(err.message) && /timed out|too long/i.test(err.message)
+	);
+	assert.deepEqual(readdirSync(dir), ['2026-12-15']);
+});
+
+test('check: the timeout also covers reading the body', async () => {
+	const dir = makeDir();
+	const slowBody = async (url, { signal }) => ({
+		ok: true,
+		status: 200,
+		arrayBuffer: () =>
+			new Promise((_, reject) => signal.addEventListener('abort', () => reject(signal.reason)))
+	});
+	await assert.rejects(
+		check({ dir, urls, fetch: slowBody, today: '2027-01-04', timeoutMs: 20 }),
+		/timed out/i
+	);
+});
+
+test('check: other fetch errors still pass through', async () => {
+	const dir = makeDir();
+	const broken = async () => {
+		throw new Error('getaddrinfo ENOTFOUND');
+	};
+	await assert.rejects(check({ dir, urls, fetch: broken, today: '2027-01-04' }), /ENOTFOUND/);
 });
