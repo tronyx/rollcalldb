@@ -1,0 +1,114 @@
+name: OCR models
+
+# Mondays, downloads the two OCR model files from the author's site and
+# compares them with the newest folder in ocr/. When either has changed, this
+# writes a new dated folder, ocr/<date>/, pushes the branch ocr-models-<date>
+# and opens a pull request into develop. Old folders are never changed.
+#
+# A pull request opened with the built-in token starts no workflows, so its
+# checks have to be started by hand. Rollcall has to be changed too: it pins one
+# folder and the hashes of its files.
+#
+# GitHub only runs the schedule on the default branch, develop, from its copy
+# of this file, and pauses it after 60 days without repository activity. The
+# repository setting Actions > General > "Allow GitHub Actions to create and
+# approve pull requests" must be on, or the pull request can't be opened.
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write # push the branch
+  pull-requests: write
+
+concurrency:
+  group: ocr-models
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check the models
+    if: github.repository == 'tronyx/rollcalldb'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BASE: develop
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: develop
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      # A model pull request that is still open is the one to deal with. Without
+      # this, every week would open another one, with a new folder, for the same
+      # new files.
+      - name: Look for an open model pull request
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          open=$(gh pr list --base "$BASE" --state open --json number,headRefName \
+            --jq '[.[] | select(.headRefName | startswith("ocr-models-")) | "#\(.number)"] | join(", ")')
+          if [ -n "$open" ]; then
+            echo "A model pull request is still open ($open). Nothing to do until it is merged or closed."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Download the models and compare
+        id: models
+        if: steps.open.outputs.skip != 'true'
+        run: node scripts/ocr-models.mjs
+
+      # A run on the same day that already pushed the branch, or has its pull
+      # request open, is left alone rather than failing on the push.
+      - name: Look for an earlier branch or pull request
+        id: existing
+        if: steps.models.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FOLDER: ${{ steps.models.outputs.folder }}
+        run: |
+          branch="ocr-models-$FOLDER"
+          pr=$(gh pr list --head "$branch" --base "$BASE" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ] || git ls-remote --exit-code --heads "https://github.com/$GH_REPO.git" "$branch" > /dev/null; then
+            echo "The branch $branch or a pull request for it exists already (${pr:-no pull request}). Nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Push the branch
+        if: steps.models.outputs.changed == 'true' && steps.existing.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FOLDER: ${{ steps.models.outputs.folder }}
+        run: |
+          branch="ocr-models-$FOLDER"
+          git switch --create "$branch"
+          git add -- "ocr/$FOLDER"
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "New OCR models $FOLDER"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" \
+            push "https://github.com/$GH_REPO.git" "$branch"
+
+      - name: Open the pull request
+        if: steps.models.outputs.changed == 'true' && steps.existing.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FOLDER: ${{ steps.models.outputs.folder }}
+        run: |
+          branch="ocr-models-$FOLDER"
+          # shellcheck disable=SC2016 # the backticks are Markdown, not a command
+          body=$(printf 'The OCR model files at the author'\''s site have changed. This adds them in a new folder, `ocr/%s/`, with a `SHA256SUMS` file. Older folders are not changed.\n\nBefore merging:\n\n- Rollcall pins one folder and the hashes of its files, so it has to be changed to the new folder and hashes, and tested with them.\n- Checks do not start on a pull request opened by this workflow. Start them by hand (Actions, Validate, Run workflow, with the branch `%s`).\n' "$FOLDER" "$branch")
+          gh pr create --base "$BASE" --head "$branch" --title "New OCR models $FOLDER" --body "$body"
