@@ -9,13 +9,12 @@ import { gunzipSync } from 'node:zlib';
 import {
 	guessFinish,
 	guessMultiColor,
-	matchKey,
 	materialCode,
 	ofdKeys,
-	keyMaterial,
 	ofdMaterialCode,
 	productName,
-	rustTrim as trim
+	rustTrim as trim,
+	spoolmandbKeys
 } from './keys.mjs';
 
 export const DEFAULT_OFD = 'https://api.openfilamentdatabase.org/json/all.json.gz';
@@ -238,7 +237,8 @@ export function parseSpoolmanDb(rows) {
 		// The row id ends with the weight, diameter and spool type.
 		const parts = String(r.id).split('_');
 		const colorId = parts.slice(0, Math.max(parts.length - 3, 1)).join('_');
-		const key = matchKey(brand, keyMaterial(material, String(r.material)), name);
+		const keys = spoolmandbKeys(brand, material, String(r.material), name);
+		const key = keys[0];
 		if (index.has(key)) {
 			if (size) records[index.get(key)].sizes.push(size);
 			continue;
@@ -287,7 +287,7 @@ export function parseSpoolmanDb(rows) {
 			material,
 			product: trim(String(r.material)),
 			color: name,
-			keys: [key],
+			keys,
 			sizes: size ? [size] : [],
 			fields
 		});
