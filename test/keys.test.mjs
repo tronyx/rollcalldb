@@ -7,7 +7,8 @@ import {
 	materialCode,
 	ofdKeys,
 	productLine,
-	productName
+	productName,
+	spoolmandbKeys
 } from '../scripts/lib/keys.mjs';
 
 const cases = JSON.parse(
@@ -25,6 +26,23 @@ for (const [i, c] of cases.entries()) {
 		assert.equal(matchKey(c.brand, keyMaterial(c.material, c.product), c.color), c.keys[0]);
 	});
 }
+
+const spoolmandbCases = JSON.parse(
+	readFileSync(new URL('./fixtures/spoolmandb-keys.json', import.meta.url), 'utf8')
+);
+
+for (const [i, c] of spoolmandbCases.entries()) {
+	test(`spoolmandbKeys case ${i}: ${c.brand} | ${c.material} | ${c.written} | ${c.name}`, () => {
+		assert.deepEqual(spoolmandbKeys(c.brand, c.material, c.written, c.name), c.keys);
+	});
+}
+
+test('a Plus in front of a SpoolmanDB color can be the material', () => {
+	const azure = spoolmandbKeys('AzureFilm', 'ABS', 'ABS', 'Plus BLACK');
+	assert.ok(azure.includes(ofdKeys('AzureFilm', 'ABS', 'ABS Plus', 'Black')[0]));
+	const tecbears = spoolmandbKeys('TECBEARS', 'PLA', 'PLA', 'Plus High Speed Grey');
+	assert.ok(tecbears.includes(ofdKeys('TECBEARS', 'PLA', 'Plus High Speed PLA', 'Grey')[1]));
+});
 
 test('eSUN and Esun match', () => {
 	assert.equal(matchKey('eSUN', 'PLA', 'Black'), matchKey('Esun', 'PLA', 'Black'));

@@ -81,6 +81,24 @@ export function keyMaterial(material, product) {
 }
 
 /**
+ * A SpoolmanDB color's keys, like Rollcall's spoolmandb_keys. Its product
+ * is the material as written, so its "ABS+" (code ABS) stays an ABS+. A
+ * "Plus" in front of the color may belong to the material, so such a color
+ * has a second key with it there: AzureFilm's ABS "Plus BLACK" is the Black
+ * of its ABS Plus, an ABS+, while TECBEARS' PLA "Plus High Speed Grey" is
+ * the Open Filament Database's "Plus High Speed PLA" in Grey.
+ */
+export function spoolmandbKeys(brand, material, written, name) {
+	const key = keyMaterial(material, written);
+	const keys = [matchKey(brand, key, name)];
+	const [first, ...rest] = plusWords(name);
+	if (first === '+' && rest.length > 0) {
+		keys.push(matchKey(brand, squash(key).endsWith('+') ? key : `${key}+`, rest.join(' ')));
+	}
+	return keys;
+}
+
+/**
  * A color's keys: by its name, and by its product line (without the
  * material word) and name: "PolyLite PETG", "Blue" is also "PolyLite Blue".
  */
