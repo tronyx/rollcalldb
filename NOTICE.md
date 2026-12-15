@@ -21,3 +21,13 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Ocrs models
+
+<https://github.com/robertknight/ocrs-models>
+
+The `ocr/` folder holds copies of the Ocrs text detection and text recognition models, which Rollcall downloads to read spool labels. They are not under the MIT license above. They are under the [Creative Commons Attribution-ShareAlike 4.0 license (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), which they inherit from the HierText dataset they were trained on.
+
+Ocrs models (<https://github.com/robertknight/ocrs-models>), trained on the HierText dataset by Google Research. Licensed under CC BY-SA 4.0.
+
+The files are copied unchanged.

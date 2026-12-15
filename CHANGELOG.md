@@ -16,4 +16,5 @@ Changes waiting on `develop` are listed under **Unreleased**.
 
 ### Added
 
+- **OCR models**: the site now serves the two models Rollcall uses to read spool labels, in dated folders under `ocr/` (`ocr/2026-12-15/` first) that are never changed or deleted, with a `SHA256SUMS` file each. The models are under CC BY-SA 4.0, not MIT; `NOTICE.md` has the attribution.
 - **Repository**: the repository's setup: license and notices (the Open Filament Database and SpoolmanDB), code of conduct, security policy, pull request template, issue chooser, Dependabot, and the Prettier and markdownlint checks (`npm run check`).

@@ -7,11 +7,13 @@
 // The checks against upstream (--upstream) are not part of the build.
 
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { dirname, relative, resolve } from 'node:path';
+import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { jsonFilesUnder, readAndCheck } from './lib/files.mjs';
 import { catalogOf, serialize } from './lib/format.mjs';
+
+const defaultOcrDir = fileURLToPath(new URL('../ocr', import.meta.url));
 
 /** Which kind of record a file is, by where it is under the data folder. */
 function kindUnder(rel) {
@@ -23,11 +25,18 @@ function kindUnder(rel) {
 
 /**
  * Checks every file under dataDir and, when all are fine, builds the catalog
- * (and writes it to `out` when given). With any problem nothing is written.
- * @param {{ dataDir?: string, out?: string, now?: Date, commitsToday?: number }} [options]
+ * (and writes it to `out` when given, with the OCR model folders from `ocrDir`
+ * copied next to it into `ocr/`). With any problem nothing is written.
+ * @param {{ dataDir?: string, out?: string, ocrDir?: string, now?: Date, commitsToday?: number }} [options]
  * @returns {{ problems: import('./lib/files.mjs').Problem[], files: number, catalog?: any }}
  */
-export function build({ dataDir = 'data', out, now = new Date(), commitsToday = 1 } = {}) {
+export function build({
+	dataDir = 'data',
+	out,
+	ocrDir = defaultOcrDir,
+	now = new Date(),
+	commitsToday = 1
+} = {}) {
 	const files = existsSync(dataDir)
 		? jsonFilesUnder(dataDir)
 				.map((file) => ({ file, rel: relative(dataDir, file).replace(/\\/g, '/') }))
@@ -53,6 +62,10 @@ export function build({ dataDir = 'data', out, now = new Date(), commitsToday = 
 	if (out) {
 		mkdirSync(dirname(resolve(out)), { recursive: true });
 		writeFileSync(out, serialize(catalog));
+		// The OCR models Rollcall downloads: dated folders that are never changed.
+		if (existsSync(ocrDir)) {
+			cpSync(ocrDir, join(dirname(resolve(out)), 'ocr'), { recursive: true });
+		}
 	}
 	return { problems, files: files.length, catalog };
 }

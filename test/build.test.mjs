@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -98,4 +99,30 @@ test('an empty data folder builds empty lists', () => {
 	const built = JSON.parse(readFileSync(out, 'utf8'));
 	assert.deepEqual(built.additions, []);
 	assert.deepEqual(built.corrections, []);
+});
+
+test('build copies the OCR model folders into dist', () => {
+	const dir = tempDir();
+	const dist = join(dir, 'dist');
+	const result = build({
+		dataDir: fixtureData,
+		out: join(dist, 'filaments.json'),
+		now,
+		commitsToday: 1
+	});
+	assert.deepEqual(result.problems, []);
+	const folder = join(dist, 'ocr', '2026-12-15');
+	const sums = readFileSync(join(folder, 'SHA256SUMS'), 'utf8')
+		.split('\n')
+		.filter(Boolean)
+		.map((line) => line.split(/\s+\*?/));
+	assert.deepEqual(sums.map(([, name]) => name).sort(), [
+		'text-detection.onnx',
+		'text-recognition.onnx'
+	]);
+	for (const [hash, name] of sums) {
+		const file = join(folder, name);
+		assert.ok(existsSync(file), `${name} was not copied`);
+		assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'), hash);
+	}
 });
