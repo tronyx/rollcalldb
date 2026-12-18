@@ -1,0 +1,201 @@
+[
+  {
+    "brand": "3D Fuel",
+    "url": "https://www.3dfuel.com",
+    "platform": "shopify",
+    "enabled": true
+  },
+  {
+    "brand": "3DXTech",
+    "url": "https://www.3dxtech.com",
+    "platform": "shopify",
+    "enabled": true,
+    "include": "FGREEL|filament|\\b(?:ASA|ABS|PETG|PLA|PC|TPU|PEEK|PEI|PEKK|PA\\d*|PPS|PVDF|PP|HIPS)\\b"
+  },
+  {
+    "brand": "Amolen",
+    "url": "https://amolen.com",
+    "platform": "shopify",
+    "enabled": true
+  },
+  {
+    "brand": "Anycubic",
+    "url": "https://store.anycubic.com",
+    "platform": "shopify",
+    "enabled": true,
+    "diameter": 1.75
+  },
+  {
+    "brand": "Atomic Filament",
+    "url": "https://atomicfilament.com",
+    "platform": "shopify",
+    "enabled": true,
+    "title": "^(?<color>.+?)\\s+(?<product>(?:PLA|PETG|PCTG|ABS|ASA|Nylon|TPU)\\b.*?)\\s+Filament\\b",
+    "colorOption": "(?!)",
+    "hexInBody": "HEX COLOR:\\s*#([0-9A-F]{6})"
+  },
+  {
+    "brand": "AzureFilm",
+    "url": "https://azurefilm.com",
+    "platform": "woocommerce",
+    "enabled": true
+  },
+  {
+    "brand": "COEX 3D",
+    "url": "https://www.coex3d.com",
+    "platform": "shopify",
+    "enabled": true,
+    "include": "\\b(?:PLA|PETG|ABS|ASA|TPU|PCTG|Nylon|PC)\\b",
+    "title": "^(?<color>.+?)\\s+(?<product>(?:PLA|PETG|ABS|ASA|TPU|PCTG|Nylon|PC|Flame)\\b.*)$",
+    "colorOption": "(?!)"
+  },
+  {
+    "brand": "DuramiC 3D",
+    "url": "https://duramic3d.com",
+    "platform": "shopify",
+    "enabled": false,
+    "note": "Titles are long sales text, so product names come out wrong (\"TPU Blue\")."
+  },
+  {
+    "brand": "ELEGOO",
+    "url": "https://us.elegoo.com",
+    "platform": "shopify",
+    "enabled": false,
+    "diameter": 1.75,
+    "note": "The 1 kg listings give no weight; only the 5 and 10 kg bulk listings do."
+  },
+  {
+    "brand": "Eryone",
+    "url": "https://eryone3d.com",
+    "platform": "shopify",
+    "enabled": false,
+    "note": "Colors carry product and weight text (\"High speed-solid black-1KG\"), and many titles leave no product name."
+  },
+  {
+    "brand": "Fiberlogy",
+    "url": "https://fiberlogy.com",
+    "platform": "woocommerce",
+    "enabled": false,
+    "note": "The Store API gives only some attribute terms, so most diameters are missing; names are in Polish and German."
+  },
+  {
+    "brand": "Fillamentum",
+    "url": "https://shop.fillamentum.com",
+    "platform": "shopify",
+    "enabled": true,
+    "title": "^(?<product>[^\"]+?)\\s*\"(?<color>[^\"]+)\"",
+    "colorOption": "(?!)"
+  },
+  {
+    "brand": "FLASHFORGE",
+    "url": "https://www.flashforge.com",
+    "platform": "shopify",
+    "enabled": false,
+    "diameter": 1.75,
+    "note": "Most listings give no weight."
+  },
+  {
+    "brand": "Geeetech",
+    "url": "https://www.geeetech.com",
+    "platform": "shopify",
+    "enabled": false,
+    "note": "Titles carry sales text (\"HS-PLA High Speed Neat Winding Fast Printing\"), so the product names come out wrong."
+  },
+  {
+    "brand": "Hatchbox",
+    "url": "https://www.hatchbox3d.com",
+    "platform": "shopify",
+    "enabled": true,
+    "title": "^(?<color>.+?)\\s+(?<product>(?:MATTE\\s+|SILK\\s+)?(?:PLA|PETG|ABS|TPU|ASA|PC|PCTG|NYLON)\\b.*?)\\s+FILAMENT\\b",
+    "titleCase": true,
+    "colorOption": "(?!)"
+  },
+  {
+    "brand": "JAYO",
+    "url": "https://jayo3d.com",
+    "platform": "shopify",
+    "enabled": false,
+    "note": "Mostly multi-roll bundles, and no diameter in the listings."
+  },
+  {
+    "brand": "Kingroon",
+    "url": "https://kingroon.com",
+    "platform": "shopify",
+    "enabled": false,
+    "note": "Mostly bulk and mixed-color listings, with colors such as \"5KG White PLA + 5KG Black PLA\"."
+  },
+  {
+    "brand": "Numakers",
+    "url": "https://numakers.com",
+    "platform": "shopify",
+    "enabled": true
+  },
+  {
+    "brand": "Overture",
+    "url": "https://overture3d.com",
+    "platform": "shopify",
+    "enabled": true
+  },
+  {
+    "brand": "Polymaker",
+    "url": "https://us.polymaker.com",
+    "platform": "shopify",
+    "enabled": true
+  },
+  {
+    "brand": "Protopasta",
+    "url": "https://www.proto-pasta.com",
+    "platform": "shopify",
+    "enabled": true,
+    "title": [
+      "^(?<product>.+?\\b(?:HT)?(?:PLA|PETG|PC|TPU|ABS)\\+?)\\s+-\\s+(?<color>.+?)(?:\\s+colou?r)?$",
+      "^(?<color>.+?)\\s+(?<product>(?:Matte Fiber\\s+|High Strength Carbon Fiber\\s+|Carbon Fiber\\s+)?HT(?:PLA|PETG))$"
+    ],
+    "colorOption": "(?!)"
+  },
+  {
+    "brand": "Push Plastic",
+    "url": "https://www.pushplastic.com",
+    "platform": "shopify",
+    "enabled": true
+  },
+  {
+    "brand": "QIDI Tech",
+    "url": "https://qidi3d.com",
+    "platform": "shopify",
+    "enabled": true,
+    "diameter": 1.75
+  },
+  {
+    "brand": "Siraya Tech",
+    "url": "https://siraya.tech",
+    "platform": "shopify",
+    "enabled": true,
+    "diameter": 1.75
+  },
+  {
+    "brand": "SUNLU",
+    "url": "https://store.sunlu.com",
+    "platform": "shopify",
+    "enabled": false,
+    "diameter": 1.75,
+    "note": "Titles mix several products (\"[Bigger Size, Longer Use, No Waste] 3KG & 5KG ...\"), and colors repeat the product (\"PLA+ 2.0 | 2.0\")."
+  },
+  {
+    "brand": "Voxel PLA",
+    "url": "https://voxelpla.com",
+    "platform": "shopify",
+    "enabled": true,
+    "title": "^VOXEL\\s*(?:PLA|PETG)?\\+?\\s*(?<product>(?:GALAXY\\s+)?(?:PLA|PETG)\\+?\\s*HS)\\s*\\(Pro\\)\\s+(?<color>.+?)\\s+1\\.75\\s*mm",
+    "colorOption": "(?!)"
+  },
+  {
+    "brand": "ZIRO 3D",
+    "url": "https://ziro3d.com",
+    "platform": "shopify",
+    "enabled": false,
+    "title": "^ZIRO\\s+(?<product>[^,]+?)\\s+Filament\\b[^,]*,\\s*(?<color>[^,]+)$",
+    "colorOption": "(?!)",
+    "note": "Most titles give no weight, so most filaments are skipped."
+  }
+]
