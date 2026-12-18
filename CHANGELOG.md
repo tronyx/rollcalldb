@@ -17,6 +17,7 @@ Changes waiting on `develop` are listed under **Unreleased**.
 
 ### Added
 
+- **Shop watch**: a weekly check (`scripts/shop-watch.mjs`, run by the Shop watch workflow on Mondays) reads the public product lists of 17 filament shops (Shopify's `products.json` and the WooCommerce Store API, listed in `watch/shops.json`) and compares each with its recorded listing in `watch/seen/`. For each new filament that no catalog has, it writes a draft addition with only the values the shop states, and opens a draft pull request that also lists filaments gone from a shop. A shop's first run only records its listing; a run by hand with `backlog` set to a brand drafts that brand's whole gap. Ten more shops are listed but off, each with a note on why.
 - **OCR models**: the site now serves the two models Rollcall uses to read spool labels, in dated folders under `ocr/` (`ocr/2026-12-15/` first) that are never changed or deleted, with a `SHA256SUMS` file each. The models are under CC BY-SA 4.0, not MIT; `NOTICE.md` has the attribution.
 - **OCR models**: a weekly check (`scripts/ocr-models.mjs`, run by the OCR models workflow on Mondays) downloads the author's two files and, when either hash differs from the newest folder's, opens a pull request that adds a new dated folder.
 - **Repository**: the repository's setup: license and notices (the Open Filament Database and SpoolmanDB), code of conduct, security policy, pull request template, issue chooser, Dependabot, and the Prettier and markdownlint checks (`npm run check`).
