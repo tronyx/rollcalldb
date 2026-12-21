@@ -1,0 +1,3758 @@
+{
+  "brand": "3D Fuel",
+  "url": "https://www.3dfuel.com",
+  "products": [
+    {
+      "id": "1415255818352",
+      "handle": "standard-pla-daffodil-yellow-1-75mm",
+      "title": "Standard PLA+, Daffodil Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-daffodil-yellow-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755421352001",
+          "sku": "A1506",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Daffodil Yellow"]
+        },
+        {
+          "id": "40172941246529",
+          "sku": "A1706",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Daffodil Yellow"]
+        }
+      ]
+    },
+    {
+      "id": "1415256473712",
+      "handle": "standard-pla-island-fuchsia-1-75mm",
+      "title": "Standard PLA+, Island Fuchsia, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-island-fuchsia-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755421286465",
+          "sku": "A15E9",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Island Fuchsia"]
+        },
+        {
+          "id": "40172942131265",
+          "sku": "A17E9",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Island Fuchsia"]
+        }
+      ]
+    },
+    {
+      "id": "1415256703088",
+      "handle": "standard-pla-industrial-gray-1-75mm",
+      "title": "Standard PLA+, Industrial Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-industrial-gray-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755421188161",
+          "sku": "A1502",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Industrial Gray"]
+        },
+        {
+          "id": "40172943081537",
+          "sku": "A1702",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Industrial Gray"]
+        }
+      ]
+    },
+    {
+      "id": "1415257587824",
+      "handle": "standard-pla-midnight-black",
+      "title": "Standard PLA+, Midnight Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-midnight-black",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755421122625",
+          "sku": "A1501",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "40172943016001",
+          "sku": "A1701",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "40172943048769",
+          "sku": "A1901",
+          "values": ["Standard PLA+", "25 lb / 11.3 kg 1.75mm Spool", "Midnight Black"]
+        }
+      ]
+    },
+    {
+      "id": "1415257882736",
+      "handle": "standard-pla-standard-white-1-75mm",
+      "title": "Standard PLA+, Snow White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-standard-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755421057089",
+          "sku": "A1503",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Snow White"]
+        },
+        {
+          "id": "40172943179841",
+          "sku": "A1703",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Snow White"]
+        }
+      ]
+    },
+    {
+      "id": "1415261454448",
+      "handle": "3d-clean-1-75mm",
+      "title": "3D Clean Nozzle Cleaning Filament, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/3d-clean-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "12773369479280",
+          "sku": "D1A00",
+          "values": ["3D-Clean", "1.75mm 3D Clean Tube", "Natural"]
+        },
+        {
+          "id": "30299138031681",
+          "sku": "D1C00",
+          "values": ["3D-Clean", "25g 1.75mm 3D Clean Coil", "Natural"]
+        },
+        {
+          "id": "44481834942780",
+          "sku": "D1E00",
+          "values": ["3D-Clean", "100g 1.75mm 3D Clean Coil", "Natural"]
+        },
+        {
+          "id": "68654008435004",
+          "sku": "D1300",
+          "values": ["3D-Clean", "500g 1.75mm Spool", "Natural"]
+        },
+        {
+          "id": "53968852713788",
+          "sku": "D1500",
+          "values": ["3D-Clean", "1kg 1.75mm Spool", "Natural"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "1415272890480",
+      "handle": "pro-pla-natural-1-75mm",
+      "title": "Tough Pro PLA+, Natural, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-natural-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755409129537",
+          "sku": "A3500",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Natural"]
+        },
+        {
+          "id": "40172939608129",
+          "sku": "A3700",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Natural"]
+        },
+        {
+          "id": "40172939640897",
+          "sku": "A3900",
+          "values": ["Tough Pro PLA+", "25 lb / 11.3 kg 1.75mm Spool", "Natural"]
+        }
+      ]
+    },
+    {
+      "id": "1415273807984",
+      "handle": "pro-pla-industrial-gray",
+      "title": "Tough Pro PLA+, Industrial Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-industrial-gray",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755408539713",
+          "sku": "A3502",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Industrial Gray"]
+        },
+        {
+          "id": "40172938887233",
+          "sku": "A3702",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Industrial Gray"]
+        },
+        {
+          "id": "43663717892412",
+          "sku": "A3902",
+          "values": ["Tough Pro PLA+", "25 lb / 11.3 kg 1.75mm Spool", "Industrial Gray"]
+        }
+      ]
+    },
+    {
+      "id": "1415274266736",
+      "handle": "pro-pla-midnight-black-1-75mm",
+      "title": "Tough Pro PLA+, Midnight Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-midnight-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755408474177",
+          "sku": "A3501",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "40172939345985",
+          "sku": "A3701",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "40172939378753",
+          "sku": "A3901",
+          "values": ["Tough Pro PLA+", "25 lb / 11.3 kg 1.75mm Spool", "Midnight Black"]
+        }
+      ]
+    },
+    {
+      "id": "1415274758256",
+      "handle": "pro-pla-snow-white-1-75mm",
+      "title": "Tough Pro PLA+, Snow White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-snow-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755408408641",
+          "sku": "A3503",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Snow White"]
+        },
+        {
+          "id": "40172940132417",
+          "sku": "A3703",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Snow White"]
+        },
+        {
+          "id": "43663718023484",
+          "sku": "A3903",
+          "values": ["Tough Pro PLA+", "25 lb / 11.3 kg 1.75mm Spool", "Snow White"]
+        }
+      ]
+    },
+    {
+      "id": "1415276331120",
+      "handle": "pro-pla-fire-engine-red-1-75mm",
+      "title": "Tough Pro PLA+, Fire Engine Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-fire-engine-red-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755408343105",
+          "sku": "A3504",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Fire Engine Red"]
+        },
+        {
+          "id": "40172937707585",
+          "sku": "A3704",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Fire Engine Red"]
+        }
+      ]
+    },
+    {
+      "id": "1415276789872",
+      "handle": "pro-pla-ocean-blue-1-75mm",
+      "title": "Tough Pro PLA+, Ocean Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-ocean-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755408277569",
+          "sku": "A3508",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Ocean Blue"]
+        },
+        {
+          "id": "40172939870273",
+          "sku": "A3708",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Ocean Blue"]
+        }
+      ]
+    },
+    {
+      "id": "1415279247472",
+      "handle": "standard-pla-natural-1-75mm",
+      "title": "Standard PLA+, Natural, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-natural-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755420991553",
+          "sku": "A1500",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Natural"]
+        },
+        {
+          "id": "40172942688321",
+          "sku": "A1700",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Natural"]
+        }
+      ]
+    },
+    {
+      "id": "1415279902832",
+      "handle": "pro-pla-tangerine-orange-1-75mm",
+      "title": "Tough Pro PLA+, Tangerine Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-tangerine-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755408048193",
+          "sku": "A3505",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Tangerine Orange"]
+        },
+        {
+          "id": "40172940197953",
+          "sku": "A3705",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Tangerine Orange"]
+        }
+      ]
+    },
+    {
+      "id": "1415280656496",
+      "handle": "standard-pla-fire-engine-red-1-75mm",
+      "title": "Standard PLA+, Fire Engine Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-fire-engine-red-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755420926017",
+          "sku": "A1504",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Fire Engine Red"]
+        },
+        {
+          "id": "40172941508673",
+          "sku": "A1704",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Fire Engine Red"]
+        }
+      ]
+    },
+    {
+      "id": "1415281246320",
+      "handle": "standard-pla-grass-green-1-75mm",
+      "title": "Standard PLA+, Grass Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-grass-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755420696641",
+          "sku": "A1507",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Grass Green"]
+        },
+        {
+          "id": "40172941836353",
+          "sku": "A1707",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Grass Green"]
+        }
+      ]
+    },
+    {
+      "id": "1415281770608",
+      "handle": "standard-pla-ocean-blue-1-75mm",
+      "title": "Standard PLA+, Ocean Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-ocean-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755420631105",
+          "sku": "A1508",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Ocean Blue"]
+        },
+        {
+          "id": "40172942753857",
+          "sku": "A1708",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Ocean Blue"]
+        }
+      ]
+    },
+    {
+      "id": "1999041462337",
+      "handle": "pro-petg-clearly-natural-1-75mm",
+      "title": "Pro PETG, Clearly Natural, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-clearly-natural-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "17980471246913",
+          "sku": "E1500",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Natural"]
+        },
+        {
+          "id": "40172947898433",
+          "sku": "E1700",
+          "values": ["Pro PETG", "4kg 1.75mm Spool", "Natural"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "1999048704065",
+      "handle": "pro-petg-midnight-black-1-75mm",
+      "title": "Pro PETG, Midnight Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-midnight-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "17980488745025",
+          "sku": "E1501",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "40172947603521",
+          "sku": "E1701",
+          "values": ["Pro PETG", "4kg 1.75mm Spool", "Midnight Black"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "1999078719553",
+      "handle": "standard-pla-electric-blue-1-75mm",
+      "title": "Standard PLA+, Electric Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-electric-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755420532801",
+          "sku": "A15E8",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Electric Blue"]
+        },
+        {
+          "id": "40172941344833",
+          "sku": "A17E8",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Electric Blue"]
+        }
+      ]
+    },
+    {
+      "id": "2074561347649",
+      "handle": "pro-pla-grass-green-2-85mm",
+      "title": "Tough Pro PLA+, Grass Green, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-grass-green-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407949889",
+          "sku": "A3607",
+          "values": ["Tough Pro PLA+", "1kg 2.85mm Spool", "Grass Green"]
+        },
+        {
+          "id": "40172938526785",
+          "sku": "A3807",
+          "values": ["Tough Pro PLA+", "4kg 2.85mm Spool", "Grass Green"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "2074567082049",
+      "handle": "pro-pla-daffodil-yellow-1-75mm",
+      "title": "Tough Pro PLA+, Daffodil Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-daffodil-yellow-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407884353",
+          "sku": "A3506",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Daffodil Yellow"]
+        },
+        {
+          "id": "40172937314369",
+          "sku": "A3706",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Daffodil Yellow"]
+        }
+      ]
+    },
+    {
+      "id": "3934626644033",
+      "handle": "pro-pla-electric-blue-1-75mm",
+      "title": "Tough Pro PLA+, Electric Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-electric-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "40163731341377",
+          "sku": "A35E8",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Electric Blue"]
+        },
+        {
+          "id": "40172937412673",
+          "sku": "A37E8",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Electric Blue"]
+        }
+      ]
+    },
+    {
+      "id": "3934629265473",
+      "handle": "pro-pla-island-fuchsia-1-75mm",
+      "title": "Tough Pro PLA+, Island Fuchsia, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-island-fuchsia-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "29441040941121",
+          "sku": "A35E9",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Island Fuchsia"]
+        },
+        {
+          "id": "40172938821697",
+          "sku": "A37E9",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Island Fuchsia"]
+        }
+      ]
+    },
+    {
+      "id": "3934631002177",
+      "handle": "pro-pla-metallic-silver-1-75mm",
+      "title": "Tough Pro PLA+, Metallic Silver, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-metallic-silver-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407753281",
+          "sku": "A35MS",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Metallic Silver"]
+        },
+        {
+          "id": "40172940066881",
+          "sku": "A37MS",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Metallic Silver"]
+        }
+      ]
+    },
+    {
+      "id": "3937782890561",
+      "handle": "standard-pla-tangerine-orange-1-75mm",
+      "title": "Standard PLA+, Tangerine Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-tangerine-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755420467265",
+          "sku": "A1505",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Tangerine Orange"]
+        },
+        {
+          "id": "40172943245377",
+          "sku": "A1705",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Tangerine Orange"]
+        }
+      ]
+    },
+    {
+      "id": "4162584281153",
+      "handle": "pro-pla-iron-red-1-75mm",
+      "title": "Tough Pro PLA+, Iron Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-iron-red-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407687745",
+          "sku": "A35A3",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Iron Red"]
+        },
+        {
+          "id": "40172939018305",
+          "sku": "A37A3",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Iron Red"]
+        }
+      ]
+    },
+    {
+      "id": "4501944270913",
+      "handle": "standard-pla-filament-metallic-silver-1-75mm",
+      "title": "Standard PLA+, Metallic Silver, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-metallic-silver-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755420008513",
+          "sku": "A15MS",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Metallic Silver"]
+        },
+        {
+          "id": "40172943114305",
+          "sku": "A17MS",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Metallic Silver"]
+        }
+      ]
+    },
+    {
+      "id": "4511822839873",
+      "handle": "standard-pla-filament-autumn-orange-1-75mm",
+      "title": "Standard PLA+, Autumn Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-autumn-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755419942977",
+          "sku": "A15A5",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Autumn Orange"]
+        },
+        {
+          "id": "40172940689473",
+          "sku": "A17A5",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Autumn Orange"]
+        }
+      ]
+    },
+    {
+      "id": "4511824609345",
+      "handle": "standard-pla-filament-iron-red-1-75mm",
+      "title": "Standard PLA+, Iron Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-iron-red-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755419877441",
+          "sku": "A15A3",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Iron Red"]
+        },
+        {
+          "id": "40172942262337",
+          "sku": "A17A3",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Iron Red"]
+        }
+      ]
+    },
+    {
+      "id": "4511827132481",
+      "handle": "pro-pla-filament-autumn-orange-1",
+      "title": "Tough Pro PLA+, Autumn Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-autumn-orange-1",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407622209",
+          "sku": "A35A5",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Autumn Orange"]
+        },
+        {
+          "id": "40172936298561",
+          "sku": "A37A5",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Autumn Orange"]
+        }
+      ]
+    },
+    {
+      "id": "4517624676417",
+      "handle": "refuel-pla-recycled-filament",
+      "title": "ReFuel PLA+, Recycled (Standard or Tough Pro), 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/refuel-pla-recycled-filament",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "40088970526785",
+          "sku": "A15R0",
+          "values": [
+            "Standard PLA+",
+            "1kg 1.75mm Spool",
+            "ReFuel (You never know what you'll get!)"
+          ]
+        },
+        {
+          "id": "44060579889468",
+          "sku": "A17R0",
+          "values": [
+            "Standard PLA+",
+            "4kg 1.75mm Spool",
+            "ReFuel (You never know what you'll get!)"
+          ]
+        },
+        {
+          "id": "40172940361793",
+          "sku": "A35R0",
+          "values": [
+            "Tough Pro PLA+",
+            "1kg 1.75mm Spool",
+            "ReFuel (You never know what you'll get!)"
+          ]
+        },
+        {
+          "id": "40172940394561",
+          "sku": "A37R0",
+          "values": [
+            "Tough Pro PLA+",
+            "4kg 1.75mm Spool",
+            "ReFuel (You never know what you'll get!)"
+          ]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "4528117809217",
+      "handle": "pro-pla-filament-chocolate-brown-1-75mm",
+      "title": "Tough Pro PLA+, Chocolate Brown, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-chocolate-brown-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407523905",
+          "sku": "A35A1",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Chocolate Brown"]
+        },
+        {
+          "id": "40172936888385",
+          "sku": "A37A1",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Chocolate Brown"]
+        }
+      ]
+    },
+    {
+      "id": "4528119021633",
+      "handle": "pro-pla-filament-charcoal-gray-1-75mm",
+      "title": "Tough Pro PLA+, Charcoal Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-charcoal-gray-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "32057873760321",
+          "sku": "A35A2",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Charcoal Gray"]
+        },
+        {
+          "id": "40172950388801",
+          "sku": "A37A2",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Charcoal Gray"]
+        }
+      ]
+    },
+    {
+      "id": "4528120365121",
+      "handle": "pro-pla-filament-grape-purple-1-75mm",
+      "title": "Tough Pro PLA+, Grape Purple, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-grape-purple-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407458369",
+          "sku": "A3509",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Grape Purple"]
+        },
+        {
+          "id": "40172938625089",
+          "sku": "A3709",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Grape Purple"]
+        }
+      ]
+    },
+    {
+      "id": "4528121905217",
+      "handle": "pro-pla-filament-brightest-white-1-75mm",
+      "title": "Tough Pro PLA+, Brightest White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-brightest-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407392833",
+          "sku": "A35E3",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Brightest White"]
+        },
+        {
+          "id": "40172936659009",
+          "sku": "A37E3",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Brightest White"]
+        }
+      ]
+    },
+    {
+      "id": "4528122757185",
+      "handle": "pro-pla-filament-metallic-gold-1-75mm",
+      "title": "Tough Pro PLA+, Metallic Gold, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-metallic-gold-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407327297",
+          "sku": "A35MG",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Metallic Gold"]
+        },
+        {
+          "id": "40172939509825",
+          "sku": "A37MG",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Metallic Gold"]
+        }
+      ]
+    },
+    {
+      "id": "4528123871297",
+      "handle": "pro-pla-filament-metallic-copper-1-75mm",
+      "title": "Tough Pro PLA+, Metallic Copper, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-metallic-copper-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407228993",
+          "sku": "A35MC",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Metallic Copper"]
+        },
+        {
+          "id": "40172939444289",
+          "sku": "A37MC",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Metallic Copper"]
+        }
+      ]
+    },
+    {
+      "id": "4528124624961",
+      "handle": "pro-pla-filament-bubblegum-pink-1-75mm",
+      "title": "Tough Pro PLA+, Bubblegum Pink, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-bubblegum-pink-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407163457",
+          "sku": "A35P4",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Bubblegum Pink"]
+        },
+        {
+          "id": "40172936495169",
+          "sku": "A37P4",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Bubblegum Pink"]
+        }
+      ]
+    },
+    {
+      "id": "4528132227137",
+      "handle": "pro-pla-filament-pistachio-green-1-75mm",
+      "title": "Tough Pro PLA+, Pistachio Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-pistachio-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755407065153",
+          "sku": "A35P7",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Pistachio Green"]
+        },
+        {
+          "id": "40172940001345",
+          "sku": "A37P7",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Pistachio Green"]
+        }
+      ]
+    },
+    {
+      "id": "4528134881345",
+      "handle": "standard-pla-filament-grape-purple-1-75mm",
+      "title": "Standard PLA+, Grape Purple, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-grape-purple-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755419779137",
+          "sku": "A1509",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Grape Purple"]
+        },
+        {
+          "id": "40178750849089",
+          "sku": "A1709",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Grape Purple"]
+        }
+      ]
+    },
+    {
+      "id": "4528136421441",
+      "handle": "standard-pla-filament-chocolate-brown-1-75mm",
+      "title": "Standard PLA+, Chocolate Brown, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-chocolate-brown-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755419713601",
+          "sku": "A15A1",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Chocolate Brown"]
+        },
+        {
+          "id": "40178750718017",
+          "sku": "A17A1",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Chocolate Brown"]
+        }
+      ]
+    },
+    {
+      "id": "4528137044033",
+      "handle": "standard-pla-filament-castle-gray",
+      "title": "Standard PLA+, Castle Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-castle-gray",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39789300777025",
+          "sku": "A1522",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Castle Gray"]
+        }
+      ]
+    },
+    {
+      "id": "4528137699393",
+      "handle": "standard-pla-filament-caribbean-blue-1-75mm",
+      "title": "Standard PLA+, Caribbean Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-caribbean-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755419582529",
+          "sku": "A1510",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Caribbean Blue"]
+        },
+        {
+          "id": "40172940984385",
+          "sku": "A1710",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Caribbean Blue"]
+        }
+      ]
+    },
+    {
+      "id": "4528138420289",
+      "handle": "standard-pla-filament-brightest-white-1-75mm",
+      "title": "Standard PLA+, Brightest White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-brightest-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755419516993",
+          "sku": "A15E3",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Brightest White"]
+        },
+        {
+          "id": "40172940918849",
+          "sku": "A17E3",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Brightest White"]
+        }
+      ]
+    },
+    {
+      "id": "4528139075649",
+      "handle": "standard-pla-filament-metallic-copper-1-75mm",
+      "title": "Standard PLA+, Metallic Copper, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-metallic-copper-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755419451457",
+          "sku": "A15MC",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Metallic Copper"]
+        },
+        {
+          "id": "40178750947393",
+          "sku": "A17MC",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Metallic Copper"]
+        }
+      ]
+    },
+    {
+      "id": "4528139829313",
+      "handle": "standard-pla-filament-metallic-gold-1-75mm",
+      "title": "Standard PLA+, Metallic Gold, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-metallic-gold-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755419385921",
+          "sku": "A15MG",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Metallic Gold"]
+        },
+        {
+          "id": "40178752946241",
+          "sku": "A17MG",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Metallic Gold"]
+        }
+      ]
+    },
+    {
+      "id": "4528140484673",
+      "handle": "standard-pla-filament-bubblegum-pink-1-75mm",
+      "title": "Standard PLA+, Bubblegum Pink, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-bubblegum-pink-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755418927169",
+          "sku": "A15P4",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Bubblegum Pink"]
+        },
+        {
+          "id": "40178750685249",
+          "sku": "A17P4",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Bubblegum Pink"]
+        }
+      ]
+    },
+    {
+      "id": "4528141172801",
+      "handle": "standard-pla-filament-pistachio-green-1-75mm",
+      "title": "Standard PLA+, Pistachio Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-pistachio-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755418763329",
+          "sku": "A15P7",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Pistachio Green"]
+        },
+        {
+          "id": "40178752979009",
+          "sku": "A17P7",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Pistachio Green"]
+        }
+      ]
+    },
+    {
+      "id": "4564202291265",
+      "handle": "pro-petg-snow-white-1-75mm",
+      "title": "Pro PETG, Snow White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-snow-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "32148130660417",
+          "sku": "E1503",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Snow White"]
+        },
+        {
+          "id": "40172948455489",
+          "sku": "E1703",
+          "values": ["Pro PETG", "4kg 1.75mm Spool", "Snow White"]
+        }
+      ]
+    },
+    {
+      "id": "4574003626049",
+      "handle": "pro-pla-filament-aquamarine",
+      "title": "Tough Pro PLA+, Aquamarine, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-aquamarine",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406966849",
+          "sku": "A35P8",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Aquamarine"]
+        },
+        {
+          "id": "40172936200257",
+          "sku": "A37P8",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Aquamarine"]
+        }
+      ]
+    },
+    {
+      "id": "4574005067841",
+      "handle": "pro-pla-filament-forest-green-1-75mm",
+      "title": "Tough Pro PLA+, Forest Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-forest-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406901313",
+          "sku": "A35A7",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Forest Green"]
+        },
+        {
+          "id": "40172937838657",
+          "sku": "A37A7",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Forest Green"]
+        }
+      ]
+    },
+    {
+      "id": "4574005624897",
+      "handle": "pro-pla-filament-harvest-gold-1-75mm",
+      "title": "Tough Pro PLA+, Harvest Gold, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-harvest-gold-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406835777",
+          "sku": "A35A6",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Harvest Gold"]
+        },
+        {
+          "id": "40172938723393",
+          "sku": "A37A6",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Harvest Gold"]
+        }
+      ]
+    },
+    {
+      "id": "4574006247489",
+      "handle": "pro-pla-filament-lulzbot-green-1-75mm",
+      "title": "Tough Pro PLA+, LulzBot Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-lulzbot-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406770241",
+          "sku": "A35E7",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "LulzBot Green"]
+        },
+        {
+          "id": "40172939083841",
+          "sku": "A37E7",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "LulzBot Green"]
+        }
+      ]
+    },
+    {
+      "id": "4574006837313",
+      "handle": "standard-pla-filament-aquamarine-1-75mm",
+      "title": "Standard PLA+, Aquamarine, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-aquamarine-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755418697793",
+          "sku": "A15P8",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Aquamarine"]
+        },
+        {
+          "id": "40178750652481",
+          "sku": "A17P8",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Aquamarine"]
+        }
+      ]
+    },
+    {
+      "id": "4574008541249",
+      "handle": "standard-pla-filament-forest-green",
+      "title": "Standard PLA+, Forest Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-forest-green",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755418009665",
+          "sku": "A15A7",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Forest Green"]
+        },
+        {
+          "id": "40178750816321",
+          "sku": "A17A7",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Forest Green"]
+        }
+      ]
+    },
+    {
+      "id": "4574010015809",
+      "handle": "standard-pla-filament-harvest-gold-1-75mm",
+      "title": "Standard PLA+, Harvest Gold, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-harvest-gold-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755417944129",
+          "sku": "A15A6",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Harvest Gold"]
+        },
+        {
+          "id": "40172942065729",
+          "sku": "A17A6",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Harvest Gold"]
+        }
+      ]
+    },
+    {
+      "id": "4574010409025",
+      "handle": "standard-pla-filament-lulzbot-green-1-75mm",
+      "title": "Standard PLA+, LulzBot® Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-lulzbot-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755417845825",
+          "sku": "A15E7",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "LulzBot Green"]
+        },
+        {
+          "id": "40178750914625",
+          "sku": "A17E7",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "LulzBot Green"]
+        }
+      ]
+    },
+    {
+      "id": "4578911518785",
+      "handle": "standard-pla-filament-warm-bisque-1-75mm",
+      "title": "Standard PLA+, Warm Bisque, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-warm-bisque-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755417780289",
+          "sku": "A15A4",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Warm Bisque"]
+        },
+        {
+          "id": "40172943310913",
+          "sku": "A17A4",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Warm Bisque"]
+        }
+      ]
+    },
+    {
+      "id": "4590510112833",
+      "handle": "pro-pla-filament-cobalt-blue-1-75mm",
+      "title": "Tough Pro PLA+, Cobalt Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-cobalt-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406704705",
+          "sku": "A35A8",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Cobalt Blue"]
+        },
+        {
+          "id": "40172936953921",
+          "sku": "A37A8",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Cobalt Blue"]
+        }
+      ]
+    },
+    {
+      "id": "4590621229121",
+      "handle": "pro-pla-filament-warm-bisque-1-75mm",
+      "title": "Tough Pro PLA+, Warm Bisque, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-warm-bisque-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406639169",
+          "sku": "A35A4",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Warm Bisque"]
+        },
+        {
+          "id": "40172940263489",
+          "sku": "A37A4",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Warm Bisque"]
+        }
+      ]
+    },
+    {
+      "id": "4590622474305",
+      "handle": "standard-pla-filament-cobalt-blue-1-75mm",
+      "title": "Standard PLA+, Cobalt Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-cobalt-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755417714753",
+          "sku": "A15A8",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Cobalt Blue"]
+        },
+        {
+          "id": "40178750750785",
+          "sku": "A17A8",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Cobalt Blue"]
+        }
+      ]
+    },
+    {
+      "id": "4596394360897",
+      "handle": "standard-pla-filament-fjord-blue-1-75mm",
+      "title": "Standard PLA+, Fjord Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-fjord-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39809356660801",
+          "sku": "A1518",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Fjord Blue"]
+        },
+        {
+          "id": "40178750783553",
+          "sku": "A1718",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Fjord Blue"]
+        }
+      ]
+    },
+    {
+      "id": "4596394786881",
+      "handle": "standard-pla-filament-olive-green-1-75mm",
+      "title": "Standard PLA+, Olive Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-olive-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755417485377",
+          "sku": "A1517",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Olive Green"]
+        },
+        {
+          "id": "50964086980924",
+          "sku": "A1717",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Olive Green"]
+        }
+      ]
+    },
+    {
+      "id": "4596395376705",
+      "handle": "standard-pla-filament-bone-white-1-75mm",
+      "title": "Standard PLA+, Bone White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-filament-bone-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755417419841",
+          "sku": "A15P3",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Bone White"]
+        },
+        {
+          "id": "40172940755009",
+          "sku": "A17P3",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Bone White"]
+        }
+      ]
+    },
+    {
+      "id": "4596395868225",
+      "handle": "pro-pla-filament-bone-white",
+      "title": "Tough Pro PLA+, Bone White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-bone-white",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406540865",
+          "sku": "A35P3",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Bone White"]
+        },
+        {
+          "id": "40172936396865",
+          "sku": "A37P3",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Bone White"]
+        }
+      ]
+    },
+    {
+      "id": "4596399145025",
+      "handle": "pro-pla-filament-olive-green-1-75mm",
+      "title": "Tough Pro PLA+, Olive Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-olive-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406475329",
+          "sku": "A3517",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Olive Green"]
+        },
+        {
+          "id": "40172939935809",
+          "sku": "A3717",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Olive Green"]
+        }
+      ]
+    },
+    {
+      "id": "4596399898689",
+      "handle": "pro-pla-filament-fjord-blue-1-75mm",
+      "title": "Tough Pro PLA+, Fjord Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-fjord-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406409793",
+          "sku": "A3518",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Fjord Blue"]
+        },
+        {
+          "id": "40172937510977",
+          "sku": "A3718",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Fjord Blue"]
+        }
+      ]
+    },
+    {
+      "id": "4606691508289",
+      "handle": "pro-pla-filament-caribbean-blue-1-75mm",
+      "title": "Tough Pro PLA+, Caribbean Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-caribbean-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755406344257",
+          "sku": "A3510",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Caribbean Blue"]
+        },
+        {
+          "id": "40172936790081",
+          "sku": "A3710",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Caribbean Blue"]
+        }
+      ]
+    },
+    {
+      "id": "6542739177537",
+      "handle": "pro-pla-filament-fire-engine-red-2-85mm",
+      "title": "Tough Pro PLA+, Fire Engine Red, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-fire-engine-red-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755405033537",
+          "sku": "A3604",
+          "values": ["Tough Pro PLA+", "1kg 2.85mm Spool", "Fire Engine Red"]
+        },
+        {
+          "id": "40172937805889",
+          "sku": "A3804",
+          "values": ["Tough Pro PLA+", "4kg 2.85mm Spool", "Fire Engine Red"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "6542740062273",
+      "handle": "pro-pla-filament-grass-green-1-75mm",
+      "title": "Tough Pro PLA+, Grass Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-grass-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755404771393",
+          "sku": "A3507",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Grass Green"]
+        },
+        {
+          "id": "40172938461249",
+          "sku": "A3707",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Grass Green"]
+        }
+      ]
+    },
+    {
+      "id": "6542757494849",
+      "handle": "pro-pla-filament-iron-red-2-85mm",
+      "title": "Tough Pro PLA+, Iron Red, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-iron-red-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755404574785",
+          "sku": "A36A3",
+          "values": ["Tough Pro PLA+", "1kg 2.85mm Spool", "Iron Red"]
+        },
+        {
+          "id": "40172939051073",
+          "sku": "A38A3",
+          "values": ["Tough Pro PLA+", "4kg 2.85mm Spool", "Iron Red"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "6542782922817",
+      "handle": "pro-pla-filament-metallic-gold-2-85mm",
+      "title": "Tough Pro PLA+, Metallic Gold, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-metallic-gold-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755403132993",
+          "sku": "A36MG",
+          "values": ["Tough Pro PLA+", "1kg 2.85mm Spool", "Metallic Gold"]
+        },
+        {
+          "id": "40172939542593",
+          "sku": "A38MG",
+          "values": ["Tough Pro PLA+", "4kg 2.85mm Spool", "Metallic Gold"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "6542783479873",
+      "handle": "pro-pla-filament-midnight-black-2-85mm",
+      "title": "Tough Pro PLA+, Midnight Black, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-midnight-black-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755403067457",
+          "sku": "A3601",
+          "values": ["Tough Pro PLA+", "1kg 2.85mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "40172939411521",
+          "sku": "A3801",
+          "values": ["Tough Pro PLA+", "4kg 2.85mm Spool", "Midnight Black"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "6542784626753",
+      "handle": "pro-pla-filament-simply-silver-2-85mm",
+      "title": "Tough Pro PLA+, Metallic Silver, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-simply-silver-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755402739777",
+          "sku": "A36MS",
+          "values": ["Tough Pro PLA+", "1kg 2.85mm Spool", "Metallic Silver"]
+        },
+        {
+          "id": "40172940099649",
+          "sku": "A38MS",
+          "values": ["Tough Pro PLA+", "4kg 2.85mm Spool", "Metallic Silver"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "6542785380417",
+      "handle": "pro-pla-filament-snow-white-2-85mm",
+      "title": "Tough Pro PLA+, Snow White, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-snow-white-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755402608705",
+          "sku": "A3603",
+          "values": ["Tough Pro PLA+", "1kg 2.85mm Spool", "Snow White"]
+        },
+        {
+          "id": "40172940165185",
+          "sku": "A3803",
+          "values": ["Tough Pro PLA+", "4kg 2.85mm Spool", "Snow White"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "6543965880385",
+      "handle": "pro-petg-midnight-black-2-85mm",
+      "title": "Pro PETG, Midnight Black, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-midnight-black-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39276340478017",
+          "sku": "E1601",
+          "values": ["Pro PETG", "1kg 2.85mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "40172947734593",
+          "sku": "E1801",
+          "values": ["Pro PETG", "4kg 2.85mm Spool", "Midnight Black"]
+        }
+      ]
+    },
+    {
+      "id": "6543968600129",
+      "handle": "pro-petg-natural-2-85mm",
+      "title": "Pro PETG, Natural, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-natural-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "40172943409217",
+          "sku": "E1600",
+          "values": ["Pro PETG", "1kg 2.85mm Spool", "Natural"]
+        },
+        {
+          "id": "40172943441985",
+          "sku": "E1800",
+          "values": ["Pro PETG", "4kg 2.85mm Spool", "Natural"]
+        }
+      ]
+    },
+    {
+      "id": "6543975252033",
+      "handle": "3d-clean-cleaning-purging-filament-2-85mm",
+      "title": "3D Clean, Cleaning and Purging Filament, 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/3d-clean-cleaning-purging-filament-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39276372492353",
+          "sku": "D1B00",
+          "values": ["3D-Clean", "2.85mm Tube", "Natural"]
+        },
+        {
+          "id": "39276372557889",
+          "sku": "D1D00",
+          "values": ["3D-Clean", "25g 2.85mm Coil", "Natural"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "6577549312065",
+      "handle": "refuel-3d-fuel-recycled-petg-filament-1-75mm",
+      "title": "ReFuel Pro PETG, Recycled, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/refuel-3d-fuel-recycled-petg-filament-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755427938369",
+          "sku": "E15R0",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Natural"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6683126759489",
+      "handle": "pro-pla-filament-almond-1-75mm",
+      "title": "Tough Pro PLA+, Almond, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-almond-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755402379329",
+          "sku": "A3513",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Almond"]
+        },
+        {
+          "id": "40172936134721",
+          "sku": "A3713",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Almond"]
+        }
+      ]
+    },
+    {
+      "id": "6683128397889",
+      "handle": "pro-pla-filament-glow-in-the-dark-1-75mm",
+      "title": "Tough Pro PLA+, Glow In The Dark, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-glow-in-the-dark-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "47883760664892",
+          "sku": "A35G0",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Glow In The Dark"]
+        },
+        {
+          "id": "40172938559553",
+          "sku": "A37G0",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Glow In The Dark"]
+        }
+      ]
+    },
+    {
+      "id": "6683135705153",
+      "handle": "pro-pla-filament-fluorescent-orange-1-75mm",
+      "title": "Tough Pro PLA+, Fluorescent Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-fluorescent-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39566973730881",
+          "sku": "A35F5",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Fluorescent Orange"]
+        },
+        {
+          "id": "40172938068033",
+          "sku": "A37F5",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Fluorescent Orange"]
+        }
+      ]
+    },
+    {
+      "id": "6683140554817",
+      "handle": "pro-pla-filament-fluorescent-yellow-1-75mm",
+      "title": "Tough Pro PLA+, Fluorescent Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-fluorescent-yellow-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755402281025",
+          "sku": "A35F6",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Fluorescent Yellow"]
+        },
+        {
+          "id": "40172938166337",
+          "sku": "A37F6",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Fluorescent Yellow"]
+        }
+      ]
+    },
+    {
+      "id": "6683148189761",
+      "handle": "pro-pla-filament-fluorescent-green-1-75mm",
+      "title": "Tough Pro PLA+, Fluorescent Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-fluorescent-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755402215489",
+          "sku": "A35F7",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Fluorescent Green"]
+        },
+        {
+          "id": "40172937969729",
+          "sku": "A37F7",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Fluorescent Green"]
+        }
+      ]
+    },
+    {
+      "id": "6683191345217",
+      "handle": "pro-pla-filament-castle-gray-1-75mm",
+      "title": "Tough Pro PLA+, Castle Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-castle-gray-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755402149953",
+          "sku": "A3522",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Castle Gray"]
+        },
+        {
+          "id": "40172937117761",
+          "sku": "A3722",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Castle Gray"]
+        }
+      ]
+    },
+    {
+      "id": "6697517678657",
+      "handle": "pro-pla-filament-desert-tan-1-75mm",
+      "title": "Tough Pro PLA+, Desert Tan, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-filament-desert-tan-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755402018881",
+          "sku": "A3523",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Desert Tan"]
+        },
+        {
+          "id": "40172937216065",
+          "sku": "A3723",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Desert Tan"]
+        }
+      ]
+    },
+    {
+      "id": "6725686001729",
+      "handle": "pro-petg-olive-green-1-75mm",
+      "title": "Pro PETG, Olive Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-olive-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755427971137",
+          "sku": "E1517",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Olive Green"]
+        }
+      ]
+    },
+    {
+      "id": "6727630291009",
+      "handle": "pro-petg-forest-green-1-75mm",
+      "title": "Pro PETG, Forest Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-forest-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755428069441",
+          "sku": "E15A7",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Forest Green"]
+        }
+      ]
+    },
+    {
+      "id": "6727632420929",
+      "handle": "pro-petg-brightest-white-1-75mm",
+      "title": "Pro PETG, Brightest White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-brightest-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39755428102209",
+          "sku": "E15E3",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Brightest White"]
+        }
+      ]
+    },
+    {
+      "id": "6727634157633",
+      "handle": "pro-petg-metallic-silver-1-75mm",
+      "title": "Pro PETG, Metallic Silver, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-metallic-silver-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39695777923137",
+          "sku": "E15MS",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Metallic Silver"]
+        }
+      ]
+    },
+    {
+      "id": "6751325716545",
+      "handle": "pro-petg-1-75mm-lulzbot-green",
+      "title": "Pro PETG, LulzBot Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-1-75mm-lulzbot-green",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39765799370817",
+          "sku": "E15E7",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "LulzBot Green"]
+        }
+      ]
+    },
+    {
+      "id": "6751326404673",
+      "handle": "standard-pla-1-75mm-fluorescent-yellow",
+      "title": "Standard PLA+, Fluorescent Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-1-75mm-fluorescent-yellow",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39765800484929",
+          "sku": "A15F6",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Fluorescent Yellow"]
+        }
+      ]
+    },
+    {
+      "id": "6751326568513",
+      "handle": "standard-pla-1-75mm-fluorescent-orange",
+      "title": "Standard PLA+, Fluorescent Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-1-75mm-fluorescent-orange",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "48141605306684",
+          "sku": "A15F5",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Fluorescent Orange"]
+        },
+        {
+          "id": "39789300940865",
+          "sku": "A17F5",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Fluorescent Orange"]
+        }
+      ]
+    },
+    {
+      "id": "6751326601281",
+      "handle": "standard-pla-1-75mm-almond",
+      "title": "Standard PLA+, Almond, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-1-75mm-almond",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39765800583233",
+          "sku": "A1513",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Almond"]
+        }
+      ]
+    },
+    {
+      "id": "6758620921921",
+      "handle": "pro-petg-1-75mm-charcoal-gray",
+      "title": "Pro PETG, Charcoal Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-1-75mm-charcoal-gray",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39787453022273",
+          "sku": "E15A2",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Charcoal Gray"]
+        }
+      ]
+    },
+    {
+      "id": "6758622462017",
+      "handle": "standard-pla-1-75mm-desert-tan",
+      "title": "Standard PLA+, Desert Tan, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-1-75mm-desert-tan",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39787454758977",
+          "sku": "A1523",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Desert Tan"]
+        }
+      ]
+    },
+    {
+      "id": "6758622560321",
+      "handle": "standard-pla-1-75mm-flat-dark-earth",
+      "title": "Standard PLA+, Flat Dark Earth, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-1-75mm-flat-dark-earth",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39787454922817",
+          "sku": "A1521",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Flat Dark Earth"]
+        }
+      ]
+    },
+    {
+      "id": "6758622658625",
+      "handle": "standard-pla-1-75mm-fluorescent-green",
+      "title": "Standard PLA+, Fluorescent Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-1-75mm-fluorescent-green",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39787455086657",
+          "sku": "A15F7",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Fluorescent Green"]
+        }
+      ]
+    },
+    {
+      "id": "6758623051841",
+      "handle": "standard-pla-1-75mm-glow-in-the-dark",
+      "title": "Standard PLA+, Glow in the Dark, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-1-75mm-glow-in-the-dark",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39787456528449",
+          "sku": "A15G0",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Glow in the Dark"]
+        }
+      ]
+    },
+    {
+      "id": "6759270514753",
+      "handle": "standard-pla-1-75mm-charcoal-gray",
+      "title": "Standard PLA+, Charcoal Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-1-75mm-charcoal-gray",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39789301825601",
+          "sku": "A15A2",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Charcoal Gray"]
+        },
+        {
+          "id": "40172941148225",
+          "sku": "A17A2",
+          "values": ["Standard PLA+", "4kg 1.75mm Spool", "Charcoal Gray"]
+        }
+      ]
+    },
+    {
+      "id": "6760090959937",
+      "handle": "pro-pla-1-75mm-flat-dark-earth",
+      "title": "Tough Pro PLA+, Flat Dark Earth, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pla-1-75mm-flat-dark-earth",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "39791760244801",
+          "sku": "A3521",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Flat Dark Earth"]
+        },
+        {
+          "id": "40172937609281",
+          "sku": "A3721",
+          "values": ["Tough Pro PLA+", "4kg 1.75mm Spool", "Flat Dark Earth"]
+        }
+      ]
+    },
+    {
+      "id": "8514134442300",
+      "handle": "pet-cf-1-75mm",
+      "title": "PET-CF, Midnight Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pet-cf-1-75mm",
+      "options": ["Filament Color", "Filament Spool Size", "Diameter"],
+      "variants": [
+        {
+          "id": "45896253636924",
+          "sku": "E55C1",
+          "values": ["Black", "1kg", "1.75mm"]
+        }
+      ]
+    },
+    {
+      "id": "8648459878716",
+      "handle": "pro-pctg-natural-1-75mm",
+      "title": "Pro PCTG, Natural, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-natural-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46613978317116",
+          "sku": "E4500",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Natural"]
+        },
+        {
+          "id": "49304985927996",
+          "sku": "E4700",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Natural"]
+        }
+      ]
+    },
+    {
+      "id": "8658753945916",
+      "handle": "pro-pctg-midnight-black-1-75mm",
+      "title": "Pro PCTG, Midnight Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-midnight-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672847831356",
+          "sku": "E4501",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "48439837360444",
+          "sku": "E4701",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Midnight Black"]
+        }
+      ]
+    },
+    {
+      "id": "8658754339132",
+      "handle": "pro-pctg-industrial-gray-1-75mm",
+      "title": "Pro PCTG, Industrial Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-industrial-gray-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672850092348",
+          "sku": "E4502",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Industrial Gray"]
+        },
+        {
+          "id": "49304861868348",
+          "sku": "E4702",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Industrial Gray"]
+        }
+      ]
+    },
+    {
+      "id": "8658754666812",
+      "handle": "pro-pctg-snow-white-1-75mm",
+      "title": "Pro PCTG, Snow White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-snow-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672851763516",
+          "sku": "E4503",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Snow White"]
+        },
+        {
+          "id": "49304840667452",
+          "sku": "E4703",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Snow White"]
+        }
+      ]
+    },
+    {
+      "id": "8658758828348",
+      "handle": "pro-pctg-fire-engine-red-1-75mm",
+      "title": "Pro PCTG, Fire Engine Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-fire-engine-red-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672872472892",
+          "sku": "E4504",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Fire Engine Red"]
+        },
+        {
+          "id": "49304873599292",
+          "sku": "E4704",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Fire Engine Red"]
+        }
+      ]
+    },
+    {
+      "id": "8658760958268",
+      "handle": "pro-pctg-daffodil-yellow-1-75mm",
+      "title": "Pro PCTG, Daffodil Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-daffodil-yellow-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672874864956",
+          "sku": "E4506",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Daffodil Yellow"]
+        },
+        {
+          "id": "49304877826364",
+          "sku": "E4706",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Daffodil Yellow"]
+        }
+      ]
+    },
+    {
+      "id": "8658763841852",
+      "handle": "pro-pctg-ocean-blue-1-75mm",
+      "title": "Pro PCTG, Ocean Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-ocean-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672881582396",
+          "sku": "E4508",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Ocean Blue"]
+        },
+        {
+          "id": "49304907088188",
+          "sku": "E4708",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Ocean Blue"]
+        }
+      ]
+    },
+    {
+      "id": "8658766266684",
+      "handle": "pro-pctg-olive-green-1-75mm",
+      "title": "Pro PCTG, Olive Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-olive-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672885678396",
+          "sku": "E4517",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Olive Green"]
+        },
+        {
+          "id": "49304918425916",
+          "sku": "E4717",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Olive Green"]
+        }
+      ]
+    },
+    {
+      "id": "8658768527676",
+      "handle": "pro-pctg-charcoal-gray-1-75mm",
+      "title": "Pro PCTG, Charcoal Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-charcoal-gray-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672889741628",
+          "sku": "E45A2",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Charcoal Gray"]
+        },
+        {
+          "id": "49304922947900",
+          "sku": "E47A2",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Charcoal Gray"]
+        }
+      ]
+    },
+    {
+      "id": "8658773147964",
+      "handle": "pro-pctg-cobalt-blue-1-75mm",
+      "title": "Pro PCTG, Cobalt Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-cobalt-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672898752828",
+          "sku": "E45A8",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Cobalt Blue"]
+        },
+        {
+          "id": "49304928715068",
+          "sku": "E47A8",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Cobalt Blue"]
+        }
+      ]
+    },
+    {
+      "id": "8658774851900",
+      "handle": "pro-pctg-lulzbot-green-1-75mm",
+      "title": "Pro PCTG, LulzBot Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-lulzbot-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672901865788",
+          "sku": "E45E7",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "LulzBot Green"]
+        },
+        {
+          "id": "49304937922876",
+          "sku": "E47E7",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "LulzBot Green"]
+        }
+      ]
+    },
+    {
+      "id": "8658777342268",
+      "handle": "pro-pctg-matte-black-1-75mm",
+      "title": "Pro PCTG, Matte Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-matte-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "46672905470268",
+          "sku": "E45M1",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Matte Black"]
+        },
+        {
+          "id": "49304941658428",
+          "sku": "E47M1",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Matte Black"]
+        }
+      ]
+    },
+    {
+      "id": "8804929503548",
+      "handle": "pro-pctg-brightest-white-1-75mm",
+      "title": "Pro PCTG, Brightest White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-brightest-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "47135079235900",
+          "sku": "E45E3",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Brightest White"]
+        },
+        {
+          "id": "49304935563580",
+          "sku": "E47E3",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Brightest White"]
+        }
+      ]
+    },
+    {
+      "id": "9501253632316",
+      "handle": "pro-pctg-desert-tan-1-75mm",
+      "title": "Pro PCTG, Desert Tan, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-desert-tan-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49565672112444",
+          "sku": "E4523",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Desert Tan"]
+        },
+        {
+          "id": "49565672145212",
+          "sku": "E4723",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Desert Tan"]
+        }
+      ]
+    },
+    {
+      "id": "9501608739132",
+      "handle": "pro-pctg-flat-dark-earth-1-75mm",
+      "title": "Pro PCTG, Flat Dark Earth, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-flat-dark-earth-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49566361715004",
+          "sku": "E4521",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Flat Dark Earth"]
+        },
+        {
+          "id": "49566361747772",
+          "sku": "E4721",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Flat Dark Earth"]
+        }
+      ]
+    },
+    {
+      "id": "9501625024828",
+      "handle": "pro-pctg-chocolate-brown-1-75mm",
+      "title": "Pro PCTG, Chocolate Brown, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-chocolate-brown-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49566380949820",
+          "sku": "E45A1",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Chocolate Brown"]
+        },
+        {
+          "id": "49566380982588",
+          "sku": "E47A1",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Chocolate Brown"]
+        }
+      ]
+    },
+    {
+      "id": "9501643276604",
+      "handle": "pro-pctg-bubblegum-pink-1-75mm",
+      "title": "Pro PCTG, Bubblegum Pink, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-bubblegum-pink-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49566399889724",
+          "sku": "E45P4",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Bubblegum Pink"]
+        },
+        {
+          "id": "49566399922492",
+          "sku": "E47P4",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Bubblegum Pink"]
+        }
+      ]
+    },
+    {
+      "id": "9501651861820",
+      "handle": "pro-pctg-grape-purple-1-75mm",
+      "title": "Pro PCTG, Grape Purple, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-grape-purple-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49566410637628",
+          "sku": "E4509",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Grape Purple"]
+        },
+        {
+          "id": "49566410670396",
+          "sku": "E4709",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Grape Purple"]
+        }
+      ]
+    },
+    {
+      "id": "9501673554236",
+      "handle": "pro-pctg-grass-green-1-75mm",
+      "title": "Pro PCTG, Grass Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-grass-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49566433673532",
+          "sku": "E4507",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Grass Green"]
+        },
+        {
+          "id": "49566433706300",
+          "sku": "E4707",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Grass Green"]
+        }
+      ]
+    },
+    {
+      "id": "9501682368828",
+      "handle": "pro-pctg-tangerine-orange-1-75mm",
+      "title": "Pro PCTG, Tangerine Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-tangerine-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49566443995452",
+          "sku": "E4505",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Tangerine Orange"]
+        },
+        {
+          "id": "49566444060988",
+          "sku": "E4705",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Tangerine Orange"]
+        }
+      ]
+    },
+    {
+      "id": "9501694558524",
+      "handle": "pro-pctg-iron-red-1-75mm",
+      "title": "Pro PCTG, Iron Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-iron-red-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49566459068732",
+          "sku": "E45A3",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Iron Red"]
+        },
+        {
+          "id": "49566459101500",
+          "sku": "E47A3",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Iron Red"]
+        }
+      ]
+    },
+    {
+      "id": "9501702521148",
+      "handle": "pro-pctg-metallic-copper-1-75mm",
+      "title": "Pro PCTG, Metallic Copper, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-metallic-copper-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49566467981628",
+          "sku": "E45MC",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Metallic Copper"]
+        },
+        {
+          "id": "49566468014396",
+          "sku": "E47MC",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Metallic Copper"]
+        }
+      ]
+    },
+    {
+      "id": "9502231527740",
+      "handle": "pro-pctg-metallic-gold-1-75mm",
+      "title": "Pro PCTG, Metallic Gold, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-metallic-gold-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49567749177660",
+          "sku": "E45MG",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Metallic Gold"]
+        },
+        {
+          "id": "49567749210428",
+          "sku": "E47MG",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Metallic Gold"]
+        }
+      ]
+    },
+    {
+      "id": "9502242668860",
+      "handle": "pro-pctg-metallic-silver-1-75mm",
+      "title": "Pro PCTG, Metallic Silver, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-metallic-silver-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49567791644988",
+          "sku": "E45MS",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Metallic Silver"]
+        },
+        {
+          "id": "49567791677756",
+          "sku": "E47MS",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Metallic Silver"]
+        }
+      ]
+    },
+    {
+      "id": "9502253941052",
+      "handle": "pro-pctg-fluorescent-orange-1-75mm",
+      "title": "Pro PCTG, Fluorescent Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-fluorescent-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "49567834243388",
+          "sku": "E45F5",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Fluorescent Orange"]
+        },
+        {
+          "id": "49567834276156",
+          "sku": "E47F5",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Fluorescent Orange"]
+        }
+      ]
+    },
+    {
+      "id": "9776413180220",
+      "handle": "refuel-recycled-pro-pctg-1-75mm",
+      "title": "ReFuel Pro PCTG, Recycled, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/refuel-recycled-pro-pctg-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "50374402998588",
+          "sku": "E45R0",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "ReFuel"]
+        },
+        {
+          "id": "50763493572924",
+          "sku": "E47R0",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "ReFuel"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9920761135420",
+      "handle": "pro-pctg-bitcoin-orange-1-75mm",
+      "title": "Pro PCTG, Bitcoin Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-bitcoin-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51052422594876",
+          "sku": "E45E5",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Bitcoin Orange"]
+        },
+        {
+          "id": "51052422627644",
+          "sku": "E47E5",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Bitcoin Orange"]
+        }
+      ]
+    },
+    {
+      "id": "9925475205436",
+      "handle": "refuel™3d-fuel-recycled-standard-or-tough-pro-pla-2-85mm",
+      "title": "ReFuel PLA+, Recycled (Standard or Tough Pro), 2.85mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/refuel™3d-fuel-recycled-standard-or-tough-pro-pla-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51148613615932",
+          "sku": "A16R0",
+          "values": ["Standard PLA+", "1kg 2.85mm Spool", "Natural"]
+        },
+        {
+          "id": "51148613681468",
+          "sku": "A36R0",
+          "values": ["Tough Pro PLA+", "1kg 2.85mm Spool", "Natural"]
+        },
+        {
+          "id": "51148613714236",
+          "sku": "A38R0",
+          "values": ["Tough Pro PLA+", "4kg 2.85mm Spool", "Natural"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9957601149244",
+      "handle": "pro-pctg-transparent-orange-1-75mm",
+      "title": "Pro PCTG, Transparent Signal Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-transparent-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51506435883324",
+          "sku": "E45T5",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Transparent Signal Orange"]
+        }
+      ]
+    },
+    {
+      "id": "9957619106108",
+      "handle": "pro-pctg-transparent-green-1-75mm",
+      "title": "Pro PCTG, Transparent Lime Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-transparent-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51506483462460",
+          "sku": "E45T7",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Transparent Lime Green"]
+        }
+      ]
+    },
+    {
+      "id": "9957621006652",
+      "handle": "pro-pctg-transparent-dark-blue-1-75mm",
+      "title": "Pro PCTG, Transparent Ultramarine Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-transparent-dark-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51506488213820",
+          "sku": "E45T8",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Transparent Ultramarine Blue"]
+        }
+      ]
+    },
+    {
+      "id": "9957625168188",
+      "handle": "pro-pctg-glow-in-the-dark-1-75mm",
+      "title": "Pro PCTG, Glow in the Dark, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-glow-in-the-dark-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51506494636348",
+          "sku": "E45G0",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Glow in the Dark"]
+        }
+      ]
+    },
+    {
+      "id": "9968990093628",
+      "handle": "pro-pctg-transparent-red-1-75mm-1",
+      "title": "Pro PCTG, Transparent Ruby Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-transparent-red-1-75mm-1",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51539131990332",
+          "sku": "E45T4",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Transparent Ruby Red"]
+        }
+      ]
+    },
+    {
+      "id": "10002536005948",
+      "handle": "refuel-recycled-regrind",
+      "title": "ReFuel - Recycled Pelletized 3D-Fuel Filaments",
+      "type": "",
+      "url": "https://www.3dfuel.com/products/refuel-recycled-regrind",
+      "options": ["Material", "Weight"],
+      "variants": [
+        {
+          "id": "51691035722044",
+          "sku": "MA1001",
+          "values": ["Standard PLA+", "1kg"]
+        },
+        {
+          "id": "51691035754812",
+          "sku": "MA3001",
+          "values": ["Tough Pro PLA+", "1kg"]
+        },
+        {
+          "id": "51691035787580",
+          "sku": "ME4001",
+          "values": ["Pro PCTG", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "10061181976892",
+      "handle": "pro-pctg-toolbox-red-1-75mm",
+      "title": "Pro PCTG, Toolbox Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-red-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51786451222844",
+          "sku": "E4534",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Red"]
+        },
+        {
+          "id": "67641103712572",
+          "sku": "E4734",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Toolbox Red"]
+        }
+      ]
+    },
+    {
+      "id": "10061183484220",
+      "handle": "pro-pctg-galaxy-black-1-75mm",
+      "title": "Pro PCTG, Galaxy Black (sparkly), 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-galaxy-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51786460430652",
+          "sku": "E45G1",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Galaxy Black (sparkly)"]
+        }
+      ]
+    },
+    {
+      "id": "10072396824892",
+      "handle": "pro-pctg-bone-white-1-75mm",
+      "title": "Pro PCTG, Bone White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-bone-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51823122907452",
+          "sku": "E45P3",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Bone White"]
+        }
+      ]
+    },
+    {
+      "id": "10072826151228",
+      "handle": "pro-pctg-caribbean-blue-1-75mm",
+      "title": "Pro PCTG, Caribbean Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-caribbean-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51823694151996",
+          "sku": "E4510",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Caribbean Blue"]
+        }
+      ]
+    },
+    {
+      "id": "10074022445372",
+      "handle": "pro-pctg-aquamarine-1-75mm",
+      "title": "Pro PCTG, Aquamarine Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-aquamarine-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51826643665212",
+          "sku": "E45P8",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Aquamarine Blue"]
+        }
+      ]
+    },
+    {
+      "id": "10074757660988",
+      "handle": "pro-pctg-navy-blue-1-75mm",
+      "title": "Pro PCTG, Navy Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-navy-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51828202340668",
+          "sku": "E4538",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Navy Blue"]
+        }
+      ]
+    },
+    {
+      "id": "10074987659580",
+      "handle": "pro-pctg-lime-green-1-75mm",
+      "title": "Pro PCTG, Lime Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-lime-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51829533049148",
+          "sku": "E4537",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Lime Green"]
+        }
+      ]
+    },
+    {
+      "id": "10092323438908",
+      "handle": "pro-pctg-2-85mm",
+      "title": "Pro PCTG, 2.85mm (Natural, Midnight Black, Industrial Gray, Fire Engine Red)",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-2-85mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "51892963705148",
+          "sku": "E4600",
+          "values": ["Pro PCTG", "1kg 2.85mm Spool", "Natural"]
+        },
+        {
+          "id": "51893056569660",
+          "sku": "E4601",
+          "values": ["Pro PCTG", "1kg 2.85mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "51893056602428",
+          "sku": "E4602",
+          "values": ["Pro PCTG", "1kg 2.85mm Spool", "Industrial Gray"]
+        },
+        {
+          "id": "52272337879356",
+          "sku": "E4604",
+          "values": ["Pro PCTG", "1kg 2.85mm Spool", "Fire Engine Red"]
+        },
+        {
+          "id": "51892963737916",
+          "sku": "E4800",
+          "values": ["Pro PCTG", "4kg 2.85mm Spool", "Natural"]
+        },
+        {
+          "id": "51893056635196",
+          "sku": "E4801",
+          "values": ["Pro PCTG", "4kg 2.85mm Spool", "Midnight Black"]
+        },
+        {
+          "id": "51893056667964",
+          "sku": "E4802",
+          "values": ["Pro PCTG", "4kg 2.85mm Spool", "Industrial Gray"]
+        },
+        {
+          "id": "52272337912124",
+          "sku": "",
+          "values": ["Pro PCTG", "4kg 2.85mm Spool", "Fire Engine Red"]
+        }
+      ]
+    },
+    {
+      "id": "10131020611900",
+      "handle": "pro-pctg-toolbox-yellow-1-75mm",
+      "title": "Pro PCTG, Toolbox Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-yellow-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52037737775420",
+          "sku": "E4536",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Yellow"]
+        },
+        {
+          "id": "53049814778172",
+          "sku": "E4736",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Toolbox Yellow"]
+        }
+      ]
+    },
+    {
+      "id": "10131026739516",
+      "handle": "pro-pctg-toolbox-teal-1-75mm",
+      "title": "Pro PCTG, Toolbox Teal, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-teal-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52037796921660",
+          "sku": "E4547",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Teal"]
+        },
+        {
+          "id": "52943658058044",
+          "sku": "E4747",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Toolbox Teal"]
+        }
+      ]
+    },
+    {
+      "id": "10131080741180",
+      "handle": "pro-pctg-toolbox-green-1-75mm",
+      "title": "Pro PCTG, Toolbox Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52038212583740",
+          "sku": "E4527",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Green"]
+        }
+      ]
+    },
+    {
+      "id": "10131190546748",
+      "handle": "pro-pctg-toolbox-orange-1-75mm",
+      "title": "Pro PCTG, Toolbox Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52038506217788",
+          "sku": "E4535",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Orange"]
+        }
+      ]
+    },
+    {
+      "id": "10131191464252",
+      "handle": "pro-pctg-toolbox-blue-1-75mm",
+      "title": "Pro PCTG, Toolbox Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52038529384764",
+          "sku": "E4548",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Blue"]
+        }
+      ]
+    },
+    {
+      "id": "10145161445692",
+      "handle": "tough-pro-pla-coyote-brown-1-75mm",
+      "title": "Tough Pro PLA+, Coyote Brown, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/tough-pro-pla-coyote-brown-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52107821613372",
+          "sku": "A3511",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Coyote Brown"]
+        }
+      ]
+    },
+    {
+      "id": "10190695465276",
+      "handle": "pro-pctg-coyote-brown-1-75mm",
+      "title": "Pro PCTG, Coyote Brown, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-coyote-brown-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52336104210748",
+          "sku": "E4511",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Coyote Brown"]
+        }
+      ]
+    },
+    {
+      "id": "10296235458876",
+      "handle": "pro-pctg-cf10-carbon-fiber-1-75mm",
+      "title": "Pro PCTG-CF10, 10% Carbon Fiber PCTG, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-cf10-carbon-fiber-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52732739322172",
+          "sku": "E45C10",
+          "values": ["Pro PCTG-CF10", "1kg 1.75mm Spool", "Midnight Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10332124152124",
+      "handle": "pro-pctg-electric-teal-1-75mm",
+      "title": "Pro PCTG, Electric Teal, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-electric-teal-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848391291196",
+          "sku": "E4528",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Electric Teal"]
+        }
+      ]
+    },
+    {
+      "id": "10332130017596",
+      "handle": "pro-pctg-toolbox-lime-1-75mm",
+      "title": "Pro PCTG, Toolbox Lime, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-lime-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848421503292",
+          "sku": "E4557",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Lime"]
+        },
+        {
+          "id": "68217984254268",
+          "sku": "E4757",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Toolbox Lime"]
+        }
+      ]
+    },
+    {
+      "id": "10332130902332",
+      "handle": "pro-pctg-toolbox-jig-blue-1-75mm",
+      "title": "Pro PCTG, Toolbox Jig Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-jig-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848423960892",
+          "sku": "E4558",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Jig Blue"]
+        }
+      ]
+    },
+    {
+      "id": "10332131328316",
+      "handle": "pro-pctg-toolbox-forest-green-1-75mm",
+      "title": "Pro PCTG, Toolbox Forest Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-forest-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848425566524",
+          "sku": "E4567",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Forest Green"]
+        }
+      ]
+    },
+    {
+      "id": "10332131655996",
+      "handle": "pro-pctg-toolbox-gunmetal-blue-1-75mm",
+      "title": "Pro PCTG, Toolbox Gunmetal Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-toolbox-gunmetal-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848426975548",
+          "sku": "E4568",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Toolbox Gunmetal Blue"]
+        },
+        {
+          "id": "52943655141692",
+          "sku": "E4768",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Toolbox Gunmetal Blue"]
+        }
+      ]
+    },
+    {
+      "id": "10332133065020",
+      "handle": "pro-pctg-royal-plum-1-75mm",
+      "title": "Pro PCTG, Royal Plum, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-royal-plum-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848432709948",
+          "sku": "E45A9",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Royal Plum"]
+        }
+      ]
+    },
+    {
+      "id": "10332133589308",
+      "handle": "pro-pctg-electric-pink-1-75mm",
+      "title": "Pro PCTG, Electric Pink, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-electric-pink-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848434348348",
+          "sku": "E45E4",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Electric Pink"]
+        }
+      ]
+    },
+    {
+      "id": "10332136112444",
+      "handle": "pro-pctg-transparent-ice-blue-1-75mm",
+      "title": "Pro PCTG, Transparent Ice Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-transparent-ice-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848444932412",
+          "sku": "E45T0",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Transparent Ice Blue"]
+        }
+      ]
+    },
+    {
+      "id": "10332136669500",
+      "handle": "pro-pctg-transparent-atomic-purple-1-75mm",
+      "title": "Pro PCTG, Transparent Atomic Purple, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-transparent-atomic-purple-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52848447521084",
+          "sku": "E45T9",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Transparent Atomic Purple"]
+        }
+      ]
+    },
+    {
+      "id": "10351797076284",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Natural, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52940058591548",
+          "sku": "E45G00",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Natural"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10351797371196",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-midnight-black-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Midnight Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-midnight-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52940061245756",
+          "sku": "E45G01",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Midnight Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10351797633340",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-toolbox-red-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Toolbox Red, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-toolbox-red-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "52940065636668",
+          "sku": "E45G34",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Toolbox Red"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10386181751100",
+      "handle": "farmfuel",
+      "title": "FarmFuel",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/farmfuel",
+      "options": ["Filament Material", "Filament Color", "Filament Spool Size"],
+      "variants": [
+        {
+          "id": "53065069003068",
+          "sku": "E4501-FF",
+          "values": ["Pro PCTG", "Midnight Black", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68015484207420",
+          "sku": "E4501-FC",
+          "values": ["Pro PCTG", "Midnight Black", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834110268",
+          "sku": "E45E3-FF",
+          "values": ["Pro PCTG", "Brightest White", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834143036",
+          "sku": "E45E3-FC",
+          "values": ["Pro PCTG", "Brightest White", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834175804",
+          "sku": "E4502-FF",
+          "values": ["Pro PCTG", "Industrial Gray", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834208572",
+          "sku": "E4502-FC",
+          "values": ["Pro PCTG", "Industrial Gray", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834241340",
+          "sku": "E4500-FF",
+          "values": ["Pro PCTG", "Natural", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834274108",
+          "sku": "E4500-FC",
+          "values": ["Pro PCTG", "Natural", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68015484240188",
+          "sku": "A3501-FF",
+          "values": ["Tough Pro PLA+", "Midnight Black", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68015484272956",
+          "sku": "A3501-FC",
+          "values": ["Tough Pro PLA+", "Midnight Black", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834306876",
+          "sku": "A35E3-FF",
+          "values": ["Tough Pro PLA+", "Brightest White", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834339644",
+          "sku": "A35E3-FC",
+          "values": ["Tough Pro PLA+", "Brightest White", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834372412",
+          "sku": "A3502-FF",
+          "values": ["Tough Pro PLA+", "Industrial Gray", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834405180",
+          "sku": "A3502-FC",
+          "values": ["Tough Pro PLA+", "Industrial Gray", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834437948",
+          "sku": "A3500-FF",
+          "values": ["Tough Pro PLA+", "Natural", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834470716",
+          "sku": "A3500-FC",
+          "values": ["Tough Pro PLA+", "Natural", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68015484305724",
+          "sku": "E1501-FF",
+          "values": ["Pro PETG", "Midnight Black", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68015484338492",
+          "sku": "E1501-FC",
+          "values": ["Pro PETG", "Midnight Black", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834503484",
+          "sku": "E15E3-FF",
+          "values": ["Pro PETG", "Brightest White", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834536252",
+          "sku": "E15E3-FC",
+          "values": ["Pro PETG", "Brightest White", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834569020",
+          "sku": "E1502-FF",
+          "values": ["Pro PETG", "Industrial Gray", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834601788",
+          "sku": "E1502-FC",
+          "values": ["Pro PETG", "Industrial Gray", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834634556",
+          "sku": "E1500-FF",
+          "values": ["Pro PETG", "Natural", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834667324",
+          "sku": "E1500-FC",
+          "values": ["Pro PETG", "Natural", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68015484371260",
+          "sku": "A1501-FF",
+          "values": ["Standard PLA+", "Midnight Black", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68015484404028",
+          "sku": "A1501-FC",
+          "values": ["Standard PLA+", "Midnight Black", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834700092",
+          "sku": "A15E3-FF",
+          "values": ["Standard PLA+", "Brightest White", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834732860",
+          "sku": "A15E3-FC",
+          "values": ["Standard PLA+", "Brightest White", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834765628",
+          "sku": "A1502-FF",
+          "values": ["Standard PLA+", "Industrial Gray", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834798396",
+          "sku": "A1502-FC",
+          "values": ["Standard PLA+", "Industrial Gray", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68115834831164",
+          "sku": "A1500-FF",
+          "values": ["Standard PLA+", "Natural", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68115834863932",
+          "sku": "A1500-FC",
+          "values": ["Standard PLA+", "Natural", "x10 1kg 1.75mm, No Return Label"]
+        },
+        {
+          "id": "68174401863996",
+          "sku": "E4534-FF",
+          "values": ["Pro PCTG", "Toolbox Red", "x10 1kg 1.75mm, Return Label"]
+        },
+        {
+          "id": "68174401896764",
+          "sku": "E4534-FC",
+          "values": ["Pro PCTG", "Toolbox Red", "x10 1kg 1.75mm, No Return Label"]
+        }
+      ]
+    },
+    {
+      "id": "10393877676348",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-snow-white-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Snow White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-snow-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53089257193788",
+          "sku": "E45G03",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Snow White"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10393881018684",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-industrial-gray-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Industrial Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-industrial-gray-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53089274495292",
+          "sku": "E45G02",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Industrial Gray"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10393881936188",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-olive-green-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Olive Green, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-olive-green-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53089278787900",
+          "sku": "E45G17",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Olive Green"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10393882263868",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-toolbox-yellow-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Toolbox Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-toolbox-yellow-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53089281081660",
+          "sku": "E45G36",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Toolbox Yellow"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10393882624316",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-toolbox-gunmetal-blue-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Toolbox Gunmetal Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-toolbox-gunmetal-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53089283506492",
+          "sku": "E45G68",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Toolbox Gunmetal Blue"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10398365581628",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-refuel-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, ReFuel, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-refuel-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53104547791164",
+          "sku": "E45GR0",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Recycled/Color Transitions"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10432322502972",
+      "handle": "pro-pctg-transparent-smoke-black-1-75mm",
+      "title": "Pro PCTG, Transparent Smoke Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-transparent-smoke-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53519259861308",
+          "sku": "E45T1",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Transparent Smoke Black"]
+        }
+      ]
+    },
+    {
+      "id": "10432325976380",
+      "handle": "pro-pctg-translucent-black-1-75mm",
+      "title": "Pro PCTG, Translucent Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-translucent-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53519263629628",
+          "sku": "E45C1",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Translucent Black"]
+        }
+      ]
+    },
+    {
+      "id": "10432326304060",
+      "handle": "pro-pctg-translucent-white-1-75mm",
+      "title": "Pro PCTG, Translucent White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-translucent-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53519264055612",
+          "sku": "E45C3",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Translucent White"]
+        },
+        {
+          "id": "68330074374460",
+          "sku": "E47C3",
+          "values": ["Pro PCTG", "4kg 1.75mm Spool", "Translucent White"]
+        }
+      ]
+    },
+    {
+      "id": "10432326861116",
+      "handle": "pro-pctg-translucent-magenta-1-75mm",
+      "title": "Pro PCTG, Translucent Magenta, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-translucent-magenta-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53519265169724",
+          "sku": "E45C4",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Translucent Magenta"]
+        }
+      ]
+    },
+    {
+      "id": "10432327090492",
+      "handle": "pro-pctg-translucent-yellow-1-75mm",
+      "title": "Pro PCTG, Translucent Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-translucent-yellow-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53519265562940",
+          "sku": "E45C6",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Translucent Yellow"]
+        }
+      ]
+    },
+    {
+      "id": "10432327319868",
+      "handle": "pro-pctg-translucent-cyan-1-75mm",
+      "title": "Pro PCTG, Translucent Cyan, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-translucent-cyan-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53519266087228",
+          "sku": "E45C8",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "Translucent Cyan"]
+        }
+      ]
+    },
+    {
+      "id": "10456775524668",
+      "handle": "tough-pro-pla-athens-blue-1-75mm",
+      "title": "Tough Pro PLA+, Athens Blue, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/tough-pro-pla-athens-blue-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "53996955042108",
+          "sku": "A3578",
+          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Athens Blue"]
+        }
+      ]
+    },
+    {
+      "id": "10467949117756",
+      "handle": "pro-pctg-fde-v2-1-75mm",
+      "title": "Pro PCTG, FDE V2, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-fde-v2-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "54019325690172",
+          "sku": "E4531",
+          "values": ["Pro PCTG", "1kg 1.75mm Spool", "FDE V2"]
+        }
+      ]
+    },
+    {
+      "id": "10475392893244",
+      "handle": "pro-pctg-gf10-10-glass-fiber-pctg-toolbox-orange-1-75mm",
+      "title": "Pro PCTG-GF10, 10% Glass Fiber PCTG, Toolbox Orange, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-pctg-gf10-10-glass-fiber-pctg-toolbox-orange-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "54277662966076",
+          "sku": "E45G35",
+          "values": ["Pro PCTG-GF10", "1kg 1.75mm Spool", "Toolbox Orange"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10478228472124",
+      "handle": "pro-petg-industrial-gray-1-75mm",
+      "title": "Pro PETG, Industrial Gray, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/pro-petg-industrial-gray-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "54339621880124",
+          "sku": "E1502",
+          "values": ["Pro PETG", "1kg 1.75mm Spool", "Industrial Gray"]
+        }
+      ]
+    },
+    {
+      "id": "15406236565820",
+      "handle": "ftc-plate-builder-colors",
+      "title": "FTC Plate Builder Colors",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/ftc-plate-builder-colors",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "67636560363836",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "15472389521724",
+      "handle": "standard-pla-translucent-black-1-75mm",
+      "title": "Standard PLA+, Translucent Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-translucent-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "68100551016764",
+          "sku": "A15C1",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Translucent Black"]
+        }
+      ]
+    },
+    {
+      "id": "15472392208700",
+      "handle": "standard-pla-translucent-white-1-75mm",
+      "title": "Standard PLA+, Translucent White, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-translucent-white-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "68100589912380",
+          "sku": "A15C3",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Translucent White"]
+        }
+      ]
+    },
+    {
+      "id": "15472393355580",
+      "handle": "standard-pla-translucent-magenta-1-75mm",
+      "title": "Standard PLA+, Translucent Magenta, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-translucent-magenta-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "68100604199228",
+          "sku": "A15C4",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Translucent Magenta"]
+        }
+      ]
+    },
+    {
+      "id": "15472394699068",
+      "handle": "standard-pla-translucent-yellow-1-75mm",
+      "title": "Standard PLA+, Translucent Yellow, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-translucent-yellow-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "68100614324540",
+          "sku": "A15C6",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Translucent Yellow"]
+        }
+      ]
+    },
+    {
+      "id": "15472396927292",
+      "handle": "standard-pla-translucent-cyan-1-75mm",
+      "title": "Standard PLA+, Translucent Cyan, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-translucent-cyan-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "68100625989948",
+          "sku": "A15C8",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Translucent Cyan"]
+        }
+      ]
+    },
+    {
+      "id": "15472399483196",
+      "handle": "standard-pla-transparent-smoke-black-1-75mm",
+      "title": "Standard PLA+, Transparent Smoke Black, 1.75mm",
+      "type": "Filament",
+      "url": "https://www.3dfuel.com/products/standard-pla-transparent-smoke-black-1-75mm",
+      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
+      "variants": [
+        {
+          "id": "68100641521980",
+          "sku": "A15T1",
+          "values": ["Standard PLA+", "1kg 1.75mm Spool", "Transparent Smoke Black"]
+        }
+      ]
+    }
+  ]
+}

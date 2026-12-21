@@ -1,0 +1,2671 @@
+{
+  "brand": "3DXTech",
+  "url": "https://www.3dxtech.com",
+  "products": [
+    {
+      "id": "7626113155125",
+      "handle": "3dxmax-r-asa",
+      "title": "3DXMAX® ASA",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxmax-r-asa",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019537244523",
+          "sku": "ASA01UN201000BK01",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809008844853",
+          "sku": "ASA01UN201000BL01",
+          "values": ["Reflex Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53839524168043",
+          "sku": "ASA01UN201000BL05",
+          "values": ["Mid Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809008877621",
+          "sku": "ASA01UN201000BR01",
+          "values": ["Flat Dark Earth", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809008910389",
+          "sku": "ASA01UN201000GN11",
+          "values": ["Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "54271959269739",
+          "sku": "ASA01UN201000GY02",
+          "values": ["Dark Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53657064276331",
+          "sku": "ASA01UN201000GY04",
+          "values": ["Glacier Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809009074229",
+          "sku": "ASA01UN201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019537277291",
+          "sku": "ASA01UN201000OR03",
+          "values": ["Orange", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019540324715",
+          "sku": "ASA01UN201000RD01",
+          "values": ["Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809009205301",
+          "sku": "ASA01UN201000WT01",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809009270837",
+          "sku": "ASA01UN201000YL01",
+          "values": ["Yellow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019537441131",
+          "sku": "ASA01UN301000BK01",
+          "values": ["Black", "2.85mm", "1kg"]
+        },
+        {
+          "id": "53836497158507",
+          "sku": "ASA01UN301000RD01",
+          "values": ["Red", "2.85mm", "1kg"]
+        },
+        {
+          "id": "53019537506667",
+          "sku": "ASA01UN204000BK01",
+          "values": ["Black", "1.75mm", "4kg"]
+        },
+        {
+          "id": "43809008975925",
+          "sku": "ASA01UN204000GY02",
+          "values": ["Dark Grey", "1.75mm", "4kg"]
+        },
+        {
+          "id": "43809009238069",
+          "sku": "ASA01UN204000WT01",
+          "values": ["White", "1.75mm", "4kg"]
+        },
+        {
+          "id": "53836497224043",
+          "sku": "ASA01UN304000BK01",
+          "values": ["Black", "2.85mm", "4kg"]
+        },
+        {
+          "id": "51753323921771",
+          "sku": "006BK05A-010K",
+          "values": ["Black", "1.75mm", "10kg"]
+        },
+        {
+          "id": "51753323954539",
+          "sku": "006WT00A-010K",
+          "values": ["White", "1.75mm", "10kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113286197",
+      "handle": "3dxmax-r-pc",
+      "title": "3DXMAX® PC",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxmax-r-pc",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53063563608427",
+          "sku": "PC001UN200500BK01",
+          "values": ["Black", "1.75mm", "500g"]
+        },
+        {
+          "id": "43867410333749",
+          "sku": "PC001UN200500WT01",
+          "values": ["White", "1.75mm", "500g"]
+        },
+        {
+          "id": "53063563641195",
+          "sku": "PC001UN202000BK01",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "43809012580405",
+          "sku": "PC001UN202000WT01",
+          "values": ["White", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113417269",
+      "handle": "3dxstat-esd-abs-1",
+      "title": "3DXSTAT™ ESD-ABS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxstat-esd-abs-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779595337781",
+          "sku": "ABS02ES200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809013104693",
+          "sku": "ABS02ES300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809013071925",
+          "sku": "ABS02ES202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113515573",
+      "handle": "3dxstat-esd-pc-1",
+      "title": "3DXSTAT™ ESD-PC",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxstat-esd-pc-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779594715189",
+          "sku": "022BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626113646645",
+      "handle": "3dxstat-esd-petg",
+      "title": "3DXSTAT™ ESD-PETG",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxstat-esd-petg",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43690849566773",
+          "sku": "PTG02ES100750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809015791669",
+          "sku": "PTG02ES300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809015758901",
+          "sku": "PTG02ES102000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "43809015824437",
+          "sku": "PTG02ES302000BK00",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113679413",
+      "handle": "3dxstat-esd-pla-1",
+      "title": "3DXSTAT™ ESD-PLA",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxstat-esd-pla-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43766791372853",
+          "sku": "PLA02ES100750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809016086581",
+          "sku": "PLA02ES300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809016053813",
+          "sku": "PLA02ES102000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "43809016119349",
+          "sku": "PLA02ES302000BK00",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113744949",
+      "handle": "3dxtech-r-abs",
+      "title": "3DXTECH® ABS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxtech-r-abs",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019554414955",
+          "sku": "ABS01UN201000BK01",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809016774709",
+          "sku": "ABS01UN201000BL01",
+          "values": ["Reflex Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53836492603755",
+          "sku": "ABS01UN201000BL05",
+          "values": ["Mid Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809016807477",
+          "sku": "ABS01UN201000GN11",
+          "values": ["Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809016840245",
+          "sku": "ABS01UN201000GY02",
+          "values": ["Dark Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809016971317",
+          "sku": "ABS01UN201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019554447723",
+          "sku": "ABS01UN201000OR03",
+          "values": ["Orange", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019561230699",
+          "sku": "ABS01UN201000RD01",
+          "values": ["Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809017069621",
+          "sku": "ABS01UN201000RD04",
+          "values": ["Burgundy", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809017102389",
+          "sku": "ABS01UN201000WT01",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809017233461",
+          "sku": "ABS01UN201000YL01",
+          "values": ["Yellow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019554480491",
+          "sku": "ABS01UN301000BK01",
+          "values": ["Black", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43809016905781",
+          "sku": "ABS01UN301000GY02",
+          "values": ["Dark Grey", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43864603099189",
+          "sku": "ABS01UN301000NAT0",
+          "values": ["Natural", "2.85mm", "1kg"]
+        },
+        {
+          "id": "53019554513259",
+          "sku": "ABS01UN301000OR03",
+          "values": ["Orange", "2.85mm", "1kg"]
+        },
+        {
+          "id": "53836492636523",
+          "sku": "ABS01UN301000RD01",
+          "values": ["Red", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43809017167925",
+          "sku": "ABS01UN301000WT01",
+          "values": ["White", "2.85mm", "1kg"]
+        },
+        {
+          "id": "53019554578795",
+          "sku": "ABS01UN204000BK01",
+          "values": ["Black", "1.75mm", "4kg"]
+        },
+        {
+          "id": "43809016873013",
+          "sku": "ABS01UN204000GY02",
+          "values": ["Dark Grey", "1.75mm", "4kg"]
+        },
+        {
+          "id": "52122344685931",
+          "sku": "ABS01UN204000NAT0",
+          "values": ["Natural", "1.75mm", "4kg"]
+        },
+        {
+          "id": "53037819363691",
+          "sku": "ABS01UN204000RD01",
+          "values": ["Red", "1.75mm", "4kg"]
+        },
+        {
+          "id": "43809017135157",
+          "sku": "ABS01UN204000WT01",
+          "values": ["White", "1.75mm", "4kg"]
+        },
+        {
+          "id": "53019554611563",
+          "sku": "ABS01UN304000BK01",
+          "values": ["Black", "2.85mm", "4kg"]
+        },
+        {
+          "id": "43809016938549",
+          "sku": "ABS01UN304000GY02",
+          "values": ["Dark Grey", "2.85mm", "4kg"]
+        },
+        {
+          "id": "43809017200693",
+          "sku": "ABS01UN304000WT01",
+          "values": ["White", "2.85mm", "4kg"]
+        },
+        {
+          "id": "51752294220139",
+          "sku": "029WT00A-010K",
+          "values": ["White", "1.75mm", "10kg"]
+        },
+        {
+          "id": "53019554644331",
+          "sku": "ABS01UN210000BK01",
+          "values": ["Black", "1.75mm", "10kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113777717",
+      "handle": "amidex-nylon-6-67",
+      "title": "AMIDEX™ NYLON 6-66",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/amidex-nylon-6-67",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43690851434549",
+          "sku": "NYL04UN100750BK01",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809017561141",
+          "sku": "NYL04UN300750BK01",
+          "values": ["Black", "2.85mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626113843253",
+      "handle": "aquatek-pva-1",
+      "title": "AQUATEK™ PVA",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/aquatek-pva-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "52159388451179",
+          "sku": "SUP03UN100750NAT0",
+          "values": ["Natural", "1.75mm", "750g"]
+        },
+        {
+          "id": "43855869640757",
+          "sku": "SUP03UN300750NAT0",
+          "values": ["Natural", "2.85mm", "750g"]
+        },
+        {
+          "id": "43866206765109",
+          "sku": "SUP03UN301000NAT0",
+          "values": ["Natural", "2.85mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113908789",
+      "handle": "carbonx-abs-cf-1",
+      "title": "CARBONX™ ABS+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-abs-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779590914101",
+          "sku": "ABS03CF200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809018052661",
+          "sku": "ABS03CF300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809018019893",
+          "sku": "ABS03CF202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "53836494209387",
+          "sku": "ABS03CF302000BK00",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113941557",
+      "handle": "carbonx-asa-cf-1",
+      "title": "CARBONX™ ASA+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-asa-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779590357045",
+          "sku": "ASA03CF200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809018740789",
+          "sku": "ASA03CF300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43864604606517",
+          "sku": "ASA03CF202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "43809018773557",
+          "sku": "ASA03CF302000BK00",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626113974325",
+      "handle": "carbonx-ezpc-cf-1",
+      "title": "CARBONX™ ezPC™+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-ezpc-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43766795436085",
+          "sku": "PC006CF100750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809020018741",
+          "sku": "PC006CF300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809019953205",
+          "sku": "PC006CF102000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "43809020051509",
+          "sku": "PC006CF302000BK00",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114039861",
+      "handle": "carbonx-nylon-12-cf-1",
+      "title": "CARBONX™ NYLON 12+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-nylon-12-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "52645212356971",
+          "sku": "103BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43779588915253",
+          "sku": "NYL06CF202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114072629",
+      "handle": "carbonx-nylon-6-cf-1",
+      "title": "CARBONX™ NYLON 6+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-nylon-6-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019615592811",
+          "sku": "061BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "53034696278379",
+          "sku": "NYL03CF300750BK01",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "53019615625579",
+          "sku": "NYL03CF202000BK01",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "53019615658347",
+          "sku": "NYL03CF302000BK01",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114105397",
+      "handle": "carbonx-pc-cf-1",
+      "title": "CARBONX™ PC+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-pc-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779587735605",
+          "sku": "PC003CF200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809022607413",
+          "sku": "PC003CF202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114138165",
+      "handle": "carbonx-peek-cf10-1",
+      "title": "CARBONX™ PEEK+CF10",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-peek-cf10-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43809000620085",
+          "sku": "PK003CF200250BK00",
+          "values": ["Black", "1.75mm", "250g"]
+        },
+        {
+          "id": "43867413938229",
+          "sku": "PK003CF200500BK00",
+          "values": ["Black", "1.75mm", "500g"]
+        },
+        {
+          "id": "43779587375157",
+          "sku": "PK003CF201000BK00",
+          "values": ["Black", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114203701",
+      "handle": "pei-cf15",
+      "title": "CARBONX™ PEI 9085+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/pei-cf15",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43809000849461",
+          "sku": "PEI04CF200250BK00",
+          "values": ["Black", "1.75mm", "250g"]
+        },
+        {
+          "id": "43867412824117",
+          "sku": "PEI04CF200500BK00",
+          "values": ["Black", "1.75mm", "500g"]
+        },
+        {
+          "id": "43779586687029",
+          "sku": "PEI04CF202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114236469",
+      "handle": "carbonx-pekk-a-cf15-1",
+      "title": "CARBONX™ PEKK-A+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-pekk-a-cf15-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43866670006325",
+          "sku": "PKK08CF200250BK00",
+          "values": ["Black", "1.75mm", "250g"]
+        },
+        {
+          "id": "54328714887531",
+          "sku": "PKK07CF200500BK00",
+          "values": ["Black", "1.75mm", "500g"]
+        },
+        {
+          "id": "43841088978997",
+          "sku": "PKK08CF200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626114302005",
+      "handle": "carbonx-petg-cf-1",
+      "title": "CARBONX™ PETG+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-petg-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43766793076789",
+          "sku": "PTG03CF100750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809025654837",
+          "sku": "PTG03CF300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809025589301",
+          "sku": "PTG03CF102000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114334773",
+      "handle": "carbonx-pla-cf-1",
+      "title": "CARBONX™ PLA+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-pla-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43809028702261",
+          "sku": "PLA03CF300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809028735029",
+          "sku": "PLA03CF302000BK00",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114367541",
+      "handle": "carbonx-pp-cf-1",
+      "title": "CARBONX™ PP+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-pp-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53063511703915",
+          "sku": "088BK00A-650G",
+          "values": ["Black", "1.75mm", "650g"]
+        }
+      ]
+    },
+    {
+      "id": "7626114433077",
+      "handle": "ecomax-r-pla",
+      "title": "ECOMAX® PLA",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/ecomax-r-pla",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019533508971",
+          "sku": "PLA06UN101000BK01",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809029390389",
+          "sku": "PLA06UN101000BL01",
+          "values": ["Reflex Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809029455925",
+          "sku": "PLA06UN101000GY02",
+          "values": ["Dark Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809029586997",
+          "sku": "PLA06UN101000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019608318315",
+          "sku": "PLA06UN101000OR01",
+          "values": ["Orange", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809029652533",
+          "sku": "PLA06UN101000RD06",
+          "values": ["True Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809029685301",
+          "sku": "PLA06UN101000WT01",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019606679915",
+          "sku": "PLA06UN301000BK01",
+          "values": ["Black", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43809029521461",
+          "sku": "PLA06UN301000GY02",
+          "values": ["Dark Grey", "2.85mm", "1kg"]
+        },
+        {
+          "id": "53019606188395",
+          "sku": "PLA06UN104000BK01",
+          "values": ["Black", "1.75mm", "4kg"]
+        },
+        {
+          "id": "43809029488693",
+          "sku": "PLA06UN104000GY02",
+          "values": ["Dark Grey", "1.75mm", "4kg"]
+        },
+        {
+          "id": "53019607105899",
+          "sku": "PLA06UN304000BK01",
+          "values": ["Black", "2.85mm", "4kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114465845",
+      "handle": "ecomax-r-tough-pla",
+      "title": "ECOMAX® TOUGH PLA",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/ecomax-r-tough-pla",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019548647787",
+          "sku": "094BK05C-750G",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "53019548680555",
+          "sku": "PLA04UN100750BK01",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809030176821",
+          "sku": "PLA04UN100750GY02",
+          "values": ["Dark Grey", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809030209589",
+          "sku": "PLA04UN100750WT01",
+          "values": ["White", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626114498613",
+      "handle": "esd-flex-tpu",
+      "title": "3DXSTAT™ ESD-TPU (60D)",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/esd-flex-tpu",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53485802783083",
+          "sku": "114BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43808130826293",
+          "sku": "TPU02ES300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626114564149",
+      "handle": "ezpc-polycarbonate-1",
+      "title": "ezPC™ POLYCARBONATE",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/ezpc-polycarbonate-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53063538770283",
+          "sku": "PC005UN100750BK01",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809032863797",
+          "sku": "PC005UN100750GY02",
+          "values": ["Dark Grey", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809032994869",
+          "sku": "PC005UN100750RD06",
+          "values": ["True Red", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809033191477",
+          "sku": "PC005UN100750WT01",
+          "values": ["White", "1.75mm", "750g"]
+        },
+        {
+          "id": "53063539589483",
+          "sku": "PC005UN300750BK01",
+          "values": ["Black", "2.85mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626114629685",
+      "handle": "fibrex-nylon-6-gf-1",
+      "title": "FIBREX™ NYLON 6+GF30",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/fibrex-nylon-6-gf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53020984574315",
+          "sku": "NYL05GF100750BK01",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809034731573",
+          "sku": "NYL05GF100750BR01",
+          "values": ["Flat Dark Earth", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809034764341",
+          "sku": "NYL05GF100750GY02",
+          "values": ["Dark Grey", "1.75mm", "750g"]
+        },
+        {
+          "id": "43864602640437",
+          "sku": "NYL05GF100750SV01",
+          "values": ["Metallic Silver", "1.75mm", "750g"]
+        },
+        {
+          "id": "43864602705973",
+          "sku": "NYL05GF100750TN01",
+          "values": ["Tactical Tan", "1.75mm", "750g"]
+        },
+        {
+          "id": "43864602771509",
+          "sku": "NYL05GF100750WT01",
+          "values": ["White", "1.75mm", "750g"]
+        },
+        {
+          "id": "53020984607083",
+          "sku": "NYL05GF300750BK01",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "53020984639851",
+          "sku": "NYL05GF102000BK01",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "53020984672619",
+          "sku": "NYL05GF302000BK01",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114662453",
+      "handle": "fibrex-nylon-12-gf30-1",
+      "title": "FIBREX™ NYLON 12+GF30",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/fibrex-nylon-12-gf30-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779582394421",
+          "sku": "NYL18GF200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809001078837",
+          "sku": "NYL18GF202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114695221",
+      "handle": "fibrex-peek-gf20-1",
+      "title": "FIBREX™ PEEK+GF20",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/fibrex-peek-gf20-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43864604540981",
+          "sku": "PK004GF200250NAT0",
+          "values": ["Natural", "1.75mm", "250g"]
+        },
+        {
+          "id": "43867413970997",
+          "sku": "PK004GF200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "43864604573749",
+          "sku": "PK004GF201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114727989",
+      "handle": "pei-gf30",
+      "title": "FIBREX™ PEI+GF30",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/pei-gf30",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43810102116405",
+          "sku": "PEI05GF200250NAT0",
+          "values": ["Natural", "1.75mm", "250g"]
+        },
+        {
+          "id": "53913059590507",
+          "sku": "PEI05GF200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "43810102181941",
+          "sku": "PEI05GF201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114826293",
+      "handle": "firewire-r-fr-abs",
+      "title": "FIREWIRE® FR-ABS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/firewire-r-fr-abs",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779580690485",
+          "sku": "ABS07FR200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809036894261",
+          "sku": "ABS07FR300750BK00",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809036861493",
+          "sku": "ABS07FR202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "43809036927029",
+          "sku": "ABS07FR302000BK00",
+          "values": ["Black", "2.85mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114859061",
+      "handle": "firewire-r-fr-pc-abs",
+      "title": "FIREWIRE® FR-PC/ABS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/firewire-r-fr-pc-abs",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779580264501",
+          "sku": "PCA03FR200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809037058101",
+          "sku": "PCA03FR202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114891829",
+      "handle": "fluorx-pvdf-1",
+      "title": "FLUORX™ PVDF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/fluorx-pvdf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779579805749",
+          "sku": "PVD01UN100750NAT0",
+          "values": ["Natural", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809001766965",
+          "sku": "PVD01UN300750NAT0",
+          "values": ["Natural", "2.85mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626114957365",
+      "handle": "ion-pa6-alloy-5",
+      "title": "ION™ NYLON 6 ALLOY",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/ion-pa6-alloy-5",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43690859331637",
+          "sku": "NYL11UN100750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809037549621",
+          "sku": "NYL11UN102000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626114990133",
+      "handle": "max-g-pctg-1",
+      "title": "MAX-G™ PCTG",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/max-g-pctg-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019508539755",
+          "sku": "PTG07UN100750BK01",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809039876149",
+          "sku": "PTG07UN100750GY02",
+          "values": ["Dark Grey", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809040007221",
+          "sku": "PTG07UN100750NAT0",
+          "values": ["Natural", "1.75mm", "750g"]
+        },
+        {
+          "id": "43809040138293",
+          "sku": "PTG07UN100750WT01",
+          "values": ["White", "1.75mm", "750g"]
+        },
+        {
+          "id": "53019508572523",
+          "sku": "PTG07UN300750BK01",
+          "values": ["Black", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809039941685",
+          "sku": "PTG07UN300750GY02",
+          "values": ["Dark Grey", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809040072757",
+          "sku": "PTG07UN300750NAT0",
+          "values": ["Natural", "2.85mm", "750g"]
+        },
+        {
+          "id": "43809040203829",
+          "sku": "PTG07UN300750WT01",
+          "values": ["White", "2.85mm", "750g"]
+        },
+        {
+          "id": "53019436384619",
+          "sku": "131BK05A-002K",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "53019436417387",
+          "sku": "131BK05C-002K",
+          "values": ["Black", "2.85mm", "2kg"]
+        },
+        {
+          "id": "53019436450155",
+          "sku": "131GY02A-002K",
+          "values": ["Dark Grey", "1.75mm", "2kg"]
+        },
+        {
+          "id": "53019436482923",
+          "sku": "131NT00A-002K",
+          "values": ["Natural", "1.75mm", "2kg"]
+        },
+        {
+          "id": "53019436515691",
+          "sku": "131WT02A-002K",
+          "values": ["White", "1.75mm", "2kg"]
+        },
+        {
+          "id": "53350586450283",
+          "sku": "PTG07UN102500WT01",
+          "values": ["White", "1.75mm", "2.5kg"]
+        },
+        {
+          "id": "53019436548459",
+          "sku": "PTG07UN302500GY02",
+          "values": ["Dark Grey", "2.85mm", "2.5kg"]
+        },
+        {
+          "id": "53019436581227",
+          "sku": "PTG07UN302500NAT0",
+          "values": ["Natural", "2.85mm", "2.5kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115055669",
+      "handle": "max-g-petg-1",
+      "title": "MAX-G™ PETG",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/max-g-petg-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019533869419",
+          "sku": "PTG01UN101000BK01",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809041481781",
+          "sku": "PTG01UN101000BL01",
+          "values": ["Reflex Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "51716896588139",
+          "sku": "PTG01UN101000GY02",
+          "values": ["Dark Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809041612853",
+          "sku": "PTG01UN101000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019570504043",
+          "sku": "PTG01UN101000OR03",
+          "values": ["Orange", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019570536811",
+          "sku": "PTG01UN101000RD01",
+          "values": ["Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43864603623477",
+          "sku": "PTG01UN101000WT01",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809041809461",
+          "sku": "PTG01UN101000YL01",
+          "values": ["Yellow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019570569579",
+          "sku": "PTG01UN301000BK01",
+          "values": ["Black", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43809041547317",
+          "sku": "PTG01UN301000GY02",
+          "values": ["Dark Grey", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43809041645621",
+          "sku": "PTG01UN301000NAT0",
+          "values": ["Natural", "2.85mm", "1kg"]
+        },
+        {
+          "id": "53019570602347",
+          "sku": "PTG01UN104000BK01",
+          "values": ["Black", "1.75mm", "4kg"]
+        },
+        {
+          "id": "43809041514549",
+          "sku": "PTG01UN104000GY02",
+          "values": ["Dark Grey", "1.75mm", "4kg"]
+        },
+        {
+          "id": "43809041743925",
+          "sku": "PTG01UN104000WT01",
+          "values": ["White", "1.75mm", "4kg"]
+        },
+        {
+          "id": "53019571650923",
+          "sku": "PTG01UN304000BK01",
+          "values": ["Black", "2.85mm", "4kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115088437",
+      "handle": "obsidian-gf-pa6-1",
+      "title": "OBSIDIAN™ NYLON 6+GF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/obsidian-gf-pa6-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53836488868203",
+          "sku": "NYL10GF101000BL01",
+          "values": ["Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809041907765",
+          "sku": "NYL10GF101000BR01",
+          "values": ["Flat Dark Earth", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53836488900971",
+          "sku": "NYL10GF101000OR06",
+          "values": ["Orange", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53836488933739",
+          "sku": "NYL10GF101000TN01",
+          "values": ["Tactical Tan", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115153973",
+      "handle": "simubone-r",
+      "title": "SIMUBONE®",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/simubone-r",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "54481700651371",
+          "sku": "BON02OT100750WT02",
+          "values": ["Antique White", "1.75mm", "750g"]
+        },
+        {
+          "id": "54481700684139",
+          "sku": "BON02OT300750WT02",
+          "values": ["Antique White", "2.85mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626115186741",
+      "handle": "thermax-hts1-1",
+      "title": "THERMAX™ HTS1",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-hts1-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43867417182261",
+          "sku": "SUP07UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "43779576463413",
+          "sku": "SUP07UN201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115219509",
+      "handle": "thermax-hts2-1",
+      "title": "THERMAX™ HTS2",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-hts2-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43871032737845",
+          "sku": "SUP01UN200250NAT0",
+          "values": ["Natural", "1.75mm", "250g"]
+        },
+        {
+          "id": "43867416494133",
+          "sku": "SUP01UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "43779576266805",
+          "sku": "SUP01UN201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53836501320043",
+          "sku": "SUP01UN202000NAT0",
+          "values": ["Natural", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115252277",
+      "handle": "thermax-mts1-1",
+      "title": "THERMAX™ MTS1",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-mts1-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779575939125",
+          "sku": "SUP08UN202000BK00",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115285045",
+      "handle": "thermax-peek-1",
+      "title": "THERMAX™ PEEK",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-peek-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43809002717237",
+          "sku": "PK001UN200250NAT0",
+          "values": ["Natural", "1.75mm", "250g"]
+        },
+        {
+          "id": "43867413282869",
+          "sku": "PK001UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "43779575578677",
+          "sku": "PK001UN201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115317813",
+      "handle": "thermax-pei-1010",
+      "title": "THERMAX™ PEI 1010",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-pei-1010",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019535147371",
+          "sku": "PEI02UN200250BK01",
+          "values": ["Black", "1.75mm", "250g"]
+        },
+        {
+          "id": "43809003012149",
+          "sku": "PEI02UN200250NAT0",
+          "values": ["Natural", "1.75mm", "250g"]
+        },
+        {
+          "id": "53019535180139",
+          "sku": "PEI02UN200500BK01",
+          "values": ["Black", "1.75mm", "500g"]
+        },
+        {
+          "id": "43818700177461",
+          "sku": "PEI02UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "53019535212907",
+          "sku": "PEI02UN201000BK01",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "51618342437227",
+          "sku": "PEI02UN201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53836477497707",
+          "sku": "PEI02UN202000BK01",
+          "values": ["Black", "1.75mm", "2kg"]
+        },
+        {
+          "id": "43809003110453",
+          "sku": "PEI02UN202000NAT0",
+          "values": ["Natural", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115383349",
+      "handle": "thermax-pei-9085",
+      "title": "THERMAX™ PEI 9085",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-pei-9085",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019599503723",
+          "sku": "PEI01UN200250BK01",
+          "values": ["Black", "1.75mm", "250g"]
+        },
+        {
+          "id": "43809004585013",
+          "sku": "PEI01UN200250NAT0",
+          "values": ["Natural", "1.75mm", "250g"]
+        },
+        {
+          "id": "53019599536491",
+          "sku": "PEI01UN200500BK01",
+          "values": ["Black", "1.75mm", "500g"]
+        },
+        {
+          "id": "43818699948085",
+          "sku": "PEI01UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "43818699980853",
+          "sku": "PEI01UN200500RD00",
+          "values": ["Scarlet", "1.75mm", "500g"]
+        },
+        {
+          "id": "53019599569259",
+          "sku": "PEI01UN201000BK01",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809004650549",
+          "sku": "PEI01UN201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809004683317",
+          "sku": "PEI01UN202000NAT0",
+          "values": ["Natural", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115416117",
+      "handle": "pekk-a",
+      "title": "THERMAX™ PEKK-A",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/pekk-a",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43809007599669",
+          "sku": "PKK04UN200250NAT0",
+          "values": ["Natural", "1.75mm", "250g"]
+        },
+        {
+          "id": "43867414134837",
+          "sku": "PKK04UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "53019535442283",
+          "sku": "PKK09UN100500BK01",
+          "values": ["Black", "1.75mm", "500g"]
+        },
+        {
+          "id": "43808131350581",
+          "sku": "PKK04UN201000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "53019533377899",
+          "sku": "PKK09UN101000BK01",
+          "values": ["Black", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115448885",
+      "handle": "thermax-pes-1",
+      "title": "THERMAX™ PES",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-pes-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43867413250101",
+          "sku": "PES01UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        },
+        {
+          "id": "53836500795755",
+          "sku": "PES01UN202000NAT0",
+          "values": ["Natural", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7626115481653",
+      "handle": "thermax-ppe-ps-1",
+      "title": "THERMAX™ PPE/PS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-ppe-ps-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779572924469",
+          "sku": "PPE01UN200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7626115547189",
+      "handle": "thermax-ppsu-1",
+      "title": "THERMAX™ PPSU",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-ppsu-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43818699096117",
+          "sku": "PPU01UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        }
+      ]
+    },
+    {
+      "id": "7626115579957",
+      "handle": "thermax-psu-1",
+      "title": "THERMAX™ PSU",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-psu-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "51662913241451",
+          "sku": "PSU01UN200250NAT0",
+          "values": ["Natural", "1.75mm", "250g"]
+        },
+        {
+          "id": "43818698932277",
+          "sku": "PSU01UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        }
+      ]
+    },
+    {
+      "id": "7626115678261",
+      "handle": "triton-1010-bas",
+      "title": "TRITON3D™ 1010 Breakaway Support - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-1010-bas",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779570991157",
+          "sku": "SUP06UN200923NAT0",
+          "values": ["Natural", "1.75mm", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626115743797",
+      "handle": "triton-abs",
+      "title": "TRITON3D™ ABS - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-abs",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019576533355",
+          "sku": "ABS01UN200563BK01",
+          "values": ["Black", "1.75mm", "56in³"]
+        },
+        {
+          "id": "53019576566123",
+          "sku": "ABS01UN200923BK01",
+          "values": ["Black", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809049444405",
+          "sku": "ABS01UN200923BL05",
+          "values": ["Mid Blue", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809049509941",
+          "sku": "ABS01UN200923GN11",
+          "values": ["Green", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809049608245",
+          "sku": "ABS01UN200923GY02",
+          "values": ["Dark Grey", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809049739317",
+          "sku": "ABS01UN200923NAT0",
+          "values": ["Natural", "1.75mm", "92in³"]
+        },
+        {
+          "id": "53019576598891",
+          "sku": "ABS01UN200923OR03",
+          "values": ["Orange", "1.75mm", "92in³"]
+        },
+        {
+          "id": "53019580367211",
+          "sku": "ABS01UN200923RD01",
+          "values": ["Red", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809049968693",
+          "sku": "ABS01UN200923WT01",
+          "values": ["White", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809050099765",
+          "sku": "ABS01UN200923YL01",
+          "values": ["Yellow", "1.75mm", "92in³"]
+        },
+        {
+          "id": "53019580399979",
+          "sku": "ABS01UN201843BK01",
+          "values": ["Black", "1.75mm", "184in³"]
+        },
+        {
+          "id": "51676509765995",
+          "sku": "ABS01UN201843GY02",
+          "values": ["Dark Grey", "1.75mm", "184in³"]
+        },
+        {
+          "id": "43809049772085",
+          "sku": "ABS01UN201843NAT0",
+          "values": ["Natural", "1.75mm", "184in³"]
+        },
+        {
+          "id": "43809050001461",
+          "sku": "ABS01UN201843WT01",
+          "values": ["White", "1.75mm", "184in³"]
+        },
+        {
+          "id": "53019581776235",
+          "sku": "ABS01UN205003BK01",
+          "values": ["Black", "1.75mm", "500in³"]
+        },
+        {
+          "id": "43809050034229",
+          "sku": "ABS01UN205003WT01",
+          "values": ["White", "1.75mm", "500in³"]
+        },
+        {
+          "id": "53436775039339",
+          "sku": "029WT00B-750I",
+          "values": ["White", "1.75mm", "750in³"]
+        },
+        {
+          "id": "43809049378869",
+          "sku": "ABS01UN207503BK01",
+          "values": ["Black", "1.75mm", "750in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626115809333",
+      "handle": "triton-abs-cf-1",
+      "title": "TRITON3D™ ABS+CF - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-abs-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53836494143851",
+          "sku": "ABS03CF200563BK00",
+          "values": ["Black", "Stratasys® Compatible", "56in³"]
+        },
+        {
+          "id": "52242695946603",
+          "sku": "ABS03CF200923BK00",
+          "values": ["Black", "Stratasys® Compatible", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626115874869",
+      "handle": "triton-asa",
+      "title": "TRITON3D™ ASA - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-asa",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53836497584491",
+          "sku": "ASA02UN200563WT01",
+          "values": ["White", "1.75mm", "56in³"]
+        },
+        {
+          "id": "53019582693739",
+          "sku": "ASA02UN200923BK01",
+          "values": ["Black", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809053442101",
+          "sku": "ASA02UN200923BL05",
+          "values": ["Mid Blue", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809053507637",
+          "sku": "ASA02UN200923GN11",
+          "values": ["Green", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809053573173",
+          "sku": "ASA02UN200923GY02",
+          "values": ["Dark Grey", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809053704245",
+          "sku": "ASA02UN200923NAT0",
+          "values": ["Natural", "1.75mm", "92in³"]
+        },
+        {
+          "id": "53019583152491",
+          "sku": "ASA02UN200923OR03",
+          "values": ["Orange", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809053933621",
+          "sku": "ASA02UN200923WT01",
+          "values": ["White", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43809054064693",
+          "sku": "ASA02UN200923YL01",
+          "values": ["Yellow", "1.75mm", "92in³"]
+        },
+        {
+          "id": "53019583185259",
+          "sku": "ASA02UN201843BK01",
+          "values": ["Black", "1.75mm", "184in³"]
+        },
+        {
+          "id": "52122355302763",
+          "sku": "ASA02UN201843GY02",
+          "values": ["Dark Grey", "1.75mm", "184in³"]
+        },
+        {
+          "id": "43809053737013",
+          "sku": "ASA02UN201843NAT0",
+          "values": ["Natural", "1.75mm", "184in³"]
+        },
+        {
+          "id": "43809053966389",
+          "sku": "ASA02UN201843WT01",
+          "values": ["White", "1.75mm", "184in³"]
+        },
+        {
+          "id": "53019583218027",
+          "sku": "ASA02UN205003BK01",
+          "values": ["Black", "1.75mm", "500in³"]
+        },
+        {
+          "id": "43809053999157",
+          "sku": "ASA02UN205003WT01",
+          "values": ["White", "1.75mm", "500in³"]
+        },
+        {
+          "id": "51753324020075",
+          "sku": "006BK05B-750I",
+          "values": ["Black", "1.75mm", "750in³"]
+        },
+        {
+          "id": "51753324052843",
+          "sku": "006WT00B-750I",
+          "values": ["White", "1.75mm", "750in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626115907637",
+      "handle": "triton-esd-abs-1",
+      "title": "TRITON3D™ ESD-ABS - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-esd-abs-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43809054818357",
+          "sku": "ABS02ES200923BK00",
+          "values": ["Black", "1.75mm", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626115940405",
+      "handle": "triton-esd-pc-1",
+      "title": "TRITON3D™ ESD-PC - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-esd-pc-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53592758845803",
+          "sku": "119BK00B-092I",
+          "values": ["Black", "Stratasys® Compatible", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626116038709",
+      "handle": "triton-nylon-12-cf-1",
+      "title": "TRITON3D™ NYLON 12+CF - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-nylon-12-cf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43779564634165",
+          "sku": "NYL06CF200923BK00",
+          "values": ["Black", "1.75mm", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626116071477",
+      "handle": "triton-pc-1",
+      "title": "TRITON3D™ PC - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-pc-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53437287072107",
+          "sku": "PC001UN200923BK01",
+          "values": ["Black", "Stratasys® Compatible", "92in³"]
+        },
+        {
+          "id": "53436819997035",
+          "sku": "PC001UN200923WT01",
+          "values": ["White", "Stratasys® Compatible", "92in³"]
+        },
+        {
+          "id": "53436820029803",
+          "sku": "PC001UN201843BK01",
+          "values": ["Black", "Stratasys® Compatible", "184in³"]
+        },
+        {
+          "id": "53436820062571",
+          "sku": "PC001UN201843WT01",
+          "values": ["White", "Stratasys® Compatible", "184in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626116104245",
+      "handle": "triton-pc-bas",
+      "title": "TRITON3D™ PC Breakaway Support - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-pc-bas",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43807834177589",
+          "sku": "SUP08UN200923BK00",
+          "values": ["Black", "1.75mm", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7626116235317",
+      "handle": "wearx-1",
+      "title": "WEARX™ NYLON 6",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/wearx-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "54260210205035",
+          "sku": "NYL16UN100500BK00",
+          "values": ["Dark Grey", "1.75mm", "500g"]
+        }
+      ]
+    },
+    {
+      "id": "7638104703029",
+      "handle": "3dxmax-hips",
+      "title": "3DXMAX® HIPS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxmax-hips",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43809010778165",
+          "sku": "SUP02UN101000NAT0",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43809010843701",
+          "sku": "SUP02UN301000NAT0",
+          "values": ["Natural", "2.85mm", "1kg"]
+        },
+        {
+          "id": "53836501352811",
+          "sku": "SUP02UN104000NAT0",
+          "values": ["Natural", "1.75mm", "4kg"]
+        },
+        {
+          "id": "43809010876469",
+          "sku": "SUP02UN304000NAT0",
+          "values": ["Natural", "2.85mm", "4kg"]
+        }
+      ]
+    },
+    {
+      "id": "7658960781365",
+      "handle": "triton-3d-esd-1010",
+      "title": "TRITON3D™ ESD-PEI 1010 - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-3d-esd-1010",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43807828705333",
+          "sku": "PEI03ES200923BK00",
+          "values": ["Black", "1.75mm", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7666173018165",
+      "handle": "3dxmaxa-r-pc-abs",
+      "title": "3DXMAX® PC/ABS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxmaxa-r-pc-abs",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43867410595893",
+          "sku": "PCA01UN200500BK01",
+          "values": ["Black", "1.75mm", "500g"]
+        },
+        {
+          "id": "43796660518965",
+          "sku": "PCA01UN202000BK01",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7688081768501",
+      "handle": "fd1-filament-dryer-1",
+      "title": "FD1 FILAMENT DRYER",
+      "type": "GBXFG",
+      "url": "https://www.3dxtech.com/products/fd1-filament-dryer-1",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "43848100249653",
+          "sku": "FD1-PR",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "7688081801269",
+      "handle": "fm1-filament-maintainer-1",
+      "title": "FM1 FILAMENT MAINTAINER",
+      "type": "GBXFG",
+      "url": "https://www.3dxtech.com/products/fm1-filament-maintainer-1",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "43848100282421",
+          "sku": "FM1-PR",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "7689275965493",
+      "handle": "triton-9085-bas-2",
+      "title": "TRITON3D™ 9085 Breakaway Support - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-9085-bas-2",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43853074694197",
+          "sku": "SUP09UN200923NAT0",
+          "values": ["Natural", "1.75mm", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7689277079605",
+      "handle": "satin-pla",
+      "title": "Satin PLA",
+      "type": "MITSUBISHI",
+      "url": "https://www.3dxtech.com/products/satin-pla",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "52964308025707",
+          "sku": "PLAS175BUSM",
+          "values": ["Blue", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7689278849077",
+      "handle": "glitter-pla",
+      "title": "Glitter PLA",
+      "type": "MITSUBISHI",
+      "url": "https://www.3dxtech.com/products/glitter-pla",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53491449266539",
+          "sku": "PLAG175MBRM",
+          "values": ["autumn-orange-glitter", "1.75mm", "750g"]
+        },
+        {
+          "id": "43853081280565",
+          "sku": "PLAG175MCAM",
+          "values": ["cactus-green-glitter", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7689288450101",
+      "handle": "3dxflex-tpu-95a",
+      "title": "3DXFLEX™ TPU (95A)",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxflex-tpu-95a",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43853095436341",
+          "sku": "TPU06UN100500BK01",
+          "values": ["Black", "1.75mm", "500g"]
+        }
+      ]
+    },
+    {
+      "id": "7689288482869",
+      "handle": "3dxflex-tpu-85a",
+      "title": "3DXFLEX™ TPU (85A)",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxflex-tpu-85a",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43853095469109",
+          "sku": "TPU07UN100500BK01",
+          "values": ["Black", "1.75mm", "500g"]
+        }
+      ]
+    },
+    {
+      "id": "7693178175541",
+      "handle": "triton-abs-gf",
+      "title": "TRITON3D™ ABS+GF - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-abs-gf",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "51676509864299",
+          "sku": "ABS06GF100923BL01",
+          "values": ["Blue", "1.75mm", "92in³"]
+        },
+        {
+          "id": "51676509897067",
+          "sku": "ABS06GF100923GN11",
+          "values": ["Green", "1.75mm", "92in³"]
+        },
+        {
+          "id": "53019603468651",
+          "sku": "ABS06GF100923RD01",
+          "values": ["Red", "1.75mm", "92in³"]
+        },
+        {
+          "id": "53019441430891",
+          "sku": "ABS06GF100923WT01",
+          "values": ["White", "1.75mm", "92in³"]
+        },
+        {
+          "id": "43866206863413",
+          "sku": "ABS06GF200923BK00",
+          "values": ["Black", "1.75mm", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "7716111810613",
+      "handle": "3dxmax-lts2",
+      "title": "3DXMAX® LTS2",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxmax-lts2",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "43956768014389",
+          "sku": "SUP02UN202000GY04",
+          "values": ["Glacier Grey", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "14608607936875",
+      "handle": "3dxstat-emi-petg",
+      "title": "3DXSTAT™ EMI-PETG",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxstat-emi-petg",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "51617109737835",
+          "sku": "145BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "14619824128363",
+      "handle": "economy-pla-master-reels",
+      "title": "Economy PLA - Master Reels",
+      "type": "MITSUBISHI",
+      "url": "https://www.3dxtech.com/products/economy-pla-master-reels",
+      "options": ["Color", "Diameter"],
+      "variants": [
+        {
+          "id": "51644472131947",
+          "sku": "",
+          "values": ["Red", "1.75mm"]
+        },
+        {
+          "id": "51644472164715",
+          "sku": "",
+          "values": ["Dark Blue", "1.75mm"]
+        },
+        {
+          "id": "51644472197483",
+          "sku": "",
+          "values": ["Leaf Green", "1.75mm"]
+        }
+      ]
+    },
+    {
+      "id": "14621243212139",
+      "handle": "fibrex-abs-gf-1",
+      "title": "FIBREX™ ABS+GF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/fibrex-abs-gf-1",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "51768725406059",
+          "sku": "ABS06GF200750BK00",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "14625708048747",
+      "handle": "3dxstat-esd-pei-ultem-1010",
+      "title": "3DXSTAT™ ESD-PEI 1010",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxstat-esd-pei-ultem-1010",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53057809121643",
+          "sku": "PEI03ES200500BK00",
+          "values": ["Black", "1.75mm", "500g"]
+        }
+      ]
+    },
+    {
+      "id": "14635906662763",
+      "handle": "thermax-pps",
+      "title": "THERMAX™ PPS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/thermax-pps",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "51770332479851",
+          "sku": "037NT00C-500G",
+          "values": ["Natural", "2.85mm", "500g"]
+        },
+        {
+          "id": "51734758097259",
+          "sku": "PPS01UN200500NAT0",
+          "values": ["Natural", "1.75mm", "500g"]
+        }
+      ]
+    },
+    {
+      "id": "14650233880939",
+      "handle": "triton-pei-9085-stratasys-compatible",
+      "title": "TRITON3D™ PEI 9085 - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton-pei-9085-stratasys-compatible",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53019603927403",
+          "sku": "PEI01UN200923BK01",
+          "values": ["Black", "Stratasys® Compatible", "92in³"]
+        },
+        {
+          "id": "51773790781803",
+          "sku": "PEI01UN200923NAT0",
+          "values": ["Natural", "Stratasys® Compatible", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "14655109071211",
+      "handle": "amidex™-nylon-12",
+      "title": "AMIDEX™ NYLON 12",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/amidex™-nylon-12",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53020993093995",
+          "sku": "140BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "14661772902763",
+      "handle": "ecomax®-r-petg",
+      "title": "ECOMAX® R-PETG",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/ecomax®-r-petg",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53349722521963",
+          "sku": "PTG11UN101000GY02",
+          "values": ["Dark Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "51813234606443",
+          "sku": "PTG11UN301000BK01",
+          "values": ["Black", "2.85mm", "1kg"]
+        },
+        {
+          "id": "51813234639211",
+          "sku": "PTG11UN304000BK01",
+          "values": ["Black", "2.85mm", "4kg"]
+        }
+      ]
+    },
+    {
+      "id": "14662514835819",
+      "handle": "triton™-pei-1010-stratasys®-compatible",
+      "title": "TRITON3D™ PEI 1010 - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton™-pei-1010-stratasys®-compatible",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "51814766510443",
+          "sku": "PEI02UN200923BK01",
+          "values": ["Black", "Stratasys® Compatible", "92in³"]
+        },
+        {
+          "id": "51814766575979",
+          "sku": "PEI02UN200923NAT0",
+          "values": ["Natural", "Stratasys® Compatible", "92in³"]
+        }
+      ]
+    },
+    {
+      "id": "14732406096235",
+      "handle": "obsidian-nylon-6-cf-v2",
+      "title": "OBSIDIAN™ NYLON 6+CF V2",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/obsidian-nylon-6-cf-v2",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53856549699947",
+          "sku": "024BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "14736550003051",
+      "handle": "3dxlabs-emi-abs",
+      "title": "3DXLABS™ EMI-ABS",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxlabs-emi-abs",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53877068562795",
+          "sku": "040BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "14748338389355",
+      "handle": "carbonx-htn-cf",
+      "title": "CARBONX™ HTN+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/carbonx-htn-cf",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53796030972267",
+          "sku": "052BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "53796031005035",
+          "sku": "052BK00A-002K",
+          "values": ["Black", "1.75mm", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "14841303859563",
+      "handle": "3dxlabs™-fr-pc",
+      "title": "3DXLABS™ FR-PC",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxlabs™-fr-pc",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "52601994248555",
+          "sku": "157BK01A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "52601981108587",
+          "sku": "157NT00A-750G",
+          "values": ["Natural", "1.75mm", "750g"]
+        },
+        {
+          "id": "52601997885803",
+          "sku": "157OR03A-750G",
+          "values": ["Orange", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "14902588146027",
+      "handle": "economy-abs",
+      "title": "Economy ABS",
+      "type": "MITSUBISHI",
+      "url": "https://www.3dxtech.com/products/economy-abs",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "52922548093291",
+          "sku": "ABS175BKM",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "53900702744939",
+          "sku": "ABS285BKM",
+          "values": ["Black", "2.85mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "14957114818923",
+      "handle": "3dxflex-peba-90a",
+      "title": "3DXFLEX™ PEBA (90A)",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxflex-peba-90a",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53136369582443",
+          "sku": "163BK06A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        },
+        {
+          "id": "53136369615211",
+          "sku": "163NT00A-750G",
+          "values": ["Natural", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "14957114917227",
+      "handle": "3dxlabs™-pvdf-gf",
+      "title": "3DXLABS™ PVDF+GF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxlabs™-pvdf-gf",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53136369844587",
+          "sku": "162NT00A-750G",
+          "values": ["Natural", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "15117305413995",
+      "handle": "obsidian-fr-nylon",
+      "title": "OBSIDIAN™ FR-NYLON",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/obsidian-fr-nylon",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53564287713643",
+          "sku": "158BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "15216766484843",
+      "handle": "triton3d™-fr-pc-abs-stratasys®-compatible",
+      "title": "TRITON3D™ FR-PC/ABS - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton3d™-fr-pc-abs-stratasys®-compatible",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53753300681067",
+          "sku": "PCA03FR200923BK01",
+          "values": ["Black", "Stratasys® Compatible", "92in³"]
+        },
+        {
+          "id": "53753300713835",
+          "sku": "PCA03UN201843BK01",
+          "values": ["Black", "Stratasys® Compatible", "184in³"]
+        }
+      ]
+    },
+    {
+      "id": "15216766517611",
+      "handle": "triton3d-pc-abs-stratasys-compatible",
+      "title": "TRITON3D™ PC/ABS - Stratasys® Compatible",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/triton3d-pc-abs-stratasys-compatible",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53753300746603",
+          "sku": "PCA01UN200923BK01",
+          "values": ["Black", "Stratasys® Compatible", "92in³"]
+        },
+        {
+          "id": "53753300779371",
+          "sku": "PCA01UN201843BK01",
+          "values": ["Black", "Stratasys® Compatible", "184in³"]
+        }
+      ]
+    },
+    {
+      "id": "15229377741163",
+      "handle": "3dxlabs-pet-cf",
+      "title": "3DXLABS™ PET+CF",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxlabs-pet-cf",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53795649618283",
+          "sku": "165BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "15266376876395",
+      "handle": "3dxlabs-fr-tpu-90a",
+      "title": "3DXLABS™ FR-TPU (90A)",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxlabs-fr-tpu-90a",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "53977095405931",
+          "sku": "167WT00A-750G",
+          "values": ["White", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "15299303506283",
+      "handle": "3dxlabs-esd-pctg",
+      "title": "3DXLABS™ ESD-PCTG",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxlabs-esd-pctg",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "54165172322667",
+          "sku": "171BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "15299382411627",
+      "handle": "3dxlabs-tpu-70d",
+      "title": "3DXLABS™ TPU (70D)",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxlabs-tpu-70d",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "54165488337259",
+          "sku": "170BK06A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "15404148326763",
+      "handle": "3dxlabs-esd-nylon",
+      "title": "3DXLABS™ ESD-NYLON",
+      "type": "FGREEL2",
+      "url": "https://www.3dxtech.com/products/3dxlabs-esd-nylon",
+      "options": ["Color Code", "Diameter", "Reel Size"],
+      "variants": [
+        {
+          "id": "54624817611115",
+          "sku": "164BK00A-750G",
+          "values": ["Black", "1.75mm", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "15472566894955",
+      "handle": "tpu-85a-filament-1-75mm-black-500g",
+      "title": "TPU 85A FILAMENT, 1.75MM, BLACK, 500G",
+      "type": "",
+      "url": "https://www.3dxtech.com/products/tpu-85a-filament-1-75mm-black-500g",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "54967789519211",
+          "sku": "VTPU85",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "15472580952427",
+      "handle": "tpu-95a-filament-1-75mm-black-500g",
+      "title": "TPU 95A FILAMENT, 1.75MM, BLACK, 500G",
+      "type": "",
+      "url": "https://www.3dxtech.com/products/tpu-95a-filament-1-75mm-black-500g",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "54967891984747",
+          "sku": "VTPU95",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "15472591012203",
+      "handle": "esd-tpu-filament-1-75-mm-black-750g",
+      "title": "ESD-TPU FILAMENT, 1.75 MM, BLACK, 750G",
+      "type": "",
+      "url": "https://www.3dxtech.com/products/esd-tpu-filament-1-75-mm-black-750g",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "54967961026923",
+          "sku": "VTPU01",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "15472595960171",
+      "handle": "esd-tpu-filament-2-85mm-black-750g",
+      "title": "ESD-TPU FILAMENT, 2.85MM, BLACK, 750G",
+      "type": "",
+      "url": "https://www.3dxtech.com/products/esd-tpu-filament-2-85mm-black-750g",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "54968022335851",
+          "sku": "VTPU02",
+          "values": ["Default Title"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,882 @@
+{
+  "brand": "Voxel PLA",
+  "url": "https://voxelpla.com",
+  "products": [
+    {
+      "id": "7556181065946",
+      "handle": "voxel-pla-pro-1-75mm-black-filament",
+      "title": "VOXELPLA PLA+ HS (Pro) Voxel Black 1.75mm Filament (1kg / 3kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-pla-pro-1-75mm-black-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043888705754",
+          "sku": "BLACK-1kg-1",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043888738522",
+          "sku": "BLACK-1kg-2",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7738017120474",
+      "handle": "voxel-pla-pro-1-75mm-grey-filament",
+      "title": "VOXELPLA PLA+ HS (Pro) Voxel Grey 1.75mm Filament (1kg / 3kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-pla-pro-1-75mm-grey-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44137663725786",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043893358810",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7738017579226",
+      "handle": "voxel-pla-pro-1-75mm-red-filament",
+      "title": "VOXELPLA PLA+ HS (Pro) Fire Engine Red 1.75mm Filament (1kg / 3kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-pla-pro-1-75mm-red-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043892113626",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043892146394",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7738017743066",
+      "handle": "voxel-pla-pro-1-75mm-blue-filament",
+      "title": "VOXELPLA PLA+ HS (Pro) Voxel Royal Blue 1.75mm Filament (1kg / 3kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-pla-pro-1-75mm-blue-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043892441306",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043892474074",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7738018070746",
+      "handle": "voxel-pla-pro-1-75mm-white-filament",
+      "title": "VOXELPLA PLA+ HS (Pro) Cool White 1.75mm Filament (1kg / 3kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-pla-pro-1-75mm-white-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043892965594",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043892998362",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7958455812314",
+      "handle": "voxelpla-pla-plus-pro-fire-orange-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Fire Orange 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-fire-orange-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "43837094920410",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7958460793050",
+      "handle": "voxelpla-pla-plus-pro-ice-clear-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Ice Clear 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-ice-clear-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "43837104226522",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7958463021274",
+      "handle": "voxelpla-pla-plus-pro-forest-green-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Forest Green 1.75mm Filament (1kg / 3kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-forest-green-1-75mm-filament-1kg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043891949786",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043891982554",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7958464921818",
+      "handle": "voxelpla-pla-plus-pro-lavender-purple-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Lavender Purple 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-lavender-purple-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "43837110386906",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8022359441626",
+      "handle": "voxelpla-pla-plus-pro-yellow-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Yellow 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-yellow-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44002570535130",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8022360064218",
+      "handle": "voxelpla-pla-plus-pro-brown-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Brown 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-brown-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44002574631130",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8022360424666",
+      "handle": "voxelpla-pla-plus-pro-silver-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Silver 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-silver-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44002575024346",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8173143326938",
+      "handle": "voxelpla-pla-plus-pro-pink-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Pink 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-pink-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44541133881562",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8173144342746",
+      "handle": "voxelpla-pla-plus-pro-voxel-blue-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) VOXEL Phantom Blue 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-voxel-blue-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44541135945946",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8173144637658",
+      "handle": "voxelpla-pla-plus-pro-gold-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Gold 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-gold-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44541137453274",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8173145194714",
+      "handle": "voxelpetg-pro-blue-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Blue 1.75mm Filament (1kg / 3kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-pro-blue-1-75mm-filament-1kg-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043892637914",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043892670682",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8173146013914",
+      "handle": "voxelpetg-pro-white-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) White 1.75mm Filament (1kg / 3kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-pro-white-1-75mm-filament-1kg-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043893194970",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043893227738",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8173149323482",
+      "handle": "voxelpetg-pro-red-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Red 1.75mm Filament (1kg / 3kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-pro-red-1-75mm-filament-1kg-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043892310234",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043892343002",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8173149520090",
+      "handle": "voxelpetg-pro-grey-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Grey 1.75mm Filament (1kg / 3kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-pro-grey-1-75mm-filament-1kg-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043893752026",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043893784794",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8173155516634",
+      "handle": "voxelpetg-pro-black-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Black 1.75mm Filament (1kg / 3kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-pro-black-1-75mm-filament-1kg-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043888935130",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043888967898",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8537602031834",
+      "handle": "voxelpetg-pro-crystal-clear-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Crystal Clear 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-pro-crystal-clear-1-75mm-filament-1kg-petg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45371796717786",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8537603408090",
+      "handle": "voxelpetg-pro-silver-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Silver 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-pro-silver-1-75mm-filament-1kg-petg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45371800879322",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8537604227290",
+      "handle": "voxelpetg-pro-green-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Green 1.75mm Filament (1kg / 3kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-pro-green-1-75mm-filament-1kg-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "48043892048090",
+          "sku": "",
+          "values": ["1kg Spool"]
+        },
+        {
+          "id": "48043892080858",
+          "sku": "",
+          "values": ["3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8537604817114",
+      "handle": "voxelpla-pla-plus-pro-sky-blue-1-75mm-filament-1kg-3kg-and-5kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Sky Blue 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-sky-blue-1-75mm-filament-1kg-3kg-and-5kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45371804385498",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8537605996762",
+      "handle": "voxelpla-pla-plus-pro-royal-purple-1-75mm-filament-1kg-3kg-and-5kg-copy",
+      "title": "VOXELPLA PLA+ HS (Pro) Dark Purple 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-royal-purple-1-75mm-filament-1kg-3kg-and-5kg-copy",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45371806712026",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8537607897306",
+      "handle": "voxelpla-pla-plus-pro-wood-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Wood 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-wood-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45371810808026",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8635614560474",
+      "handle": "voxelpetg-hs-pro-yellow",
+      "title": "VOXELPETG+ HS (Pro) Yellow 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-hs-pro-yellow",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45696604831962",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8635615936730",
+      "handle": "voxelpetg-hs-pro-orange",
+      "title": "VOXELPETG+ HS (Pro) Orange 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-hs-pro-orange",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45696610140378",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8635616919770",
+      "handle": "voxelpla-pla-plus-pro-army-green-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Army Green 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-army-green-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45696613351642",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8635618328794",
+      "handle": "voxelpla-pla-plus-pro-witch-green-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Witch Green 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-witch-green-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45696617316570",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8635621146842",
+      "handle": "voxelpla-pla-plus-pro-magenta-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Magenta 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-plus-pro-magenta-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45696623837402",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8824627134682",
+      "handle": "voxelpetg-hs-pro-dark-purple-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Dark Purple 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-hs-pro-dark-purple-1-75mm-filament-1kg-petg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "46330400571610",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8991855444186",
+      "handle": "voxelpla-pla-hs-pro-gunmetal-blue-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Gunmetal Blue 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-hs-pro-gunmetal-blue-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "46759744602330",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8991860359386",
+      "handle": "voxelpla-pla-hs-pro-champagne-beige-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Champagne Beige 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-hs-pro-champagne-beige-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "46759756300506",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9006865547482",
+      "handle": "voxel-galaxy-petg-hs-pro-midnight-blue-1-75mm-filament-1kg",
+      "title": "VOXEL GALAXY PETG+ HS (Pro) Midnight Blue 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-galaxy-petg-hs-pro-midnight-blue-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "46813208183002",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9006869020890",
+      "handle": "voxel-galaxy-petg-hs-pro-gioiello-purple-1-75mm-filament-1kg",
+      "title": "VOXEL GALAXY PETG+ HS (Pro) Gioiello Purple 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-galaxy-petg-hs-pro-gioiello-purple-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "46813221290202",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9006870102234",
+      "handle": "voxel-galaxy-petg-hs-pro-emerald-gold-1-75mm-filament-1kg",
+      "title": "VOXEL GALAXY PETG+ HS (Pro) Emerald Gold 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-galaxy-petg-hs-pro-emerald-gold-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "46813229908186",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9006870855898",
+      "handle": "voxel-galaxy-petg-hs-pro-aurora-green-1-75mm-filament-1kg",
+      "title": "VOXEL GALAXY PETG+ HS (Pro) Aurora Green 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-galaxy-petg-hs-pro-aurora-green-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "46813235183834",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9248643186906",
+      "handle": "voxelpla-pla-hs-pro-light-brown-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Light Brown 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-hs-pro-light-brown-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "47842039726298",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9248644563162",
+      "handle": "voxelpla-pla-hs-pro-dark-brown-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Dark Brown 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-hs-pro-dark-brown-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "47842044346586",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9248645546202",
+      "handle": "voxelpla-pla-hs-pro-eggshell-white-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Eggshell White 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-hs-pro-eggshell-white-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "47842053128410",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9256020345050",
+      "handle": "voxelpla-pla-hs-pro-mint-green-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Mint Green 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-hs-pro-mint-green-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "47864188272858",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9406652547290",
+      "handle": "voxel-galaxy-pla-hs-pro-midnight-blue-1-75mm-filament",
+      "title": "VOXEL GALAXY PLA+ HS (Pro) Midnight Blue 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-galaxy-pla-hs-pro-midnight-blue-1-75mm-filament",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48263089291482",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9406653366490",
+      "handle": "voxel-galaxy-pla-hs-pro-emerald-gold-1-75mm-filament",
+      "title": "VOXEL GALAXY PLA+ HS (Pro) Emerald Gold 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-galaxy-pla-hs-pro-emerald-gold-1-75mm-filament",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48263090634970",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9406656807130",
+      "handle": "voxel-galaxy-pla-hs-pro-gioiello-purple-1-75mm-filament",
+      "title": "VOXEL GALAXY PLA+ HS (Pro) Gioiello Purple 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-galaxy-pla-hs-pro-gioiello-purple-1-75mm-filament",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48263098106074",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9406658281690",
+      "handle": "voxel-galaxy-pla-hs-pro-aurora-green-1-75mm-filament",
+      "title": "VOXEL GALAXY PLA+ HS (Pro) Aurora Green 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxel-galaxy-pla-hs-pro-aurora-green-1-75mm-filament",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48263104987354",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9495500816602",
+      "handle": "voxelpla-pla-hs-pro-lilac-purple-1-75mm-filament-1kg",
+      "title": "VOXELPLA PLA+ HS (Pro) Lilac Purple 1.75mm Filament (1kg)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpla-pla-hs-pro-lilac-purple-1-75mm-filament-1kg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48625498947802",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9495507435738",
+      "handle": "voxelpetg-hs-pro-dark-brown-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Dark Brown 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-hs-pro-dark-brown-1-75mm-filament-1kg-petg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48625570611418",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9495518675162",
+      "handle": "voxelpetg-hs-pro-light-purple-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Light Purple 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-hs-pro-light-purple-1-75mm-filament-1kg-petg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48625719869658",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9495520706778",
+      "handle": "voxelpetg-hs-pro-hot-pink-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Hot Pink 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-hs-pro-hot-pink-1-75mm-filament-1kg-petg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48625754308826",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9495528931546",
+      "handle": "voxelpetg-hs-pro-light-pink-1-75mm-filament-1kg-petg",
+      "title": "VOXELPETG+ HS (Pro) Light Pink 1.75mm Filament (1kg) (PETG+)",
+      "type": "",
+      "url": "https://voxelpla.com/products/voxelpetg-hs-pro-light-pink-1-75mm-filament-1kg-petg",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48625872142554",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    }
+  ]
+}
