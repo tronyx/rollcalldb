@@ -1,0 +1,4518 @@
+{
+  "brand": "Protopasta",
+  "url": "https://www.proto-pasta.com",
+  "products": [
+    {
+      "id": "438403184",
+      "handle": "carbon-fiber-pla",
+      "title": "The Original Carbon Fiber Composite PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/carbon-fiber-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "27771878536",
+          "sku": "CFP1170",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "1265221964",
+          "sku": "CFP11705",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50413553910008",
+          "sku": "CFP11710",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "4841182596",
+          "sku": "CFP11730",
+          "values": ["1.75mm", "3kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "438424652",
+      "handle": "stainless-steel-pla",
+      "title": "Steel-filled Metal Composite PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/stainless-steel-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "1204178336",
+          "sku": "SSP11701",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "1204178344",
+          "sku": "SSP11705",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46890740941048",
+          "sku": "SSP11710",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "4842486916",
+          "sku": "SSP11720",
+          "values": ["1.75mm", "2kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "438429136",
+      "handle": "magnetic-iron-pla",
+      "title": "Iron-filled Metal Composite PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/magnetic-iron-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "1204196644",
+          "sku": "FEP11701",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "1204196648",
+          "sku": "FEP11705",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46824413987064",
+          "sku": "FEP11710",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "4841841284",
+          "sku": "FEP11720",
+          "values": ["1.75mm", "2kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "451632836",
+      "handle": "conductive-pla",
+      "title": "Electrically Conductive Composite PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/conductive-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "27767315720",
+          "sku": "CDP1170",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "1265211476",
+          "sku": "CDP11705",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43265594589432",
+          "sku": "CDP11710",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "4841275332",
+          "sku": "CDP11720",
+          "values": ["1.75mm", "2kg Spool"]
+        },
+        {
+          "id": "1265211484",
+          "sku": "CDP12805",
+          "values": ["2.85mm", "500g Spool"]
+        },
+        {
+          "id": "4841285380",
+          "sku": "CDP12820",
+          "values": ["2.85mm", "2kg Spool"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "828582148",
+      "handle": "high-temp-pla-v2-0",
+      "title": "Iridescent Ice Clear Translucent HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/high-temp-pla-v2-0",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706486595715",
+          "sku": "HTP2170-ICE",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "3079606852",
+          "sku": "HTP21705-ICE",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43261903241464",
+          "sku": "HTP21710-ICE",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "3973406148",
+      "handle": "high-temp-carbon-fiber-pla-composite",
+      "title": "Black Carbon Fiber Composite HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/high-temp-carbon-fiber-pla-composite",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706485121155",
+          "sku": "HTP2170-CF",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "12470439492",
+          "sku": "HTP21705-CF",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44184176492792",
+          "sku": "HTP21710-CF",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "33706485153923",
+          "sku": "HTP21730-CF",
+          "values": ["1.75mm", "3kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6266362052",
+      "handle": "high-performance-htpla-matte-fiber",
+      "title": "Matte Fiber HTPLA - Black",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/high-performance-htpla-matte-fiber",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706484564099",
+          "sku": "HTMF170-BLK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "21510143556",
+          "sku": "HTMF1705-BLK",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7745299464",
+      "handle": "high-performance-htpla-silver-smoke",
+      "title": "Silver Smoke Grey Translucent HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/high-performance-htpla-silver-smoke",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706482368643",
+          "sku": "HTP2170-SMK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "25043457288",
+          "sku": "HTP21705-SMK",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44125182230776",
+          "sku": "HTP21710-SMK",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7752709320",
+      "handle": "matte-fiber-htpla-white",
+      "title": "Matte Fiber HTPLA - White",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/matte-fiber-htpla-white",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706481025155",
+          "sku": "HTMF170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "25081451720",
+          "sku": "HTMF1705-WHT",
+          "values": ["1.75mm", "500g Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8152245064",
+      "handle": "matte-fiber-htpla-gray",
+      "title": "Matte Fiber HTPLA - Gray",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/matte-fiber-htpla-gray",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706480533635",
+          "sku": "HTMF170-GRY",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "26979404040",
+          "sku": "HTMF1705-GRY",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8307439048",
+      "handle": "glitter-flake-htpla-stardust",
+      "title": "Stardust Silver Glitter HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/glitter-flake-htpla-stardust",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706478403715",
+          "sku": "HTGL170-DST",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "27754114248",
+          "sku": "HTGL1705-DST",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44125191274744",
+          "sku": "HTGL1710-DST",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9691370824",
+      "handle": "premium-htpla-v3-black",
+      "title": "Black Opaque HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/premium-htpla-v3-black",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706477387907",
+          "sku": "HTP3170-BLK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "36660020936",
+          "sku": "HTP31710-BLK",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "33706477355139",
+          "sku": "HTP31730-BLK",
+          "values": ["1.75mm", "3kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10098813384",
+      "handle": "metallic-htpla-v3-highfive-blue",
+      "title": "Joel's Highfive Blue HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/metallic-htpla-v3-highfive-blue",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706476503171",
+          "sku": "HTPM170-HFB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "40029832968",
+          "sku": "HTPM1705-HFB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "42492431827192",
+          "sku": "HTPM1710-HFB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10175553672",
+      "handle": "premium-htpla-v3-white",
+      "title": "White Opaque HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/premium-htpla-v3-white",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706475946115",
+          "sku": "HTP3170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "40714988872",
+          "sku": "HTP31710-WHT",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "346089848870",
+      "handle": "premium-htpla-v3-blue",
+      "title": "Blue Opaque HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/premium-htpla-v3-blue",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706474864771",
+          "sku": "HTP3170-BLU",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "4560712499238",
+          "sku": "HTP31710-BLU",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        },
+        {
+          "id": "33706474832003",
+          "sku": "HTP31730-BLU",
+          "values": ["1.75mm", "3kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "365304447014",
+      "handle": "premium-htpla-v3-red",
+      "title": "Red Opaque HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/premium-htpla-v3-red",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706474537091",
+          "sku": "HTP3170-RED",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "4719369551910",
+          "sku": "HTP31710-RED",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "408464424998",
+      "handle": "glitter-flake-htpla-v2-winter-blue",
+      "title": "Winter Blue Glitter Flake HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/glitter-flake-htpla-v2-winter-blue",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706474307715",
+          "sku": "HTGL170-WTB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "5514542120998",
+          "sku": "HTGL1705-WTB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44370076270840",
+          "sku": "HTGL1710-WTB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "437689057318",
+      "handle": "glitter-flake-htpla-v2-candy-apple-red",
+      "title": "Candy Apple Metallic Red HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/glitter-flake-htpla-v2-candy-apple-red",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706474078339",
+          "sku": "HTGL170-CAR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "5875243515942",
+          "sku": "HTGL1705-CAR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43261938106616",
+          "sku": "HTGL1710-CAR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "476785311782",
+      "handle": "copper-metal-composite-htpla",
+      "title": "Copper-filled Metal Composite HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/copper-metal-composite-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706473455747",
+          "sku": "HTPC1701-CU",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "6111212830758",
+          "sku": "HTPC1705-CU",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46586442842360",
+          "sku": "HTPC1710-CU",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "476819193894",
+      "handle": "cupids-crush-metallic-pink-htpla",
+      "title": "Cupid's Crush Metallic Pink HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/cupids-crush-metallic-pink-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706473128067",
+          "sku": "HTPM170-PNK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "6111254347814",
+          "sku": "HTPM1705-PNK",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44240459563256",
+          "sku": "HTPM1710-PNK",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "533918646317",
+      "handle": "galactic-empire-metallic-purple-htpla",
+      "title": "Galactic Empire Metallic Purple HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/galactic-empire-metallic-purple-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706472538243",
+          "sku": "HTPM170-GEP",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "7004847538221",
+          "sku": "HTPM1705-GEP",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43118572142840",
+          "sku": "HTPM1710-GEP",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "533926215725",
+      "handle": "cloverleaf-metallic-green-htpla",
+      "title": "Cloverleaf Metallic Green HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/cloverleaf-metallic-green-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706471915651",
+          "sku": "HTPM170-CLG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "7004912877613",
+          "sku": "HTPM1705-CLG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43261922181368",
+          "sku": "HTPM1710-CLG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "564974616621",
+      "handle": "brass-metal-composite-htpla",
+      "title": "Brass-filled Metal Composite HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/brass-metal-composite-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706471653507",
+          "sku": "HTPC1701-BRA",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "7154330009645",
+          "sku": "HTPC1705-BRA",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46586450280696",
+          "sku": "HTPC1710-BRA",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "564977401901",
+      "handle": "bronze-metal-composite-htpla",
+      "title": "Bronze-filled Metal Composite HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/bronze-metal-composite-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43257801703672",
+          "sku": "HTPC1701-BRO",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "7154346098733",
+          "sku": "HTPC1705-BRO",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46642533040376",
+          "sku": "HTPC1710-BRO",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "623625961517",
+      "handle": "mermaids-tale-metallic-teal-htpla",
+      "title": "Mermaid's Tale Metallic Teal HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/mermaids-tale-metallic-teal-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706470932611",
+          "sku": "HTPM170-MTT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "7350757195821",
+          "sku": "HTPM1705-MTT",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43118523089144",
+          "sku": "HTPM1710-MTT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "623650865197",
+      "handle": "empire-strikes-metallic-black-htpla",
+      "title": "Empire Strikes Black HTPLA with Silver Glitter",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/empire-strikes-metallic-black-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706470506627",
+          "sku": "HTPM170-ESB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "7350900260909",
+          "sku": "HTPM1705-ESB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44125142679800",
+          "sku": "HTPM1710-ESB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "646119784493",
+      "handle": "tangerine-orange-metallic-gold-htpla",
+      "title": "Tom's Tangerine Orange Metallic Gold HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/tangerine-orange-metallic-gold-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706470047875",
+          "sku": "HTPM170-TOM",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "8103170572333",
+          "sku": "HTPM1705-TOM",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43261900685560",
+          "sku": "HTPM1710-TOM",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "654875918381",
+      "handle": "the-proto-pasta-experience",
+      "title": "Filament Workshop",
+      "type": "Workshop",
+      "url": "https://www.proto-pasta.com/products/the-proto-pasta-experience",
+      "options": ["Date"],
+      "variants": [
+        {
+          "id": "44221859496184",
+          "sku": "FMWS240518",
+          "values": ["May 18 2024"]
+        },
+        {
+          "id": "44591739404536",
+          "sku": "FMWS240817",
+          "values": ["August 17 2024"]
+        },
+        {
+          "id": "44591739437304",
+          "sku": "FMWS241019",
+          "values": ["October 19 2024"]
+        }
+      ]
+    },
+    {
+      "id": "663982637101",
+      "handle": "for-the-lulz-metallic-green-htpla",
+      "title": "For the Lulz Metallic Green HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/for-the-lulz-metallic-green-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706469228675",
+          "sku": "HTPM170-FTL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "8194191392813",
+          "sku": "HTPM1705-FTL",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44128547242232",
+          "sku": "HTPM1710-FTL",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "704846921773",
+      "handle": "gold-dust-glitter-flake-htpla",
+      "title": "Gold Dust Translucent HTPLA with Gold Glitter",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/gold-dust-glitter-flake-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706468868227",
+          "sku": "HTGL170-GDT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "8338615271469",
+          "sku": "HTGL1705-GDT",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44125173481720",
+          "sku": "HTGL1710-GDT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "707006496813",
+      "handle": "wonder-blue-glitter-flake-htpla",
+      "title": "Wonder Blue Rainbow Glitter HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/wonder-blue-glitter-flake-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706468343939",
+          "sku": "HTGL170-WON",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "8343169040429",
+          "sku": "HTGL1705-WON",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44386097168632",
+          "sku": "HTGL1710-WON",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "1436942729261",
+      "handle": "double-espresso-metallic-brown-htpla",
+      "title": "Double Espresso Metallic Brown HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/double-espresso-metallic-brown-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706467917955",
+          "sku": "HTPM170-DEB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "13698934931501",
+          "sku": "HTPM1705-DEB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44240729014520",
+          "sku": "HTPM1710-DEB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "1507926605869",
+      "handle": "dark-grey-carbon-fiber-composite-htpla",
+      "title": "Dark Gray Carbon Fiber Composite HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/dark-grey-carbon-fiber-composite-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706466574467",
+          "sku": "HTP2170-CFD",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "13862667976749",
+          "sku": "HTP21705-CFD",
+          "values": ["1.75mm", "500g Spool"]
+        }
+      ]
+    },
+    {
+      "id": "1508389060653",
+      "handle": "light-grey-carbon-fiber-composite-htpla",
+      "title": "Light Gray Carbon Fiber Composite HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/light-grey-carbon-fiber-composite-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706462904451",
+          "sku": "HTP2170-CFL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "13870367899693",
+          "sku": "HTP21705-CFL",
+          "values": ["1.75mm", "500g Spool"]
+        }
+      ]
+    },
+    {
+      "id": "1547001561133",
+      "handle": "steves-electric-lemonade-metallic-yellow-htpla",
+      "title": "Artobot \"Electric Lemonade\" Metallic Yellow HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/steves-electric-lemonade-metallic-yellow-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "33706462380163",
+          "sku": "HTPM170-ELY",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "14113527693357",
+          "sku": "HTPM1705-ELY",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44240462283000",
+          "sku": "HTPM1710-ELY",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "3968789151789",
+      "handle": "amies-blood-of-my-enemies-htpla",
+      "title": "Amie's \"Blood of My Enemies\" Translucent Red HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/amies-blood-of-my-enemies-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39270174589089",
+          "sku": "SUB2170-BME",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "29609307701293",
+          "sku": "SUB21705-BME",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43020814024952",
+          "sku": "SUB21710-BME",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "4742094815363",
+      "handle": "back-to-basics-natural-pla",
+      "title": "Premium Basic PLA - Natural",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/back-to-basics-natural-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43257652838648",
+          "sku": "PLA1170-NAT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "32969030795395",
+          "sku": "PLA11710-NAT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "5355805769889",
+      "handle": "glitters-mane-teal-htpla",
+      "title": "Glitter's Mane Teal HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/glitters-mane-teal-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39270195986593",
+          "sku": "WS05170-020",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "34945623883937",
+          "sku": "WS051705-020",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "42648082153720",
+          "sku": "WS051710-020",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "5363800342689",
+      "handle": "dragon-scale-purple-htpla",
+      "title": "Dragon Scale Purple HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/dragon-scale-purple-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39270176096417",
+          "sku": "SUB6170-DSP",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "34978343911585",
+          "sku": "SUB61705-DSP",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44240630808824",
+          "sku": "SUB61710-DSP",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "5489670553761",
+      "handle": "back-to-basics-black-4043d-pla",
+      "title": "Premium Basic PLA - Black",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/back-to-basics-black-4043d-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43257647202552",
+          "sku": "PLA1170-BLK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "35490745876641",
+          "sku": "PLA11710-BLK",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "42965872378104",
+          "sku": "PLA11730-BLK",
+          "values": ["1.75mm", "3kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "5489706303649",
+      "handle": "back-to-basics-white-4043d-pla",
+      "title": "Premium Basic PLA - White",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/back-to-basics-white-4043d-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43257649594616",
+          "sku": "PLA1170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "35491109666977",
+          "sku": "PLA11710-WHT",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "42965875589368",
+          "sku": "PLA11730-WHT",
+          "values": ["1.75mm", "3kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "5669065949345",
+      "handle": "nebula-multicolor-htpla",
+      "title": "The Original Nebula Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/nebula-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39270186975393",
+          "sku": "HTP2170-NEB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "36171441406113",
+          "sku": "HTP21705-NEB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43254827352312",
+          "sku": "HTP21710-NEB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "5914372505761",
+      "handle": "matte-fiber-htpla-walnut-wood",
+      "title": "Matte Fiber HTPLA - Walnut Wood",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/matte-fiber-htpla-walnut-wood",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "37153660010657",
+          "sku": "HTMF170-WAL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "37153659977889",
+          "sku": "HTMF1705-WAL",
+          "values": ["1.75mm", "500g Spool"]
+        }
+      ]
+    },
+    {
+      "id": "5914412712097",
+      "handle": "matte-fiber-htpla-mahogany-wood",
+      "title": "Matte Fiber HTPLA - Mahogany Wood",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/matte-fiber-htpla-mahogany-wood",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "37153845248161",
+          "sku": "HTMF170-MAH",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "37153845215393",
+          "sku": "HTMF1705-MAH",
+          "values": ["1.75mm", "500g Spool"]
+        }
+      ]
+    },
+    {
+      "id": "5914420347041",
+      "handle": "matte-fiber-htpla-daffodil-wood",
+      "title": "Matte Fiber HTPLA - Daffodil Wood",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/matte-fiber-htpla-daffodil-wood",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "37153865203873",
+          "sku": "HTMF170-DAF",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "37153865171105",
+          "sku": "HTMF1705-DAF",
+          "values": ["1.75mm", "500g Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6015184306337",
+      "handle": "good-as-gold-htpla",
+      "title": "Good as Gold HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/good-as-gold-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39876519952545",
+          "sku": "HTPM170-GLD",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "37523322208417",
+          "sku": "HTPM1705-GLD",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44295163904248",
+          "sku": "HTPM1710-GLD",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6015369969825",
+      "handle": "obsidian-htpla",
+      "title": "Obsidian HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/obsidian-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39876488396961",
+          "sku": "HTPM170-OBS",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "37523922485409",
+          "sku": "HTPM1705-OBS",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44258680570104",
+          "sku": "HTPM1710-OBS",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6015384027297",
+      "handle": "white-marble-htpla",
+      "title": "White Marble HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/white-marble-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39876445012129",
+          "sku": "HTGL170-WHM",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "37524039368865",
+          "sku": "HTGL1705-WHM",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43261891838200",
+          "sku": "HTGL1710-WHM",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6535590903969",
+      "handle": "pretty-in-pink-pearl-htpla",
+      "title": "Pretty in Pink Pearl HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/pretty-in-pink-pearl-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39876537352353",
+          "sku": "HTPM170-PIP",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "39247228666017",
+          "sku": "HTPM1705-PIP",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44240718725368",
+          "sku": "HTPM1710-PIP",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6535597097121",
+      "handle": "moonstruck-white-satin-htpla",
+      "title": "Moonstruck White Satin HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/moonstruck-white-satin-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "39876529488033",
+          "sku": "HTPM170-MSW",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "39247262679201",
+          "sku": "HTPM1705-MSW",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44240650830072",
+          "sku": "HTPM1710-MSW",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6709166342305",
+      "handle": "marine-dream-blue-multicolor-htpla",
+      "title": "Marine Dream Blue Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/marine-dream-blue-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "40376835539105",
+          "sku": "HTGL170-MDB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "39823915810977",
+          "sku": "HTGL1705-MDB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44386097987832",
+          "sku": "HTGL1710-MDB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6711370088609",
+      "handle": "citrus-sunrise-orange-multicolor-htpla",
+      "title": "Citrus Sunrise Orange Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/citrus-sunrise-orange-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "40376828854433",
+          "sku": "HTGL170-CSO",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "39832102240417",
+          "sku": "HTGL1705-CSO",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44240721871096",
+          "sku": "HTGL1710-CSO",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6711401742497",
+      "handle": "forest-fantasy-green-multicolor-htpla",
+      "title": "Forest Fantasy Green Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/forest-fantasy-green-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "40376839471265",
+          "sku": "HTGL170-FFG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "39832189304993",
+          "sku": "HTGL1705-FFG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44240655876344",
+          "sku": "HTGL1710-FFG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6844656648353",
+      "handle": "heartthrob-red-htpla",
+      "title": "Heartthrob Metallic Red HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/heartthrob-red-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "40315236188321",
+          "sku": "HTPM170-HTR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "40315236155553",
+          "sku": "HTPM1705-HTR",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43261908582648",
+          "sku": "HTPM1710-HTR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6846832541857",
+      "handle": "lukes-proton-purple-htpla",
+      "title": "Luke's Proton Purple HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/lukes-proton-purple-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "40854408757409",
+          "sku": "HTGL170-LPP",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "40325278498977",
+          "sku": "HTGL1705-LPP",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43261920936184",
+          "sku": "HTGL1710-LPP",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6846860558497",
+      "handle": "out-of-darts-orange-htpla",
+      "title": "Out of Darts Orange HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/out-of-darts-orange-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "40854398238881",
+          "sku": "HTP2170-ODO",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44244140228856",
+          "sku": "HTP21705-ODO",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43261896950008",
+          "sku": "HTP21710-ODO",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6846881988769",
+      "handle": "second-to-none-silver-htpla",
+      "title": "Second to None Silver HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/second-to-none-silver-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "40854403252385",
+          "sku": "HTPM170-SIL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "40325466226849",
+          "sku": "HTPM1705-SIL",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43261941711096",
+          "sku": "HTPM1710-SIL",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6988055150753",
+      "handle": "midnight-multicolor-htpla",
+      "title": "Midnight Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/midnight-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "42391016210680",
+          "sku": "HTGL170-MNT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "40845060604065",
+          "sku": "HTGL1705-MNT",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44386100314360",
+          "sku": "HTGL1710-MNT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6988079300769",
+      "handle": "fluorescent-yellow-htpla",
+      "title": "Fluorescent Yellow HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fluorescent-yellow-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "42391011655928",
+          "sku": "HTP2170-FLY",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "40845153829025",
+          "sku": "HTP21705-FLY",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44240702243064",
+          "sku": "HTP21710-FLY",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "6988148932769",
+      "handle": "dusty-smoke-htpla",
+      "title": "Dusty Smoke HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/dusty-smoke-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "42390992257272",
+          "sku": "HTGL170-DUS",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "40845444481185",
+          "sku": "HTGL1705-DUS",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44259479224568",
+          "sku": "HTGL1710-DUS",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7098554515617",
+      "handle": "recycled-pla-bla",
+      "title": "Black Recycled PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/recycled-pla-bla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43268125393144",
+          "sku": "RPLA170-BLA",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "41145165217953",
+          "sku": "RPLA1710-BLA",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "43453906321656",
+          "sku": "RPLA1760-BLA",
+          "values": ["1.75mm", "6x1kg Case"]
+        }
+      ]
+    },
+    {
+      "id": "7428188700920",
+      "handle": "carbon-fiber-recycled-pla",
+      "title": "Recycled Carbon Fiber PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/carbon-fiber-recycled-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43268137091320",
+          "sku": "RPLA170-CF",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "41964962218232",
+          "sku": "RPLA1710-CF",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        },
+        {
+          "id": "43454024745208",
+          "sku": "RPLA1760-CF",
+          "values": ["1.75mm", "6x1kg Case"]
+        }
+      ]
+    },
+    {
+      "id": "7517384147192",
+      "handle": "stratocumulus-multicolor-htpla",
+      "title": "Stratocumulus Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/stratocumulus-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "42524905439480",
+          "sku": "HTGL170-STC",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42261479883000",
+          "sku": "HTGL1705-STC",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44240711450872",
+          "sku": "HTGL1710-STC",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7517422321912",
+      "handle": "unicorn-tears-white-glitter-htpla",
+      "title": "Unicorn Tears White Glitter HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/unicorn-tears-white-glitter-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "42524892430584",
+          "sku": "HTGL170-UTW",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42261543813368",
+          "sku": "HTGL1705-UTW",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44125236134136",
+          "sku": "HTGL1710-UTW",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7517428973816",
+      "handle": "fleckn-fire-red-glitter-htpla",
+      "title": "Fleck 'n Fire Red Glitter HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fleckn-fire-red-glitter-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "42524872212728",
+          "sku": "HTGL170-FFR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42261565997304",
+          "sku": "HTGL1705-FFR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44257385742584",
+          "sku": "HTGL1710-FFR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7528035352824",
+      "handle": "simply-white-petg",
+      "title": "White PETG *new low price*",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/simply-white-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43268443078904",
+          "sku": "PETG170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42301470638328",
+          "sku": "PETG1710-WHT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7528540045560",
+      "handle": "simply-black-petg",
+      "title": "Black PETG *new low price*",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/simply-black-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43268446028024",
+          "sku": "PETG170-BLK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42305158611192",
+          "sku": "PETG1710-BLK",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7546493272312",
+      "handle": "joels-highfive-blue-petg",
+      "title": "Joel's Highfive Blue PETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/joels-highfive-blue-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43268453826808",
+          "sku": "PETG170-HFB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42364397420792",
+          "sku": "PETG1710-HFB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7546494648568",
+      "handle": "carbon-fiber-petg",
+      "title": "Carbon Fiber PETG *new low price*",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/carbon-fiber-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43268449894648",
+          "sku": "PETG170-CF7",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42363926544632",
+          "sku": "PETG1705-CF7",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "42364301607160",
+          "sku": "PETG1710-CF7",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        },
+        {
+          "id": "42363926610168",
+          "sku": "PETG1730-CF7",
+          "values": ["1.75mm", "3kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7546763870456",
+      "handle": "simply-clear-petg",
+      "title": "Clear PETG *new low price*",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/simply-clear-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43268434460920",
+          "sku": "PETG170-CLR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42364430385400",
+          "sku": "PETG1710-CLR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7600723951864",
+      "handle": "lootsef-green-htpla",
+      "title": "Lootsef Green HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/lootsef-green-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43261923524856",
+          "sku": "HTP2170-LOG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42516958249208",
+          "sku": "HTP21705-LOG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "42516958281976",
+          "sku": "HTP21710-LOG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7600727458040",
+      "handle": "atikam-teal-htpla",
+      "title": "Atikam Teal HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/atikam-teal-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43020823953656",
+          "sku": "HTP2170-ATT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42517001470200",
+          "sku": "HTP21705-ATT",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "42517001502968",
+          "sku": "HTP21710-ATT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7683030221048",
+      "handle": "bobbis-purple-iris-htpla",
+      "title": "Bobbi's Purple Iris HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/bobbis-purple-iris-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43237725700344",
+          "sku": "HTP2170-BPI",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42807473406200",
+          "sku": "HTP21705-BPI",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "42807473438968",
+          "sku": "HTP21710-BPI",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7683035791608",
+      "handle": "dereks-good-old-gray-htpla",
+      "title": "Derek's Good Old Gray HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/dereks-good-old-gray-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43257809469688",
+          "sku": "HTP2170-GOG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42807494869240",
+          "sku": "HTP21705-GOG",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "42807494902008",
+          "sku": "HTP21710-GOG",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7683041394936",
+      "handle": "what-karat-smooth-gold-htpla",
+      "title": "What Karat? Smooth Gold HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/what-karat-smooth-gold-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43237724717304",
+          "sku": "HTPM170-SMG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "42807525376248",
+          "sku": "HTPM1705-SMG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "42807525409016",
+          "sku": "HTPM1710-SMG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7806432182520",
+      "handle": "nebula-stardust-multicolor-htpla",
+      "title": "Nebula Stardust Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/nebula-stardust-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43257834340600",
+          "sku": "HTGL170-NSD",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43245769163000",
+          "sku": "HTGL1705-NSD",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43245858554104",
+          "sku": "HTGL1710-NSD",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7806458888440",
+      "handle": "nebula-gold-dust-multicolor-htpla",
+      "title": "Nebula Gold Dust Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/nebula-gold-dust-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43257836863736",
+          "sku": "HTGL170-NGD",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43245914980600",
+          "sku": "HTGL1705-NGD",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43245915013368",
+          "sku": "HTGL1710-NGD",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7806467440888",
+      "handle": "nebula-rainbow-multicolor-htpla",
+      "title": "Nebula Rainbow Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/nebula-rainbow-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43257828147448",
+          "sku": "HTGL170-NRB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43245946798328",
+          "sku": "HTGL1705-NRB",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43245946831096",
+          "sku": "HTGL1710-NRB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7829595193592",
+      "handle": "amies-blood-of-my-enemies-translucent-red-petg",
+      "title": "Amie's \"Blood of My Enemies\" Translucent Red PETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/amies-blood-of-my-enemies-translucent-red-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43335780630776",
+          "sku": "PETG170-BME",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43335780663544",
+          "sku": "PETG1705-BME",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43335780696312",
+          "sku": "PETG1710-BME",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7834308346104",
+      "handle": "nebula-night-glow-fluorescent-multicolor-htpla",
+      "title": "Nebula Night Glow Fluorescent Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/nebula-night-glow-fluorescent-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43436151439608",
+          "sku": "HTGL170-NNG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43349800780024",
+          "sku": "HTGL1705-NNG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43436151865592",
+          "sku": "HTGL1710-NNG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7834809499896",
+      "handle": "nebula-silver-silk-multicolor-htpla",
+      "title": "Nebula Silver Silk Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/nebula-silver-silk-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43434151346424",
+          "sku": "HTGL170-NSS",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43351580672248",
+          "sku": "HTGL1705-NSS",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43434152263928",
+          "sku": "HTGL1710-NSS",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7834813300984",
+      "handle": "nebula-cotton-candy-pastel-multicolor-htpla",
+      "title": "Nebula Cotton Candy Pastel Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/nebula-cotton-candy-pastel-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43436164055288",
+          "sku": "HTGL170-NCC",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43351598825720",
+          "sku": "HTGL1705-NCC",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43436164120824",
+          "sku": "HTGL1710-NCC",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7907191324920",
+      "handle": "wonder-black-rainbow-glitter-htpla",
+      "title": "Wonder Black Rainbow Glitter HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/wonder-black-rainbow-glitter-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43567781675256",
+          "sku": "HTGL170-WOB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43567781708024",
+          "sku": "HTGL1705-WOB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43567790096632",
+          "sku": "HTGL1710-WOB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7907211510008",
+      "handle": "fleck-n-forest-green-glitter-htpla",
+      "title": "Fleck 'n Forest Green Glitter HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fleck-n-forest-green-glitter-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43567842656504",
+          "sku": "HTGL170-FNF",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43567842689272",
+          "sku": "HTGL1705-FNF",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "43567850160376",
+          "sku": "HTGL1710-FNF",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7907218260216",
+      "handle": "atomic-age-gray-htpla",
+      "title": "Atomic Age Gray Glitter HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/atomic-age-gray-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43567853142264",
+          "sku": "HTGL170-AAG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43567853175032",
+          "sku": "HTGL1705-AAG",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43567853207800",
+          "sku": "HTGL1710-AAG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7962471039224",
+      "handle": "mango-medley-multicolor-htpla",
+      "title": "Mango Medley Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/mango-medley-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43731493060856",
+          "sku": "HTP2170-MAM",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43731493093624",
+          "sku": "HTP21705-MAM",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43731493126392",
+          "sku": "HTP21710-MAM",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "7962477625592",
+      "handle": "amethyst-aria-multicolor-htpla",
+      "title": "Amethyst Aria Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/amethyst-aria-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43731503382776",
+          "sku": "HTP2170-AMA",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43731503415544",
+          "sku": "HTP21705-AMA",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43731503448312",
+          "sku": "HTP21710-AMA",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8021843083512",
+      "handle": "bottle-brown-translucent-htpla",
+      "title": "Bottle Brown Translucent HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/bottle-brown-translucent-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43913869426936",
+          "sku": "HTP2170-BOB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43913869459704",
+          "sku": "HTP21705-BOB",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43913871786232",
+          "sku": "HTP21710-BOB",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8021845770488",
+      "handle": "cobalt-blue-translucent-htpla",
+      "title": "Cobalt Blue Translucent HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/cobalt-blue-translucent-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43913876898040",
+          "sku": "HTP2170-COB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43913876930808",
+          "sku": "HTP21705-COB",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43913876963576",
+          "sku": "HTP21710-COB",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8021866905848",
+      "handle": "soda-green-translucent-htpla",
+      "title": "Soda Green Translucent HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/soda-green-translucent-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "43913959014648",
+          "sku": "HTP2170-SOG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "43913959047416",
+          "sku": "HTP21705-SOG",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "43913959080184",
+          "sku": "HTP21710-SOG",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8120465522936",
+      "handle": "tidal-turquoise-multicolor-htpla",
+      "title": "Tidal Turquoise Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/tidal-turquoise-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44002437005560",
+          "sku": "HTP2170-TDL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44002437038328",
+          "sku": "HTP21705-TDL",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44002437071096",
+          "sku": "HTP21710-TDL",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8180908032248",
+      "handle": "texas-tea-black-with-gold-glitter",
+      "title": "Texas Tea Black with Gold Glitter",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/texas-tea-black-with-gold-glitter",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44140407423224",
+          "sku": "HTGL170-TEX",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44140407455992",
+          "sku": "HTGL1705-TEX",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44140407488760",
+          "sku": "HTGL1710-TEX",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8234566516984",
+      "handle": "night-before-blue-with-silver-glitter",
+      "title": "Night Before Blue HTPLA with Silver Glitter",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/night-before-blue-with-silver-glitter",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44303394013432",
+          "sku": "HTGL170-NBB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44303394046200",
+          "sku": "HTGL1705-NBB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44303394078968",
+          "sku": "HTGL1710-NBB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8234603643128",
+      "handle": "candle-light-white-with-gold-glitter",
+      "title": "Candle Light White HTPLA with Gold Glitter",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/candle-light-white-with-gold-glitter",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44303469904120",
+          "sku": "HTGL170-CLW",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44303469936888",
+          "sku": "HTGL1705-CLW",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44303469969656",
+          "sku": "HTGL1710-CLW",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8302512308472",
+      "handle": "caution-opaque-yellow-htpla",
+      "title": "Caution Opaque Yellow HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/caution-opaque-yellow-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44536420696312",
+          "sku": "HTP2170-COY",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44536420729080",
+          "sku": "HTP21705-COY",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44536420761848",
+          "sku": "HTP21710-COY",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8302529708280",
+      "handle": "lab-coat-white-htpla",
+      "title": "Lab Coat White HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/lab-coat-white-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44536448745720",
+          "sku": "HTP2170-LCW",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44536448778488",
+          "sku": "HTP21705-LCW",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44536448811256",
+          "sku": "HTP21710-LCW",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8302633287928",
+      "handle": "amber-alchemy-htpla",
+      "title": "Amber Alchemy HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/amber-alchemy-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44536602329336",
+          "sku": "HTP2170-AMY",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44536602362104",
+          "sku": "HTP21705-AMY",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "44536602394872",
+          "sku": "HTP21710-AMY",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8302678376696",
+      "handle": "ecto-ooze-green-htpla",
+      "title": "Ecto Ooze Green HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/ecto-ooze-green-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44536657740024",
+          "sku": "HTP2170-EOG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44536657772792",
+          "sku": "HTP21705-EOG",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44536657805560",
+          "sku": "HTP21710-EOG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8302686535928",
+      "handle": "gloop-purple-htpla",
+      "title": "Gloop! Purple HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/gloop-purple-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44536670879992",
+          "sku": "HTP2170-GLP",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44536670912760",
+          "sku": "HTP21705-GLP",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "44536670945528",
+          "sku": "HTP21710-GLP",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8386855665912",
+      "handle": "white-high-flow-pla-hfpla",
+      "title": "White High Flow PLA (HFPLA)",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/white-high-flow-pla-hfpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44795542438136",
+          "sku": "HFPL170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44795542503672",
+          "sku": "HFPL1710-WHT",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8388419911928",
+      "handle": "black-high-flow-pla-hfpla",
+      "title": "Black High Flow PLA (HFPLA)",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/black-high-flow-pla-hfpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44804477354232",
+          "sku": "HFPL170-BLK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44804477387000",
+          "sku": "HFPL1710-BLK",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8392455160056",
+      "handle": "natural-high-flow-pla-hfpla",
+      "title": "Natural High Flow PLA (HFPLA)",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/natural-high-flow-pla-hfpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "44821529788664",
+          "sku": "HFPL170-NAT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44821529821432",
+          "sku": "HFPL1710-NAT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8420757471480",
+      "handle": "beach-bum-beige-htpla",
+      "title": "Beach Bum Beige HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/beach-bum-beige-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45072436003064",
+          "sku": "HTP2170-BBB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44925057728760",
+          "sku": "HTP21705-BBB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "45072436035832",
+          "sku": "HTP21710-BBB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8420758814968",
+      "handle": "sophys-aquaphresh-htpla",
+      "title": "Sophy's Aqua Phresh HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/sophys-aquaphresh-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45072509731064",
+          "sku": "HTP2170-SAP",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "44925066674424",
+          "sku": "HTP21705-SAP",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "45072509763832",
+          "sku": "HTP21710-SAP",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8560312746232",
+      "handle": "white-cmatte-pla",
+      "title": "White c-Matte PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/white-cmatte-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45264602562808",
+          "sku": "MPLA170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45264919363832",
+          "sku": "MPLA1705-WHT",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "45264602595576",
+          "sku": "MPLA1710-WHT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8560364486904",
+      "handle": "gray-cmatte-pla",
+      "title": "Gray c-Matte PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/gray-cmatte-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45265046896888",
+          "sku": "MPLA170-GRY",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45265046929656",
+          "sku": "MPLA1705-GRY",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "45265046962424",
+          "sku": "MPLA1710-GRY",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8560366813432",
+      "handle": "black-cmatte-pla",
+      "title": "Black c-Matte PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/black-cmatte-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45265062887672",
+          "sku": "MPLA170-BLK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45265062920440",
+          "sku": "MPLA1705-BLK",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "45265062953208",
+          "sku": "MPLA1710-BLK",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8578888630520",
+      "handle": "black-recycled-petg",
+      "title": "Black Recycled PETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/black-recycled-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45299448217848",
+          "sku": "RPET170-BLA",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45299448348920",
+          "sku": "RPET1710-BLA",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "45299448381688",
+          "sku": "RPET1760-BLA",
+          "values": ["1.75mm", "6x1kg Case"]
+        }
+      ]
+    },
+    {
+      "id": "8578906620152",
+      "handle": "recycled-carbon-fiber-petg",
+      "title": "Recycled Carbon Fiber PETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/recycled-carbon-fiber-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45299471155448",
+          "sku": "RPET170-CF7",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45299471188216",
+          "sku": "RPET1710-CF7",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "45299471220984",
+          "sku": "RPET1760-CF7",
+          "values": ["1.75mm", "6x1kg Case"]
+        }
+      ]
+    },
+    {
+      "id": "8654456520952",
+      "handle": "candy-rainbow-multicolor-htpla",
+      "title": "Candy Rainbow Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/candy-rainbow-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45502583177464",
+          "sku": "HTP2170-CRM",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45502583210232",
+          "sku": "HTP21705-CRM",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "45502583243000",
+          "sku": "HTP21710-CRM",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8654466613496",
+      "handle": "juliettes-raspberry-jam-htpla",
+      "title": "Juliette's Raspberry Jam HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/juliettes-raspberry-jam-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45502616174840",
+          "sku": "HTP2170-JAM",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45502616207608",
+          "sku": "HTP21705-JAM",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "45502616240376",
+          "sku": "HTP21710-JAM",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8654469562616",
+      "handle": "stefs-rose-gold",
+      "title": "Stef's Rose Gold HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/stefs-rose-gold",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45502630232312",
+          "sku": "HTPM170-ROS",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45502630265080",
+          "sku": "HTPM1705-ROS",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "45502630297848",
+          "sku": "HTPM1710-ROS",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8693059911928",
+      "handle": "clear-flexible-tpu",
+      "title": "Clear Flexible TPU",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/clear-flexible-tpu",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45608453570808",
+          "sku": "T98A170-CLR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45608753692920",
+          "sku": "T98A1705-CLR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "45608453603576",
+          "sku": "T98A1710-CLR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8773607915768",
+      "handle": "green-glow-in-the-dark-white",
+      "title": "Green Glow-in-the-Dark, White",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/green-glow-in-the-dark-white",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45794621849848",
+          "sku": "HTP2170-GGW",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45794621882616",
+          "sku": "HTP21705-GGW",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "45794621915384",
+          "sku": "HTP21710-GGW",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8773622137080",
+      "handle": "green-glow-in-the-dark-natural",
+      "title": "Green Glow-in-the-Dark, Natural",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/green-glow-in-the-dark-natural",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "45794703868152",
+          "sku": "HTP2170-GGN",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "45794703900920",
+          "sku": "HTP21705-GGN",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "45794703933688",
+          "sku": "HTP21710-GGN",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8873781395704",
+      "handle": "static-dissipative-pla",
+      "title": "Static Dissipative PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/static-dissipative-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46005100642552",
+          "sku": "PLA1170-ESD",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46005100675320",
+          "sku": "PLA11705-ESD",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46005100708088",
+          "sku": "PLA11710-ESD",
+          "values": ["1.75mm", "1kg Spool"]
+        },
+        {
+          "id": "46198885613816",
+          "sku": "PLA11720-ESD",
+          "values": ["1.75mm", "2kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8875152212216",
+      "handle": "static-dissipative-carbon-fiber-pla",
+      "title": "Static Dissipative Carbon Fiber PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/static-dissipative-carbon-fiber-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46007749181688",
+          "sku": "CFP1170-ESD",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46007749214456",
+          "sku": "CFP11705-ESD",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46007749247224",
+          "sku": "CFP11710-ESD",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8877164953848",
+      "handle": "static-dissipative-petg",
+      "title": "Static Dissipative PETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/static-dissipative-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46011579007224",
+          "sku": "PETG170-ESD",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46011579039992",
+          "sku": "PETG1705-ESD",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46011579072760",
+          "sku": "PETG1710-ESD",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8922921697528",
+      "handle": "filafetti-confetti-frosting-htpla",
+      "title": "Filafetti Confetti Frosting HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/filafetti-confetti-frosting-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46111347835128",
+          "sku": "HTGL170-FCF",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46111347867896",
+          "sku": "HTGL1705-FCF",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "46111347900664",
+          "sku": "HTGL1710-FCF",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8945523458296",
+      "handle": "stainless-steel-metal-composite-pla-gold-color",
+      "title": "Stainless Steel Metal Composite PLA - Gold color",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/stainless-steel-metal-composite-pla-gold-color",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46159927509240",
+          "sku": "SSP11701-GLD",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "46159927542008",
+          "sku": "SSP11705-GLD",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50083184214264",
+          "sku": "SSP11710-GLD",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8948252508408",
+      "handle": "stainless-steel-metal-composite-pla-burgundy-color",
+      "title": "Stainless Steel Metal Composite PLA - Burgundy color",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/stainless-steel-metal-composite-pla-burgundy-color",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46165090402552",
+          "sku": "SSP11701-BUR",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "46165090435320",
+          "sku": "SSP11705-BUR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50083181297912",
+          "sku": "SSP11710-BUR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8948597620984",
+      "handle": "stainless-steel-metal-composite-pla-blue-color",
+      "title": "Stainless Steel Metal Composite PLA - Blue color",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/stainless-steel-metal-composite-pla-blue-color",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46165558362360",
+          "sku": "SSP11701-BLU",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "46165558395128",
+          "sku": "SSP11705-BLU",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50083179659512",
+          "sku": "SSP11710-BLU",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8984015503608",
+      "handle": "blue-ice-translucent-htpla",
+      "title": "Blue Ice Translucent HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/blue-ice-translucent-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46246310445304",
+          "sku": "HTP2170-BLI",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46246310478072",
+          "sku": "HTP21705-BLI",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "46246310510840",
+          "sku": "HTP21710-BLI",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8984026251512",
+      "handle": "aqua-ice-translucent-htpla",
+      "title": "Aqua Ice Translucent HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/aqua-ice-translucent-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46246335021304",
+          "sku": "HTP2170-AQI",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46246335054072",
+          "sku": "HTP21705-AQI",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "46246335086840",
+          "sku": "HTP21710-AQI",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8984028283128",
+      "handle": "purple-ice-translucent-htpla",
+      "title": "Purple Ice Translucent HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/purple-ice-translucent-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46246343213304",
+          "sku": "HTP2170-PUI",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46246343246072",
+          "sku": "HTP21705-PUI",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "46246343278840",
+          "sku": "HTP21710-PUI",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "8993093288184",
+      "handle": "clear-rigid-tpu",
+      "title": "Clear Rigid TPU",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/clear-rigid-tpu",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46268523282680",
+          "sku": "T70D170-CLR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46268523315448",
+          "sku": "T70D1705-CLR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46268523348216",
+          "sku": "T70D1710-CLR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9098086416632",
+      "handle": "granite-gray-c-matte-pla",
+      "title": "Granite Gray c-Matte PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/granite-gray-c-matte-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46515644989688",
+          "sku": "MPLA170-GRG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46515645022456",
+          "sku": "MPLA1705-GRG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46515645055224",
+          "sku": "MPLA1710-GRG",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9098110107896",
+      "handle": "terracotta-c-matte-pla",
+      "title": "Terracotta c-Matte PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/terracotta-c-matte-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46515681362168",
+          "sku": "MPLA170-TCO",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46515681394936",
+          "sku": "MPLA1705-TCO",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46515681427704",
+          "sku": "MPLA1710-TCO",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9100016025848",
+      "handle": "brick-red-c-matte-pla",
+      "title": "Brick Red c-Matte PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/brick-red-c-matte-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46519254974712",
+          "sku": "MPLA170-BRR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46519255007480",
+          "sku": "MPLA1705-BRR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46519255040248",
+          "sku": "MPLA1710-BRR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9100020154616",
+      "handle": "calcium-carbonate-pla-composite",
+      "title": "Calcium Carbonate PLA Composite",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/calcium-carbonate-pla-composite",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46519266050296",
+          "sku": "PLAC170-C60",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46519266083064",
+          "sku": "PLAC1705-C60",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46519266115832",
+          "sku": "PLAC1710-C60",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9122866266360",
+      "handle": "international-orange-opaque-htpla",
+      "title": "International Orange Opaque HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/international-orange-opaque-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46568528249080",
+          "sku": "HTP2170-INO",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46568528281848",
+          "sku": "HTP21705-INO",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "46568528314616",
+          "sku": "HTP21710-INO",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9126506365176",
+      "handle": "sun-gold-metallic-htpla",
+      "title": "Sun Gold Metallic Yellow HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/sun-gold-metallic-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46577607377144",
+          "sku": "HTPM170-SUN",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46577607409912",
+          "sku": "HTPM1705-SUN",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46577607442680",
+          "sku": "HTPM1710-SUN",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9126619349240",
+      "handle": "lapis-lazuli-glitter-htpla",
+      "title": "Lapis Lazuli Glitter HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/lapis-lazuli-glitter-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46577867325688",
+          "sku": "HTGL170-LAZ",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46577867358456",
+          "sku": "HTGL1705-LAZ",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46577867391224",
+          "sku": "HTGL1710-LAZ",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9174769664248",
+      "handle": "white-glass-fiber-htpla",
+      "title": "White Glass Fiber HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/white-glass-fiber-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46701562527992",
+          "sku": "HTGF170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46701562560760",
+          "sku": "HTGF1705-WHT",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46701562593528",
+          "sku": "HTGF1710-WHT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9176618270968",
+      "handle": "red-glass-fiber-htpla",
+      "title": "Red Glass Fiber HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/red-glass-fiber-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46707366297848",
+          "sku": "HTGF170-RED",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46707366330616",
+          "sku": "HTGF1705-RED",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46707366363384",
+          "sku": "HTGF1710-RED",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9176620237048",
+      "handle": "blue-glass-fiber-htpla",
+      "title": "Blue Glass Fiber HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/blue-glass-fiber-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46707379306744",
+          "sku": "HTGF170-BLU",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46707379339512",
+          "sku": "HTGF1705-BLU",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "46707379372280",
+          "sku": "HTGF1710-BLU",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9216727187704",
+      "handle": "black-to-the-fuchsia-htpla",
+      "title": "Black to the Fuchsia Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/black-to-the-fuchsia-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46856442446072",
+          "sku": "HTP2170-B2F",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46856442478840",
+          "sku": "HTP21705-B2F",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "46856442511608",
+          "sku": "HTP21710-B2F",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9216763527416",
+      "handle": "jurassic-jungle-green-c-matte-pla",
+      "title": "Jurassic Jungle Green c-Matte PLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/jurassic-jungle-green-c-matte-pla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46856649900280",
+          "sku": "MPLA170-JUG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46856649933048",
+          "sku": "MPLA1705-JUG",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "46856649965816",
+          "sku": "MPLA1710-JUG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9216771129592",
+      "handle": "chocolate-eruption-brown-htpla",
+      "title": "Chocolate Eruption Brown HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/chocolate-eruption-brown-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46856679620856",
+          "sku": "HTP2170-CEB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "46856679653624",
+          "sku": "HTP21705-CEB",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "46856679686392",
+          "sku": "HTP21710-CEB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9238320939256",
+      "handle": "high-density-iron-filled-metal-composite-htpla",
+      "title": "High Density Iron-filled HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/high-density-iron-filled-metal-composite-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46933811462392",
+          "sku": "HTPC1701-HFE",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "46933811527928",
+          "sku": "HTPC1710-HFE",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9240687313144",
+      "handle": "high-density-steel-filled-htpla",
+      "title": "High Density Stainless Steel-filled HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/high-density-steel-filled-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "46946235908344",
+          "sku": "HTPC1701-HSS",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "46946235973880",
+          "sku": "HTPC1710-HSS",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9309574627576",
+      "handle": "gradient-gray-multicolor-htpla",
+      "title": "Gradient Gray Multicolor HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/gradient-gray-multicolor-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "47501225197816",
+          "sku": "HTP2170-GRA",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "47501225230584",
+          "sku": "HTP21705-GRA",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "47501225263352",
+          "sku": "HTP21710-GRA",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9315211706616",
+      "handle": "glitter-n-gourd-orange-htpla",
+      "title": "Glitter 'n Gourd Orange HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/glitter-n-gourd-orange-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "47525225365752",
+          "sku": "HTGL170-GNG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "47525225398520",
+          "sku": "HTGL1705-GNG",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "47525225431288",
+          "sku": "HTGL1710-GNG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9315214688504",
+      "handle": "smooth-bronze-htpla",
+      "title": "Smooth Bronze HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/smooth-bronze-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "47525241323768",
+          "sku": "HTPM170-SMB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "47525241356536",
+          "sku": "HTPM1705-SMB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "47525241389304",
+          "sku": "HTPM1710-SMB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9396252410104",
+      "handle": "the-protopasta-filanthropy-fund",
+      "title": "\"We Keep Us Safe\" by The Whistle Crew",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/the-protopasta-filanthropy-fund",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "47949976994040",
+          "sku": "FUND1710-WHI",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "9417715220728",
+      "handle": "black-high-strength-carbon-fiber-pctg",
+      "title": "Black High Strength Carbon Fiber PCTG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/black-high-strength-carbon-fiber-pctg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "48017869996280",
+          "sku": "PGCF170-HSB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "48017870029048",
+          "sku": "PGCF1705-HSB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50083195879672",
+          "sku": "PGCF1710-HSB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9417716302072",
+      "handle": "clear-pctg",
+      "title": "Clear PCTG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/clear-pctg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "48017871307000",
+          "sku": "PCTG170-CLR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "48017871339768",
+          "sku": "PCTG1705-CLR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50083201122552",
+          "sku": "PCTG1710-CLR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9418487464184",
+      "handle": "gray-high-impact-carbon-fiber-pctg",
+      "title": "Gray High Impact Carbon Fiber PCTG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/gray-high-impact-carbon-fiber-pctg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "48019621904632",
+          "sku": "PGCF170-HIG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "48019621937400",
+          "sku": "PGCF1705-HIG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50083197681912",
+          "sku": "PGCF1710-HIG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9418487628024",
+      "handle": "white-glass-fiber-pctg",
+      "title": "White Glass Fiber PCTG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/white-glass-fiber-pctg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "48019623313656",
+          "sku": "PGGF170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "48019623346424",
+          "sku": "PGGF1705-WHT",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50083200237816",
+          "sku": "PGGF1710-WHT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9480504312056",
+      "handle": "red-quantum-dot-htpla",
+      "title": "Red Quantum Dot HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/red-quantum-dot-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "48256199000312",
+          "sku": "QPLA170-RED",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "48256199033080",
+          "sku": "QPLA1705-RED",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "48256199065848",
+          "sku": "QPLA1710-RED",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9480521908472",
+      "handle": "orange-quantum-dot-htpla",
+      "title": "Orange Quantum Dot HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/orange-quantum-dot-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "48256362578168",
+          "sku": "QPLA170-ORN",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "48256362610936",
+          "sku": "QPLA1705-ORN",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "48256362643704",
+          "sku": "QPLA1710-ORN",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9480522367224",
+      "handle": "yellow-quantum-dot-htpla",
+      "title": "Yellow Quantum Dot HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/yellow-quantum-dot-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "48256365068536",
+          "sku": "QPLA170-YEL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "48256365101304",
+          "sku": "QPLA1705-YEL",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "48256365134072",
+          "sku": "QPLA1710-YEL",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "9480522989816",
+      "handle": "green-quantum-dot-htpla",
+      "title": "Green Quantum Dot HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/green-quantum-dot-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "48256365854968",
+          "sku": "QPLA170-GRN",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "48256365887736",
+          "sku": "QPLA1705-GRN",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "48256365920504",
+          "sku": "QPLA1710-GRN",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10239680741624",
+      "handle": "bobs-blood-wine-red",
+      "title": "Bob's Blood Wine Red HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/bobs-blood-wine-red",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50063252357368",
+          "sku": "HTGL170-BBW",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50063252390136",
+          "sku": "HTGL1705-BBW",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50063252422904",
+          "sku": "HTGL1710-BBW",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10239728746744",
+      "handle": "fleck-n-fiesta-magenta",
+      "title": "Fleck 'n Fiesta Magenta HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fleck-n-fiesta-magenta",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50063354626296",
+          "sku": "HTGL170-FST",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50063354659064",
+          "sku": "HTGL1705-FST",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "50063354691832",
+          "sku": "HTGL1710-FST",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10239761154296",
+      "handle": "lucky-lime-glitter-green",
+      "title": "Lucky Lime Glitter Green HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/lucky-lime-glitter-green",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50063392473336",
+          "sku": "HTGL170-LLG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50063392506104",
+          "sku": "HTGL1705-LLG",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "50063392538872",
+          "sku": "HTGL1710-LLG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10240729022712",
+      "handle": "steves-venomous-green-htpla",
+      "title": "Steve's Venomous Green HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/steves-venomous-green-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50066423906552",
+          "sku": "HTPM170-VEN",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50066423939320",
+          "sku": "HTPM1705-VEN",
+          "values": ["1.75mm", "500g Cardboard Spool"]
+        },
+        {
+          "id": "50066423972088",
+          "sku": "HTPM1710-VEN",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10240745275640",
+      "handle": "tears-of-my-enemies-htpla",
+      "title": "Amie's Tears of my Enemies HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/tears-of-my-enemies-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50066462474488",
+          "sku": "HTPM170-TME",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50066462507256",
+          "sku": "HTPM1705-TME",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50066462540024",
+          "sku": "HTPM1710-TME",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10245566562552",
+      "handle": "recycled-black-flexible-tpu",
+      "title": "Recycled Black Flexible TPU",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/recycled-black-flexible-tpu",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50082663923960",
+          "sku": "R98A170-BLK",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50082663989496",
+          "sku": "R98A1710-BLK",
+          "values": ["1.75mm", "1kg Cardboard Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10285470679288",
+      "handle": "white-glass-fiber-htpetg",
+      "title": "White Glass Fiber HTPETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/white-glass-fiber-htpetg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50216345239800",
+          "sku": "HPGF170-WHT",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50216345272568",
+          "sku": "HPGF1705-WHT",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50216345305336",
+          "sku": "HPGF1710-WHT",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10286641250552",
+      "handle": "highfive-blue-glass-fiber-htpetg",
+      "title": "Highfive Blue Glass Fiber HTPETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/highfive-blue-glass-fiber-htpetg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50222839857400",
+          "sku": "HPGF170-HFB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50222839890168",
+          "sku": "HPGF1705-HFB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50222839922936",
+          "sku": "HPGF1710-HFB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10286655013112",
+      "handle": "galaxy-black-high-impact-carbon-fiber-htpetg",
+      "title": "Galaxy Black High Impact Carbon Fiber HTPETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/galaxy-black-high-impact-carbon-fiber-htpetg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50222926823672",
+          "sku": "HPCF170-HIG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50222926856440",
+          "sku": "HPCF1705-HIG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50222926889208",
+          "sku": "HPCF1710-HIG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10286673461496",
+      "handle": "black-high-strength-carbon-fiber-htpetg",
+      "title": "Black High Strength Carbon Fiber HTPETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/black-high-strength-carbon-fiber-htpetg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50223026602232",
+          "sku": "HPCF170-HSB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50223026635000",
+          "sku": "HPCF1705-HSB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50223026667768",
+          "sku": "HPCF1710-HSB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10286752268536",
+      "handle": "fluorescent-pink-htpla",
+      "title": "Fluorescent Pink HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fluorescent-pink-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50223590768888",
+          "sku": "HTP2170-FLP",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50223590801656",
+          "sku": "HTP21705-FLP",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50223590834424",
+          "sku": "HTP21710-FLP",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10286900510968",
+      "handle": "fluorescent-red-htpla",
+      "title": "Fluorescent Red HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fluorescent-red-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50224582820088",
+          "sku": "HTP2170-FLR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50224582852856",
+          "sku": "HTP21705-FLR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50224582885624",
+          "sku": "HTP21710-FLR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10286911848696",
+      "handle": "fluorescent-blue-htpla",
+      "title": "Fluorescent Blue HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fluorescent-blue-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50224641966328",
+          "sku": "HTP2170-FLB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50224641999096",
+          "sku": "HTP21705-FLB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50224642031864",
+          "sku": "HTP21710-FLB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10286924792056",
+      "handle": "nebula-glow-in-the-dark",
+      "title": "Nebula Glow HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/nebula-glow-in-the-dark",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50224718315768",
+          "sku": "HTP2170-NGL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50224718348536",
+          "sku": "HTP21705-NGL",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50224718381304",
+          "sku": "HTP21710-NGL",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10287343468792",
+      "handle": "candy-rainbow-glow",
+      "title": "Candy Rainbow Glow HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/candy-rainbow-glow",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50227796050168",
+          "sku": "HTP2170-CRG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50227796082936",
+          "sku": "HTP21705-CRG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50227796115704",
+          "sku": "HTP21710-CRG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10287348056312",
+      "handle": "forest-fantasy-glow",
+      "title": "Forest Fantasy Glow HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/forest-fantasy-glow",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50227802079480",
+          "sku": "HTGL170-FGL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50227802112248",
+          "sku": "HTGL1705-FGL",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50227802145016",
+          "sku": "HTGL1710-FGL",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10287353430264",
+      "handle": "laser-gray-glass-fiber-htpla",
+      "title": "Laser Gray Glass Fiber HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/laser-gray-glass-fiber-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50227814924536",
+          "sku": "HTGF170-LSR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50227814957304",
+          "sku": "HTGF1705-LSR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50227814990072",
+          "sku": "HTGF1710-LSR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10337138049272",
+      "handle": "fluorescent-orange-htpla",
+      "title": "Fluorescent Orange HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fluorescent-orange-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50534947684600",
+          "sku": "HTP2170-FLO",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50534947717368",
+          "sku": "HTP21705-FLO",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50534947750136",
+          "sku": "HTP21710-FLO",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10337140736248",
+      "handle": "fluorescent-green-htpla",
+      "title": "Fluorescent Green HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fluorescent-green-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50534958530808",
+          "sku": "HTP2170-FLG",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50534958563576",
+          "sku": "HTP21705-FLG",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50534958596344",
+          "sku": "HTP21710-FLG",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "10337141686520",
+      "handle": "fluorescent-purple-htpla",
+      "title": "Fluorescent Purple HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/fluorescent-purple-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "50534961512696",
+          "sku": "HTP2170-FLU",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "50534961545464",
+          "sku": "HTP21705-FLU",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "50534961578232",
+          "sku": "HTP21710-FLU",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15393565180152",
+      "handle": "composite-steel-petg",
+      "title": "Composite Steel PETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/composite-steel-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "67587616669944",
+          "sku": "PETG1701-SS",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "67587616702712",
+          "sku": "PETG1705-SS",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "67587616735480",
+          "sku": "PETG1710-SS",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15402315219192",
+      "handle": "composite-copper-petg",
+      "title": "Composite Copper PETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/composite-copper-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "67611485831416",
+          "sku": "PETG1701-CU",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "67611485864184",
+          "sku": "PETG1705-CU",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "67611485896952",
+          "sku": "PETG1710-CU",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15402322395384",
+      "handle": "composite-iron-petg",
+      "title": "Composite Iron PETG",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/composite-iron-petg",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "67611503296760",
+          "sku": "PETG1701-FE",
+          "values": ["1.75mm", "100g Coil"]
+        },
+        {
+          "id": "67611643838712",
+          "sku": "PETG1705-FE",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "67611503329528",
+          "sku": "PETG1710-FE",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15476108820728",
+      "handle": "full-spectrum-sparkly-blue-htpla",
+      "title": "Full Spectrum Sparkly Blue HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/full-spectrum-sparkly-blue-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "67959298982136",
+          "sku": "HTPM170-FSB",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "67959299014904",
+          "sku": "HTPM1705-FSB",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "67959299047672",
+          "sku": "HTPM1710-FSB",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15481793052920",
+      "handle": "full-spectrum-sparkly-yellow-htpla",
+      "title": "Full Spectrum Sparkly Yellow HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/full-spectrum-sparkly-yellow-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "67974386778360",
+          "sku": "HTPM170-FSY",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "67974386811128",
+          "sku": "HTPM1705-FSY",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "67974386843896",
+          "sku": "HTPM1710-FSY",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15481798525176",
+      "handle": "full-spectrum-sparkly-pink-htpla",
+      "title": "Full Spectrum Sparkly Pink HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/full-spectrum-sparkly-pink-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "67974396969208",
+          "sku": "HTPM170-FSP",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "67974397001976",
+          "sku": "HTPM1705-FSP",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "67974397034744",
+          "sku": "HTPM1710-FSP",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15481808027896",
+      "handle": "full-spectrum-sparkly-red-htpla",
+      "title": "Full Spectrum Sparkly Red HTPLA",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/full-spectrum-sparkly-red-htpla",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "67974413320440",
+          "sku": "HTPM170-FSR",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "67974413353208",
+          "sku": "HTPM1705-FSR",
+          "values": ["1.75mm", "500g Spool"]
+        },
+        {
+          "id": "67974413385976",
+          "sku": "HTPM1710-FSR",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15607174988024",
+      "handle": "premium-basic-pla-gray",
+      "title": "Premium Basic PLA - Gray",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/premium-basic-pla-gray",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "68605874372856",
+          "sku": "PLA1170-GRY",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "68605874405624",
+          "sku": "PLA11710-GRY",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15607179542776",
+      "handle": "premium-basic-pla-blue",
+      "title": "Premium Basic PLA - Blue",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/premium-basic-pla-blue",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "68605887414520",
+          "sku": "PLA1170-BLU",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "68605887447288",
+          "sku": "PLA11710-BLU",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15607195926776",
+      "handle": "premium-basic-pla-red",
+      "title": "Premium Basic PLA - Red",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/premium-basic-pla-red",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "68605907861752",
+          "sku": "PLA1170-RED",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "68605907894520",
+          "sku": "PLA11710-RED",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    },
+    {
+      "id": "15607201333496",
+      "handle": "premium-basic-pla-yellow",
+      "title": "Premium Basic PLA - Yellow",
+      "type": "3D Printer Filament",
+      "url": "https://www.proto-pasta.com/products/premium-basic-pla-yellow",
+      "options": ["Diameter", "Size"],
+      "variants": [
+        {
+          "id": "68605918052600",
+          "sku": "PLA1170-YEL",
+          "values": ["1.75mm", "50g Coil"]
+        },
+        {
+          "id": "68605918085368",
+          "sku": "PLA11710-YEL",
+          "values": ["1.75mm", "1kg Spool"]
+        }
+      ]
+    }
+  ]
+}

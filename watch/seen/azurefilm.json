@@ -1,0 +1,2907 @@
+{
+  "brand": "AzureFilm",
+  "url": "https://azurefilm.com",
+  "products": [
+    {
+      "id": "1732",
+      "handle": "pla-original-filament",
+      "title": "PLA Original 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Filaments on spool, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping",
+      "url": "https://azurefilm.com/product/pla-original-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "122858",
+          "sku": "",
+          "values": ["1 kg", "Pink"]
+        },
+        {
+          "id": "122827",
+          "sku": "",
+          "values": ["1 kg", "Fuchsia Pink"]
+        },
+        {
+          "id": "122848",
+          "sku": "",
+          "values": ["1 kg", "Magenta"]
+        },
+        {
+          "id": "122819",
+          "sku": "",
+          "values": ["1 kg", "Coral Red"]
+        },
+        {
+          "id": "122864",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "122866",
+          "sku": "",
+          "values": ["2.1 kg", "Red"]
+        },
+        {
+          "id": "122867",
+          "sku": "",
+          "values": ["1 kg", "Red Wine"]
+        },
+        {
+          "id": "122873",
+          "sku": "",
+          "values": ["1 kg", "Sunset Orange"]
+        },
+        {
+          "id": "122852",
+          "sku": "",
+          "values": ["1 kg", "Mustard Brown"]
+        },
+        {
+          "id": "122856",
+          "sku": "",
+          "values": ["1 kg", "Orange"]
+        },
+        {
+          "id": "122881",
+          "sku": "",
+          "values": ["1 kg", "Yellow"]
+        },
+        {
+          "id": "122844",
+          "sku": "",
+          "values": ["1 kg", "Light Green"]
+        },
+        {
+          "id": "122833",
+          "sku": "",
+          "values": ["1 kg", "Green"]
+        },
+        {
+          "id": "122860",
+          "sku": "",
+          "values": ["1 kg", "Pistachio Green"]
+        },
+        {
+          "id": "122802",
+          "sku": "",
+          "values": ["1 kg", "Army Green"]
+        },
+        {
+          "id": "122823",
+          "sku": "",
+          "values": ["1 kg", "Emerald Green"]
+        },
+        {
+          "id": "122842",
+          "sku": "",
+          "values": ["1 kg", "Lagoon Green"]
+        },
+        {
+          "id": "122813",
+          "sku": "",
+          "values": ["1 kg", "Caribbean Green"]
+        },
+        {
+          "id": "122821",
+          "sku": "",
+          "values": ["1 kg", "Cyan"]
+        },
+        {
+          "id": "122811",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "122854",
+          "sku": "",
+          "values": ["1 kg", "Navy Blue"]
+        },
+        {
+          "id": "122862",
+          "sku": "",
+          "values": ["1 kg", "Purple"]
+        },
+        {
+          "id": "122831",
+          "sku": "",
+          "values": ["1 kg", "Gold"]
+        },
+        {
+          "id": "122817",
+          "sku": "",
+          "values": ["1 kg", "Champagne Gold"]
+        },
+        {
+          "id": "122815",
+          "sku": "",
+          "values": ["1 kg", "Champagne"]
+        },
+        {
+          "id": "122825",
+          "sku": "",
+          "values": ["1 kg", "Foggy White"]
+        },
+        {
+          "id": "203304",
+          "sku": "",
+          "values": ["1 kg", "Litho White"]
+        },
+        {
+          "id": "122875",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "122876",
+          "sku": "",
+          "values": ["2.1 kg", "White"]
+        },
+        {
+          "id": "122879",
+          "sku": "",
+          "values": ["5 kg", "White"]
+        },
+        {
+          "id": "122877",
+          "sku": "",
+          "values": ["10 kg", "White"]
+        },
+        {
+          "id": "122850",
+          "sku": "",
+          "values": ["1 kg", "Marble"]
+        },
+        {
+          "id": "122846",
+          "sku": "",
+          "values": ["1 kg", "Light Grey"]
+        },
+        {
+          "id": "122871",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "122835",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "122837",
+          "sku": "",
+          "values": ["2.1 kg", "Grey"]
+        },
+        {
+          "id": "122840",
+          "sku": "",
+          "values": ["5 kg", "Grey"]
+        },
+        {
+          "id": "122838",
+          "sku": "",
+          "values": ["10 kg", "Grey"]
+        },
+        {
+          "id": "122869",
+          "sku": "",
+          "values": ["1 kg", "Shark Grey"]
+        },
+        {
+          "id": "122800",
+          "sku": "",
+          "values": ["1 kg", "Anthracite"]
+        },
+        {
+          "id": "122829",
+          "sku": "",
+          "values": ["1 kg", "Galaxy Black"]
+        },
+        {
+          "id": "122804",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "122806",
+          "sku": "",
+          "values": ["2.1 kg", "Black"]
+        },
+        {
+          "id": "122809",
+          "sku": "",
+          "values": ["5 kg", "Black"]
+        },
+        {
+          "id": "122807",
+          "sku": "",
+          "values": ["10 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1777",
+      "handle": "pla-plus-filament",
+      "title": "PLA+ 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Filaments on spool, Fixtures, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, RC",
+      "url": "https://azurefilm.com/product/pla-plus-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "122883",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "122884",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1780",
+      "handle": "pla-matte-hs-filament",
+      "title": "PLA Matte HS 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, Matte, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping",
+      "url": "https://azurefilm.com/product/pla-matte-hs-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "122891",
+          "sku": "",
+          "values": ["1 kg", "Bordeaux"]
+        },
+        {
+          "id": "122893",
+          "sku": "",
+          "values": ["1 kg", "Coral"]
+        },
+        {
+          "id": "122904",
+          "sku": "",
+          "values": ["1 kg", "Rosy"]
+        },
+        {
+          "id": "122903",
+          "sku": "",
+          "values": ["1 kg", "Off-White"]
+        },
+        {
+          "id": "122895",
+          "sku": "",
+          "values": ["1 kg", "Creamstone"]
+        },
+        {
+          "id": "122899",
+          "sku": "",
+          "values": ["1 kg", "Mint"]
+        },
+        {
+          "id": "122906",
+          "sku": "",
+          "values": ["1 kg", "Sage"]
+        },
+        {
+          "id": "122885",
+          "sku": "",
+          "values": ["1 kg", "Army Green"]
+        },
+        {
+          "id": "122887",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "122901",
+          "sku": "",
+          "values": ["1 kg", "Mist Grey"]
+        },
+        {
+          "id": "122908",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "122889",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "122897",
+          "sku": "",
+          "values": ["1 kg", "Lime"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1794",
+      "handle": "pla-silk-filament",
+      "title": "PLA Silk 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Silky",
+      "url": "https://azurefilm.com/product/pla-silk-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "196359",
+          "sku": "",
+          "values": ["1 kg", "Cherry Pink"]
+        },
+        {
+          "id": "122943",
+          "sku": "",
+          "values": ["1 kg", "Princes Gleam"]
+        },
+        {
+          "id": "122945",
+          "sku": "",
+          "values": ["1 kg", "Rose"]
+        },
+        {
+          "id": "122935",
+          "sku": "",
+          "values": ["1 kg", "Love Fire"]
+        },
+        {
+          "id": "122914",
+          "sku": "",
+          "values": ["1 kg", "Silk Bordeaux"]
+        },
+        {
+          "id": "122918",
+          "sku": "",
+          "values": ["1 kg", "Dark Copper"]
+        },
+        {
+          "id": "122922",
+          "sku": "",
+          "values": ["1 kg", "Flame Orange"]
+        },
+        {
+          "id": "122916",
+          "sku": "",
+          "values": ["1 kg", "Bronze"]
+        },
+        {
+          "id": "122920",
+          "sku": "",
+          "values": ["1 kg", "Desert Blush"]
+        },
+        {
+          "id": "122924",
+          "sku": "",
+          "values": ["1 kg", "Gold 18K"]
+        },
+        {
+          "id": "122959",
+          "sku": "",
+          "values": ["1 kg", "Silk Yellow"]
+        },
+        {
+          "id": "122929",
+          "sku": "",
+          "values": ["1 kg", "Jungle Gold"]
+        },
+        {
+          "id": "122939",
+          "sku": "",
+          "values": ["1 kg", "Olive Gold"]
+        },
+        {
+          "id": "122933",
+          "sku": "",
+          "values": ["1 kg", "Silk Lime"]
+        },
+        {
+          "id": "122941",
+          "sku": "",
+          "values": ["1 kg", "Silk Pistachio Green"]
+        },
+        {
+          "id": "122910",
+          "sku": "",
+          "values": ["1 kg", "Aquamarine"]
+        },
+        {
+          "id": "122955",
+          "sku": "",
+          "values": ["1 kg", "Silk Turquoise Blue"]
+        },
+        {
+          "id": "122927",
+          "sku": "",
+          "values": ["1 kg", "Hawaiian Blue"]
+        },
+        {
+          "id": "122953",
+          "sku": "",
+          "values": ["1 kg", "Tropical Teal"]
+        },
+        {
+          "id": "122951",
+          "sku": "",
+          "values": ["1 kg", "Sky Blue"]
+        },
+        {
+          "id": "122937",
+          "sku": "",
+          "values": ["1 kg", "Ocean Blue"]
+        },
+        {
+          "id": "122947",
+          "sku": "",
+          "values": ["1 kg", "Royal Sapphire"]
+        },
+        {
+          "id": "122931",
+          "sku": "",
+          "values": ["1 kg", "Silk Lila"]
+        },
+        {
+          "id": "122957",
+          "sku": "",
+          "values": ["1 kg", "Silk White"]
+        },
+        {
+          "id": "122949",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "122925",
+          "sku": "",
+          "values": ["1 kg", "Graphite Grey"]
+        },
+        {
+          "id": "122912",
+          "sku": "",
+          "values": ["1 kg", "Silk Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1821",
+      "handle": "pla-silk-rainbow-filament",
+      "title": "PLA Silk Rainbow 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, Multicolor & Rainbow Filament, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Silky",
+      "url": "https://azurefilm.com/product/pla-silk-rainbow-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "122976",
+          "sku": "",
+          "values": ["1 kg", "Wild Ember"]
+        },
+        {
+          "id": "122961",
+          "sku": "",
+          "values": ["1 kg", "Amber"]
+        },
+        {
+          "id": "122963",
+          "sku": "",
+          "values": ["1 kg", "Aurora"]
+        },
+        {
+          "id": "122965",
+          "sku": "",
+          "values": ["1 kg", "Candy"]
+        },
+        {
+          "id": "122967",
+          "sku": "",
+          "values": ["1 kg", "Harmony"]
+        },
+        {
+          "id": "122969",
+          "sku": "",
+          "values": ["1 kg", "Lavender"]
+        },
+        {
+          "id": "122971",
+          "sku": "",
+          "values": ["1 kg", "Lemon Mist"]
+        },
+        {
+          "id": "122972",
+          "sku": "",
+          "values": ["1 kg", "Sunset Splash"]
+        },
+        {
+          "id": "122974",
+          "sku": "",
+          "values": ["1 kg", "Tropicana"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1831",
+      "handle": "pla-silk-dual-color-filament",
+      "title": "PLA Silk Dual Color 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, Multicolor & Rainbow Filament, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Silky",
+      "url": "https://azurefilm.com/product/pla-silk-dual-color-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "122991",
+          "sku": "",
+          "values": ["1 kg", "Yin Yang"]
+        },
+        {
+          "id": "122986",
+          "sku": "",
+          "values": ["1 kg", "Obsidian Moss"]
+        },
+        {
+          "id": "122984",
+          "sku": "",
+          "values": ["1 kg", "Midnight Chrome"]
+        },
+        {
+          "id": "122982",
+          "sku": "",
+          "values": ["1 kg", "Golden Shadow"]
+        },
+        {
+          "id": "122988",
+          "sku": "",
+          "values": ["1 kg", "Rose Fortune"]
+        },
+        {
+          "id": "122990",
+          "sku": "",
+          "values": ["1 kg", "Velvet Bloom"]
+        },
+        {
+          "id": "122980",
+          "sku": "",
+          "values": ["1 kg", "Emerald Surf"]
+        },
+        {
+          "id": "122978",
+          "sku": "",
+          "values": ["1 kg", "Crimson Steel"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1840",
+      "handle": "pla-silk-tri-color-filament",
+      "title": "PLA Silk Tri Color  1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, Multicolor & Rainbow Filament, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Silky",
+      "url": "https://azurefilm.com/product/pla-silk-tri-color-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123000",
+          "sku": "",
+          "values": ["1 kg", "Sunset Blaze"]
+        },
+        {
+          "id": "122993",
+          "sku": "",
+          "values": ["1 kg", "Mermaid Dream"]
+        },
+        {
+          "id": "122995",
+          "sku": "",
+          "values": ["1 kg", "Peacock Bloom"]
+        },
+        {
+          "id": "122996",
+          "sku": "",
+          "values": ["1 kg", "Royal Fizz"]
+        },
+        {
+          "id": "122998",
+          "sku": "",
+          "values": ["1 kg", "Sunrise Pop"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1846",
+      "handle": "pla-strongman-filament",
+      "title": "PLA Strongman 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Filaments on spool, Fixtures, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, RC",
+      "url": "https://azurefilm.com/product/pla-strongman-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123015",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "123018",
+          "sku": "",
+          "values": ["1 kg", "Yellow"]
+        },
+        {
+          "id": "123007",
+          "sku": "",
+          "values": ["1 kg", "Green"]
+        },
+        {
+          "id": "123005",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "123013",
+          "sku": "",
+          "values": ["1 kg", "Purple"]
+        },
+        {
+          "id": "123011",
+          "sku": "",
+          "values": ["1 kg", "Nature"]
+        },
+        {
+          "id": "123016",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123009",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "123002",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "123004",
+          "sku": "",
+          "values": ["2.1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1857",
+      "handle": "glitter-pla-filament",
+      "title": "PLA Glitter 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Glitter Filament, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing",
+      "url": "https://azurefilm.com/product/glitter-pla-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123028",
+          "sku": "",
+          "values": ["1 kg", "Glitter Red"]
+        },
+        {
+          "id": "123024",
+          "sku": "",
+          "values": ["1 kg", "Glitter Green"]
+        },
+        {
+          "id": "123022",
+          "sku": "",
+          "values": ["1 kg", "Glitter Blue"]
+        },
+        {
+          "id": "123029",
+          "sku": "",
+          "values": ["1 kg", "Glitter White"]
+        },
+        {
+          "id": "123026",
+          "sku": "",
+          "values": ["1 kg", "Glitter Nature"]
+        },
+        {
+          "id": "123020",
+          "sku": "",
+          "values": ["1 kg", "Glitter Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1864",
+      "handle": "pearl-pla-filament",
+      "title": "PLA Pearl 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Glitter Filament, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping",
+      "url": "https://azurefilm.com/product/pearl-pla-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123038",
+          "sku": "",
+          "values": ["1 kg", "Pearl Red"]
+        },
+        {
+          "id": "123032",
+          "sku": "",
+          "values": ["1 kg", "Pearl Green"]
+        },
+        {
+          "id": "123031",
+          "sku": "",
+          "values": ["1 kg", "Pearl Blue"]
+        },
+        {
+          "id": "123034",
+          "sku": "",
+          "values": ["1 kg", "Pearl Night Blue"]
+        },
+        {
+          "id": "123036",
+          "sku": "",
+          "values": ["1 kg", "Pearl Purple"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1870",
+      "handle": "pla-lumos-filament",
+      "title": "PLA Lumos 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Glow in the dark, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping",
+      "url": "https://azurefilm.com/product/pla-lumos-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123043",
+          "sku": "",
+          "values": ["1 kg", "UV Light Yellow"]
+        },
+        {
+          "id": "123040",
+          "sku": "",
+          "values": ["1 kg", "Glow in the dark White"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1874",
+      "handle": "pla-neon-filament",
+      "title": "PLA Neon 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, Neon, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping",
+      "url": "https://azurefilm.com/product/pla-neon-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123049",
+          "sku": "",
+          "values": ["1 kg", "Pink"]
+        },
+        {
+          "id": "123050",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "123047",
+          "sku": "",
+          "values": ["1 kg", "Orange"]
+        },
+        {
+          "id": "123052",
+          "sku": "",
+          "values": ["1 kg", "Yellow"]
+        },
+        {
+          "id": "123045",
+          "sku": "",
+          "values": ["1 kg", "Lime"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1880",
+      "handle": "pla-pastel-filament",
+      "title": "PLA Pastel 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, Pastel, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing",
+      "url": "https://azurefilm.com/product/pla-pastel-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123059",
+          "sku": "",
+          "values": ["1 kg", "Mint Green"]
+        },
+        {
+          "id": "123054",
+          "sku": "",
+          "values": ["1 kg", "Baby Blue"]
+        },
+        {
+          "id": "123056",
+          "sku": "",
+          "values": ["1 kg", "Banana Yellow"]
+        },
+        {
+          "id": "123058",
+          "sku": "",
+          "values": ["1 kg", "Ice Cream Pink"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1885",
+      "handle": "pla-skin-filament",
+      "title": "PLA Skin 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, Skin",
+      "url": "https://azurefilm.com/product/pla-skin-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123065",
+          "sku": "",
+          "values": ["1 kg", "Latte"]
+        },
+        {
+          "id": "123061",
+          "sku": "",
+          "values": ["1 kg", "Cappuccino"]
+        },
+        {
+          "id": "123063",
+          "sku": "",
+          "values": ["1 kg", "Espresso"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1889",
+      "handle": "transparent-pla-filament",
+      "title": "PLA Transparent 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, Transparent",
+      "url": "https://azurefilm.com/product/transparent-pla-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123070",
+          "sku": "",
+          "values": ["1 kg", "Transparent"]
+        },
+        {
+          "id": "123071",
+          "sku": "",
+          "values": ["1 kg", "Transparent Yellow"]
+        },
+        {
+          "id": "123066",
+          "sku": "",
+          "values": ["1 kg", "Transparent Blue"]
+        },
+        {
+          "id": "123068",
+          "sku": "",
+          "values": ["1 kg", "Transparent Red"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1894",
+      "handle": "pla-cf-filament",
+      "title": "PLA CF 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, CARBON FIBER FILAMENTS: Choose your carbon fiber 3D printer filament for technical and industrial projects, Filaments on spool, Fixtures, Matte, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, RC",
+      "url": "https://azurefilm.com/product/pla-cf-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123075",
+          "sku": "",
+          "values": ["1 kg", "Damson Bordeaux"]
+        },
+        {
+          "id": "123077",
+          "sku": "",
+          "values": ["1 kg", "Forest Green"]
+        },
+        {
+          "id": "123073",
+          "sku": "",
+          "values": ["1 kg", "Abyss Blue"]
+        },
+        {
+          "id": "123079",
+          "sku": "",
+          "values": ["1 kg", "Onyx Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1915",
+      "handle": "petg-hyper-speed-filament",
+      "title": "PETG Hyper Speed 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Filaments on spool, Fixtures, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC",
+      "url": "https://azurefilm.com/product/petg-hyper-speed-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123119",
+          "sku": "",
+          "values": ["1 kg", "Fuchsia Pink"]
+        },
+        {
+          "id": "123140",
+          "sku": "",
+          "values": ["1 kg", "Raspberry Red"]
+        },
+        {
+          "id": "201764",
+          "sku": "",
+          "values": ["1 kg", "Metallic Red"]
+        },
+        {
+          "id": "123136",
+          "sku": "",
+          "values": ["1 kg", "Lipstick Red"]
+        },
+        {
+          "id": "123144",
+          "sku": "",
+          "values": ["1 kg", "Tiger Orange"]
+        },
+        {
+          "id": "123138",
+          "sku": "",
+          "values": ["1 kg", "Orange"]
+        },
+        {
+          "id": "123155",
+          "sku": "",
+          "values": ["1 kg", "Yellow"]
+        },
+        {
+          "id": "123130",
+          "sku": "",
+          "values": ["1 kg", "Light Green"]
+        },
+        {
+          "id": "123121",
+          "sku": "",
+          "values": ["1 kg", "Grass Green"]
+        },
+        {
+          "id": "123109",
+          "sku": "",
+          "values": ["1 kg", "Army Green"]
+        },
+        {
+          "id": "201766",
+          "sku": "",
+          "values": ["1 kg", "Pine Green"]
+        },
+        {
+          "id": "123146",
+          "sku": "",
+          "values": ["1 kg", "Turquoise Blue"]
+        },
+        {
+          "id": "201768",
+          "sku": "",
+          "values": ["1 kg", "Powder Blue"]
+        },
+        {
+          "id": "201769",
+          "sku": "",
+          "values": ["1 kg", "Royal Blue"]
+        },
+        {
+          "id": "201772",
+          "sku": "",
+          "values": ["1 kg", "Purple"]
+        },
+        {
+          "id": "123117",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "123134",
+          "sku": "",
+          "values": ["1 kg", "Lila"]
+        },
+        {
+          "id": "201845",
+          "sku": "",
+          "values": ["1 kg", "Soft Beige"]
+        },
+        {
+          "id": "123148",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123157",
+          "sku": "",
+          "values": ["1 kg", "Moon Light"]
+        },
+        {
+          "id": "201848",
+          "sku": "",
+          "values": ["1 kg", "Medium Grey"]
+        },
+        {
+          "id": "123150",
+          "sku": "",
+          "values": ["2.1 kg", "White"]
+        },
+        {
+          "id": "123153",
+          "sku": "",
+          "values": ["5 kg", "White"]
+        },
+        {
+          "id": "123151",
+          "sku": "",
+          "values": ["10 kg", "White"]
+        },
+        {
+          "id": "123132",
+          "sku": "",
+          "values": ["1 kg", "Light Grey"]
+        },
+        {
+          "id": "123142",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "123123",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "123125",
+          "sku": "",
+          "values": ["2.1 kg", "Grey"]
+        },
+        {
+          "id": "123128",
+          "sku": "",
+          "values": ["5 kg", "Grey"]
+        },
+        {
+          "id": "123126",
+          "sku": "",
+          "values": ["10 kg", "Grey"]
+        },
+        {
+          "id": "123111",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "123112",
+          "sku": "",
+          "values": ["2.1 kg", "Black"]
+        },
+        {
+          "id": "123115",
+          "sku": "",
+          "values": ["5 kg", "Black"]
+        },
+        {
+          "id": "123113",
+          "sku": "",
+          "values": ["10 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1943",
+      "handle": "petg-cf-filament",
+      "title": "PETG CF 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, CARBON FIBER FILAMENTS: Choose your carbon fiber 3D printer filament for technical and industrial projects, Filaments on spool, Fixtures, Heat-resistant Parts, Matte, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, RC",
+      "url": "https://azurefilm.com/product/petg-cf-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123159",
+          "sku": "",
+          "values": ["1 kg", "Olive Green"]
+        },
+        {
+          "id": "123160",
+          "sku": "",
+          "values": ["1 kg", "Onyx Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1946",
+      "handle": "transparent-petg-hyper-speed-filament",
+      "title": "PETG Hyper Speed Transparent 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Fixtures, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, Transparent",
+      "url": "https://azurefilm.com/product/transparent-petg-hyper-speed-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123170",
+          "sku": "",
+          "values": ["1 kg", "Transparent Red"]
+        },
+        {
+          "id": "123178",
+          "sku": "",
+          "values": ["1 kg", "Transparent Yellow"]
+        },
+        {
+          "id": "123166",
+          "sku": "",
+          "values": ["1 kg", "Transparent Green"]
+        },
+        {
+          "id": "123162",
+          "sku": "",
+          "values": ["1 kg", "Transparent Blue"]
+        },
+        {
+          "id": "123164",
+          "sku": "",
+          "values": ["1 kg", "Transparent Dark Blue"]
+        },
+        {
+          "id": "123168",
+          "sku": "",
+          "values": ["1 kg", "Transparent Purple"]
+        },
+        {
+          "id": "123172",
+          "sku": "",
+          "values": ["1 kg", "Transparent"]
+        },
+        {
+          "id": "123173",
+          "sku": "",
+          "values": ["2.1 kg", "Transparent"]
+        },
+        {
+          "id": "123176",
+          "sku": "",
+          "values": ["5 kg", "Transparent"]
+        },
+        {
+          "id": "123174",
+          "sku": "",
+          "values": ["10 kg", "Transparent"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1957",
+      "handle": "petg-pastel-hyper-speed-filament",
+      "title": "PETG Hyper Speed Pastel 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Fixtures, Outdoor, Pastel, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC",
+      "url": "https://azurefilm.com/product/petg-pastel-hyper-speed-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123184",
+          "sku": "",
+          "values": ["1 kg", "Ice Cream Pink"]
+        },
+        {
+          "id": "201063",
+          "sku": "",
+          "values": ["1 kg", "Pastel Peach"]
+        },
+        {
+          "id": "123182",
+          "sku": "",
+          "values": ["1 kg", "Banana Yellow"]
+        },
+        {
+          "id": "123186",
+          "sku": "",
+          "values": ["1 kg", "Mint Green"]
+        },
+        {
+          "id": "123180",
+          "sku": "",
+          "values": ["1 kg", "Baby Blue"]
+        },
+        {
+          "id": "201064",
+          "sku": "",
+          "values": ["1 kg", "Pastel Lavender"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1962",
+      "handle": "petg-skin-hyper-speed-filament",
+      "title": "PETG Hyper Speed Skin 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Fixtures, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, Skin",
+      "url": "https://azurefilm.com/product/petg-skin-hyper-speed-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123191",
+          "sku": "",
+          "values": ["1 kg", "Latte"]
+        },
+        {
+          "id": "123187",
+          "sku": "",
+          "values": ["1 kg", "Cappuccino"]
+        },
+        {
+          "id": "123193",
+          "sku": "",
+          "values": ["1 kg", "Macchiato"]
+        },
+        {
+          "id": "123189",
+          "sku": "",
+          "values": ["1 kg", "Espresso"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1967",
+      "handle": "pctg-original-filament",
+      "title": "PCTG Original 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, Outdoor, PCTG FILAMENTS: Choose your PCTG 3D printer filament for strong and durable technical projects, Prototyping",
+      "url": "https://azurefilm.com/product/pctg-original-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123198",
+          "sku": "",
+          "values": ["1 kg", "Transparent"]
+        },
+        {
+          "id": "123200",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123202",
+          "sku": "",
+          "values": ["2.1 kg", "White"]
+        },
+        {
+          "id": "123197",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "123194",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "123196",
+          "sku": "",
+          "values": ["2.1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1974",
+      "handle": "asa-original-filament",
+      "title": "ASA Original 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, ASA FILAMENTS: Choose your ASA 3D printer filament for UV, water, and chemical-resistant projects, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, Outdoor, RC",
+      "url": "https://azurefilm.com/product/asa-original-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "197740",
+          "sku": "",
+          "values": ["1 kg", "Gold"]
+        },
+        {
+          "id": "123235",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "123233",
+          "sku": "",
+          "values": ["1 kg", "Orange"]
+        },
+        {
+          "id": "123245",
+          "sku": "",
+          "values": ["1 kg", "Yellow"]
+        },
+        {
+          "id": "123226",
+          "sku": "",
+          "values": ["1 kg", "Light Green"]
+        },
+        {
+          "id": "123218",
+          "sku": "",
+          "values": ["1 kg", "Green"]
+        },
+        {
+          "id": "123210",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "123212",
+          "sku": "",
+          "values": ["1 kg", "Dark Blue"]
+        },
+        {
+          "id": "123230",
+          "sku": "",
+          "values": ["1 kg", "Natural"]
+        },
+        {
+          "id": "123232",
+          "sku": "",
+          "values": ["5 kg", "Natural"]
+        },
+        {
+          "id": "123239",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123243",
+          "sku": "",
+          "values": ["5 kg", "White"]
+        },
+        {
+          "id": "123241",
+          "sku": "",
+          "values": ["10 kg", "White"]
+        },
+        {
+          "id": "123237",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "123228",
+          "sku": "",
+          "values": ["1 kg", "Light Grey"]
+        },
+        {
+          "id": "123220",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "123224",
+          "sku": "",
+          "values": ["5 kg", "Grey"]
+        },
+        {
+          "id": "123222",
+          "sku": "",
+          "values": ["10 kg", "Grey"]
+        },
+        {
+          "id": "123214",
+          "sku": "",
+          "values": ["1 kg", "Dark Grey"]
+        },
+        {
+          "id": "123203",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "123205",
+          "sku": "",
+          "values": ["2.1 kg", "Black"]
+        },
+        {
+          "id": "123208",
+          "sku": "",
+          "values": ["5 kg", "Black"]
+        },
+        {
+          "id": "123206",
+          "sku": "",
+          "values": ["10 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1998",
+      "handle": "asa-prime-filament",
+      "title": "ASA Prime 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, ASA FILAMENTS: Choose your ASA 3D printer filament for UV, water, and chemical-resistant projects, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, Outdoor, RC",
+      "url": "https://azurefilm.com/product/asa-prime-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123252",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "123249",
+          "sku": "",
+          "values": ["1 kg", "Dark Blue"]
+        },
+        {
+          "id": "123251",
+          "sku": "",
+          "values": ["1 kg", "Nature"]
+        },
+        {
+          "id": "123256",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123254",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "123246",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "123248",
+          "sku": "",
+          "values": ["2.1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2006",
+      "handle": "abs-prime-filament",
+      "title": "ABS Prime 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, ABS FILAMENTS: Choose your ABS 3D printer filament for home or industrial 3D printing, Advanced, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, Prototyping, RC",
+      "url": "https://azurefilm.com/product/abs-prime-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123262",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "123260",
+          "sku": "",
+          "values": ["1 kg", "Dark Blue"]
+        },
+        {
+          "id": "123265",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123264",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "123258",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2012",
+      "handle": "abs-plus-filament",
+      "title": "ABS PLUS 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, ABS FILAMENTS: Choose your ABS 3D printer filament for home or industrial 3D printing, Advanced, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, Prototyping, RC",
+      "url": "https://azurefilm.com/product/abs-plus-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123288",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "123286",
+          "sku": "",
+          "values": ["1 kg", "Orange"]
+        },
+        {
+          "id": "123296",
+          "sku": "",
+          "values": ["1 kg", "Yellow"]
+        },
+        {
+          "id": "123277",
+          "sku": "",
+          "values": ["1 kg", "Green"]
+        },
+        {
+          "id": "123273",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "123284",
+          "sku": "",
+          "values": ["1 kg", "Nature"]
+        },
+        {
+          "id": "123290",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123292",
+          "sku": "",
+          "values": ["10 kg", "White"]
+        },
+        {
+          "id": "123278",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "123282",
+          "sku": "",
+          "values": ["5 kg", "Grey"]
+        },
+        {
+          "id": "123280",
+          "sku": "",
+          "values": ["10 kg", "Grey"]
+        },
+        {
+          "id": "123275",
+          "sku": "",
+          "values": ["1 kg", "Glitter Black"]
+        },
+        {
+          "id": "123267",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "123271",
+          "sku": "",
+          "values": ["5 kg", "Black"]
+        },
+        {
+          "id": "123269",
+          "sku": "",
+          "values": ["10 kg", "Black"]
+        },
+        {
+          "id": "123294",
+          "sku": "",
+          "values": ["5 kg", "White"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2029",
+      "handle": "pc-abs-filament",
+      "title": "PC ABS 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, ABS FILAMENTS: Choose your ABS 3D printer filament for home or industrial 3D printing, Advanced, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, RC",
+      "url": "https://azurefilm.com/product/pc-abs-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "122649",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "122648",
+          "sku": "",
+          "values": ["1 kg", "Natur"]
+        },
+        {
+          "id": "122647",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2033",
+      "handle": "tpu-95a-filament",
+      "title": "TPU 95A 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, Basic, Filaments on spool, Flexible Components, RC, TPU FLEXIBLE 3D PRINTER FILAMENTS: Choose your TPU filament for flexible and durable 3D prints",
+      "url": "https://azurefilm.com/product/tpu-95a-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123303",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "123302",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "123305",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123300",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2038",
+      "handle": "refill-pla-original",
+      "title": "Refill PLA Original 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA",
+      "url": "https://azurefilm.com/product/refill-pla-original/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123357",
+          "sku": "",
+          "values": ["1 kg", "Pink"]
+        },
+        {
+          "id": "123329",
+          "sku": "",
+          "values": ["1 kg", "Fuchsia Pink"]
+        },
+        {
+          "id": "123347",
+          "sku": "",
+          "values": ["1 kg", "Magenta"]
+        },
+        {
+          "id": "123363",
+          "sku": "",
+          "values": ["1 kg", "Red Wine"]
+        },
+        {
+          "id": "123361",
+          "sku": "",
+          "values": ["1 kg", "Red"]
+        },
+        {
+          "id": "123355",
+          "sku": "",
+          "values": ["1 kg", "Orange"]
+        },
+        {
+          "id": "123369",
+          "sku": "",
+          "values": ["1 kg", "Sunset Orange"]
+        },
+        {
+          "id": "123333",
+          "sku": "",
+          "values": ["1 kg", "Gold"]
+        },
+        {
+          "id": "123351",
+          "sku": "",
+          "values": ["1 kg", "Mustard Brown"]
+        },
+        {
+          "id": "123372",
+          "sku": "",
+          "values": ["1 kg", "Yellow"]
+        },
+        {
+          "id": "123319",
+          "sku": "",
+          "values": ["1 kg", "Champagne Gold"]
+        },
+        {
+          "id": "123317",
+          "sku": "",
+          "values": ["1 kg", "Champagne"]
+        },
+        {
+          "id": "123309",
+          "sku": "",
+          "values": ["1 kg", "Army Green"]
+        },
+        {
+          "id": "123325",
+          "sku": "",
+          "values": ["1 kg", "Emerald Green"]
+        },
+        {
+          "id": "123339",
+          "sku": "",
+          "values": ["1 kg", "Lagoon"]
+        },
+        {
+          "id": "123335",
+          "sku": "",
+          "values": ["1 kg", "Green"]
+        },
+        {
+          "id": "123341",
+          "sku": "",
+          "values": ["1 kg", "Light Green"]
+        },
+        {
+          "id": "123315",
+          "sku": "",
+          "values": ["1 kg", "Caribbean Green"]
+        },
+        {
+          "id": "123323",
+          "sku": "",
+          "values": ["1 kg", "Cyan"]
+        },
+        {
+          "id": "123313",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "123353",
+          "sku": "",
+          "values": ["1 kg", "Navy Blue"]
+        },
+        {
+          "id": "123359",
+          "sku": "",
+          "values": ["1 kg", "Purple"]
+        },
+        {
+          "id": "123327",
+          "sku": "",
+          "values": ["1 kg", "Foggy White"]
+        },
+        {
+          "id": "123371",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123345",
+          "sku": "",
+          "values": ["1 kg", "Litho White"]
+        },
+        {
+          "id": "123349",
+          "sku": "",
+          "values": ["1 kg", "Marble"]
+        },
+        {
+          "id": "123343",
+          "sku": "",
+          "values": ["1 kg", "Light Grey"]
+        },
+        {
+          "id": "123367",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "123337",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "123365",
+          "sku": "",
+          "values": ["1 kg", "Shark Grey"]
+        },
+        {
+          "id": "123307",
+          "sku": "",
+          "values": ["1 kg", "Anthracite"]
+        },
+        {
+          "id": "123311",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        },
+        {
+          "id": "123331",
+          "sku": "",
+          "values": ["1 kg", "Galaxy Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2073",
+      "handle": "refill-petg-hyper-speed",
+      "title": "Refill PETG Hyper Speed 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Fixtures, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PETG",
+      "url": "https://azurefilm.com/product/refill-petg-hyper-speed/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123379",
+          "sku": "",
+          "values": ["1 kg", "Fuchsia Pink"]
+        },
+        {
+          "id": "123405",
+          "sku": "",
+          "values": ["1 kg", "Raspberry Red"]
+        },
+        {
+          "id": "202085",
+          "sku": "",
+          "values": ["1 kg", "Metallic Red"]
+        },
+        {
+          "id": "123389",
+          "sku": "",
+          "values": ["1 kg", "Lipstick Red"]
+        },
+        {
+          "id": "123417",
+          "sku": "",
+          "values": ["1 kg", "Tiger Orange"]
+        },
+        {
+          "id": "123395",
+          "sku": "",
+          "values": ["1 kg", "Orange"]
+        },
+        {
+          "id": "123437",
+          "sku": "",
+          "values": ["1 kg", "Yellow"]
+        },
+        {
+          "id": "123385",
+          "sku": "",
+          "values": ["1 kg", "Light Green"]
+        },
+        {
+          "id": "123381",
+          "sku": "",
+          "values": ["1 kg", "Grass Green"]
+        },
+        {
+          "id": "123374",
+          "sku": "",
+          "values": ["1 kg", "Army Green"]
+        },
+        {
+          "id": "201686",
+          "sku": "",
+          "values": ["1 kg", "Pine Green"]
+        },
+        {
+          "id": "123433",
+          "sku": "",
+          "values": ["1 kg", "Turquoise Blue"]
+        },
+        {
+          "id": "201687",
+          "sku": "",
+          "values": ["1 kg", "Powder Blue"]
+        },
+        {
+          "id": "201688",
+          "sku": "",
+          "values": ["1 kg", "Royal Blue"]
+        },
+        {
+          "id": "123377",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "201731",
+          "sku": "",
+          "values": ["1 kg", "Purple"]
+        },
+        {
+          "id": "123387",
+          "sku": "",
+          "values": ["1 kg", "Lila"]
+        },
+        {
+          "id": "201746",
+          "sku": "",
+          "values": ["1 kg", "Soft Beige"]
+        },
+        {
+          "id": "123435",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123391",
+          "sku": "",
+          "values": ["1 kg", "Moon Light"]
+        },
+        {
+          "id": "201149",
+          "sku": "",
+          "values": ["1 kg", "Medium Grey"]
+        },
+        {
+          "id": "123383",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "123407",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "123376",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2107",
+      "handle": "refill-pla-matte-hs",
+      "title": "Refill PLA Matte HS 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Home decoration, Matte, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA",
+      "url": "https://azurefilm.com/product/refill-pla-matte-hs/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123445",
+          "sku": "",
+          "values": ["1 kg", "Bordeaux"]
+        },
+        {
+          "id": "123447",
+          "sku": "",
+          "values": ["1 kg", "Coral"]
+        },
+        {
+          "id": "123458",
+          "sku": "",
+          "values": ["1 kg", "Rosy"]
+        },
+        {
+          "id": "123457",
+          "sku": "",
+          "values": ["1 kg", "Off-White"]
+        },
+        {
+          "id": "123449",
+          "sku": "",
+          "values": ["1 kg", "Creamstone"]
+        },
+        {
+          "id": "123451",
+          "sku": "",
+          "values": ["1 kg", "Lime"]
+        },
+        {
+          "id": "123460",
+          "sku": "",
+          "values": ["1 kg", "Sage"]
+        },
+        {
+          "id": "123439",
+          "sku": "",
+          "values": ["1 kg", "Army Green"]
+        },
+        {
+          "id": "123453",
+          "sku": "",
+          "values": ["1 kg", "Mint"]
+        },
+        {
+          "id": "123443",
+          "sku": "",
+          "values": ["1 kg", "Blue"]
+        },
+        {
+          "id": "123462",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123455",
+          "sku": "",
+          "values": ["1 kg", "Mist Grey"]
+        },
+        {
+          "id": "123441",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2121",
+      "handle": "refill-pla-silk",
+      "title": "Refill PLA Silk 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Silky",
+      "url": "https://azurefilm.com/product/refill-pla-silk/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123466",
+          "sku": "",
+          "values": ["1 kg", "Silk Bordeaux"]
+        },
+        {
+          "id": "123470",
+          "sku": "",
+          "values": ["1 kg", "Silk Brown"]
+        },
+        {
+          "id": "123489",
+          "sku": "",
+          "values": ["1 kg", "Love Fire"]
+        },
+        {
+          "id": "123472",
+          "sku": "",
+          "values": ["1 kg", "Cherry Pink"]
+        },
+        {
+          "id": "196780",
+          "sku": "",
+          "values": ["1 kg", "Cherry Gloss"]
+        },
+        {
+          "id": "123501",
+          "sku": "",
+          "values": ["1 kg", "Rose"]
+        },
+        {
+          "id": "123478",
+          "sku": "",
+          "values": ["1 kg", "Desert Blush"]
+        },
+        {
+          "id": "123499",
+          "sku": "",
+          "values": ["1 kg", "Princess Gleam"]
+        },
+        {
+          "id": "123480",
+          "sku": "",
+          "values": ["1 kg", "Flame Orange"]
+        },
+        {
+          "id": "123474",
+          "sku": "",
+          "values": ["1 kg", "Dark Copper"]
+        },
+        {
+          "id": "123468",
+          "sku": "",
+          "values": ["1 kg", "Bronze"]
+        },
+        {
+          "id": "123482",
+          "sku": "",
+          "values": ["1 kg", "Gold 18K"]
+        },
+        {
+          "id": "123483",
+          "sku": "",
+          "values": ["1 kg", "Gold 24K"]
+        },
+        {
+          "id": "123515",
+          "sku": "",
+          "values": ["1 kg", "Silk Yellow"]
+        },
+        {
+          "id": "123493",
+          "sku": "",
+          "values": ["1 kg", "Olive Gold"]
+        },
+        {
+          "id": "123497",
+          "sku": "",
+          "values": ["1 kg", "Silk Pistachio Green"]
+        },
+        {
+          "id": "123495",
+          "sku": "",
+          "values": ["1 kg", "Silk Olive Green"]
+        },
+        {
+          "id": "123476",
+          "sku": "",
+          "values": ["1 kg", "Dark Green"]
+        },
+        {
+          "id": "123509",
+          "sku": "",
+          "values": ["1 kg", "Tropical Teal"]
+        },
+        {
+          "id": "123511",
+          "sku": "",
+          "values": ["1 kg", "Silk Turquoise Blue"]
+        },
+        {
+          "id": "123507",
+          "sku": "",
+          "values": ["1 kg", "Sky Blue"]
+        },
+        {
+          "id": "123491",
+          "sku": "",
+          "values": ["1 kg", "Ocean Blue"]
+        },
+        {
+          "id": "123503",
+          "sku": "",
+          "values": ["1 kg", "Royal Sapphire"]
+        },
+        {
+          "id": "123487",
+          "sku": "",
+          "values": ["1 kg", "Silk Lila"]
+        },
+        {
+          "id": "123513",
+          "sku": "",
+          "values": ["1 kg", "Silk White"]
+        },
+        {
+          "id": "123505",
+          "sku": "",
+          "values": ["1 kg", "Silver"]
+        },
+        {
+          "id": "123485",
+          "sku": "",
+          "values": ["1 kg", "Graphite Grey"]
+        },
+        {
+          "id": "123464",
+          "sku": "",
+          "values": ["1 kg", "Silk Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2149",
+      "handle": "refill-pla-silk-rainbow",
+      "title": "Refill PLA Silk Rainbow 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Home decoration, Multicolor & Rainbow Filament, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Silky",
+      "url": "https://azurefilm.com/product/refill-pla-silk-rainbow/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123520",
+          "sku": "",
+          "values": ["1 kg", "Tropicana"]
+        },
+        {
+          "id": "123517",
+          "sku": "",
+          "values": ["1 kg", "Amber"]
+        },
+        {
+          "id": "123519",
+          "sku": "",
+          "values": ["1 kg", "Candy"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2153",
+      "handle": "refill-pctg-original",
+      "title": "Refill PCTG Original 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, Basic, Fixtures, Heat-resistant Parts, Outdoor, PCTG FILAMENTS: Choose your PCTG 3D printer filament for strong and durable technical projects, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PCTG",
+      "url": "https://azurefilm.com/product/refill-pctg-original/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123525",
+          "sku": "",
+          "values": ["1 kg", "Transparent"]
+        },
+        {
+          "id": "123527",
+          "sku": "",
+          "values": ["1 kg", "White"]
+        },
+        {
+          "id": "123524",
+          "sku": "",
+          "values": ["1 kg", "Grey"]
+        },
+        {
+          "id": "123522",
+          "sku": "",
+          "values": ["1 kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2158",
+      "handle": "refill-wood-pla-lumberlay",
+      "title": "Refill PLA Wood LumberLay 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Wood",
+      "url": "https://azurefilm.com/product/refill-wood-pla-lumberlay/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123540",
+          "sku": "",
+          "values": ["0.75 kg", "White Wood"]
+        },
+        {
+          "id": "123539",
+          "sku": "",
+          "values": ["0.75 kg", "Pine"]
+        },
+        {
+          "id": "123529",
+          "sku": "",
+          "values": ["0.75 kg", "Bamboo"]
+        },
+        {
+          "id": "123533",
+          "sku": "",
+          "values": ["0.75 kg", "Cork"]
+        },
+        {
+          "id": "123535",
+          "sku": "",
+          "values": ["0.75 kg", "Green Poplar"]
+        },
+        {
+          "id": "123537",
+          "sku": "",
+          "values": ["0.75 kg", "Grey Oak"]
+        },
+        {
+          "id": "123531",
+          "sku": "",
+          "values": ["0.75 kg", "Black Ebony"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2166",
+      "handle": "refill-pla-pastel",
+      "title": "Refill PLA Pastel 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Home decoration, Pastel, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA",
+      "url": "https://azurefilm.com/product/refill-pla-pastel/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123544",
+          "sku": "",
+          "values": ["1 kg", "Ice Cream Pink"]
+        },
+        {
+          "id": "123542",
+          "sku": "",
+          "values": ["1 kg", "Banana Yellow"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2169",
+      "handle": "refill-pla-skin",
+      "title": "Refill PLA Skin 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Skin",
+      "url": "https://azurefilm.com/product/refill-pla-skin/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "123547",
+          "sku": "",
+          "values": ["1 kg", "Latte"]
+        },
+        {
+          "id": "123545",
+          "sku": "",
+          "values": ["1 kg", "Cappuccino"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2185",
+      "handle": "petg-neon-hyper-speed-filament",
+      "title": "PETG Hyper Speed Neon 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Fixtures, Neon, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC",
+      "url": "https://azurefilm.com/product/petg-neon-hyper-speed-filament/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "201662",
+          "sku": "",
+          "values": ["1 kg", "Neon Lime"]
+        },
+        {
+          "id": "201663",
+          "sku": "",
+          "values": ["1 kg", "Neon Yellow"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2186",
+      "handle": "refill-pla-lumos",
+      "title": "Refill PLA Lumos 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Glow in the dark, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA",
+      "url": "https://azurefilm.com/product/refill-pla-lumos/",
+      "options": [],
+      "variants": [
+        {
+          "id": "2186",
+          "sku": "FPR171-10494",
+          "values": []
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2187",
+      "handle": "refill-transparent-pla",
+      "title": "Refill PLA Transparent 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Transparent",
+      "url": "https://azurefilm.com/product/refill-transparent-pla/",
+      "options": [],
+      "variants": [
+        {
+          "id": "2187",
+          "sku": "FPR171-0000",
+          "values": []
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "124903",
+      "handle": "bambu-lab-ams-2-pro",
+      "title": "AMS 2 Pro",
+      "type": "3D Printers, Accessories, Bambu Lab, Beginner, Filament Dryers, Print Essentials",
+      "url": "https://azurefilm.com/product/bambu-lab-ams-2-pro/",
+      "options": [],
+      "variants": [
+        {
+          "id": "124903",
+          "sku": "BULAMS2PRO",
+          "values": []
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "124904",
+      "handle": "bambu-lab-ams-ht",
+      "title": "AMS HT",
+      "type": "3D Printers, Accessories, Bambu Lab, Beginner, Filament Dryers, Print Essentials",
+      "url": "https://azurefilm.com/product/bambu-lab-ams-ht/",
+      "options": [],
+      "variants": [
+        {
+          "id": "124904",
+          "sku": "AMSHT",
+          "values": []
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "125897",
+      "handle": "3d-printer-filament-detection-sensor",
+      "title": "Filament detection sensor",
+      "type": "Electronics, Other Spare Parts, Sale, Spare Parts, Spare Parts Sale",
+      "url": "https://azurefilm.com/product/3d-printer-filament-detection-sensor/",
+      "options": [],
+      "variants": [
+        {
+          "id": "125897",
+          "sku": "3A185",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "125913",
+      "handle": "filament-extruder",
+      "title": "Filament Extruder",
+      "type": "Extruder, Extruder Upgrades, Extruders, Sale, Spare Parts, Spare Parts Sale",
+      "url": "https://azurefilm.com/product/filament-extruder/",
+      "options": [],
+      "variants": [
+        {
+          "id": "125913",
+          "sku": "3A420",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "126122",
+      "handle": "filament-sensor-for-cr-10-smart-pro",
+      "title": "Filament Sensor for CR-10 Smart Pro",
+      "type": "Electronics, Other Spare Parts, Sale, Spare Parts, Spare Parts Sale",
+      "url": "https://azurefilm.com/product/filament-sensor-for-cr-10-smart-pro/",
+      "options": [],
+      "variants": [
+        {
+          "id": "126122",
+          "sku": "2102010237",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "126186",
+      "handle": "anycubic-kobra-3-filament-sensor",
+      "title": "Anycubic filament sensor for Kobra 3",
+      "type": "Electronics, Other Spare Parts, Spare Parts",
+      "url": "https://azurefilm.com/product/anycubic-kobra-3-filament-sensor/",
+      "options": [],
+      "variants": [
+        {
+          "id": "126186",
+          "sku": "ANYS-S010252",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "126529",
+      "handle": "creality-space-pi-filament-dryer",
+      "title": "Creality Space Pi Filament Dryer",
+      "type": "Accessories, Filament Dryers, Print Essentials",
+      "url": "https://azurefilm.com/product/creality-space-pi-filament-dryer/",
+      "options": [],
+      "variants": [
+        {
+          "id": "126529",
+          "sku": "SPACEPI",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "127023",
+      "handle": "refill-transparent-petg-hyper-speed",
+      "title": "Refill PETG Hyper Speed Transparent 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Fixtures, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PETG, Transparent",
+      "url": "https://azurefilm.com/product/refill-transparent-petg-hyper-speed/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "127052",
+          "sku": "",
+          "values": ["1 kg", "Transparent Red"]
+        },
+        {
+          "id": "127053",
+          "sku": "",
+          "values": ["1 kg", "Transparent Yellow"]
+        },
+        {
+          "id": "127050",
+          "sku": "",
+          "values": ["1 kg", "Transparent Green"]
+        },
+        {
+          "id": "127048",
+          "sku": "",
+          "values": ["1 kg", "Transparent Blue"]
+        },
+        {
+          "id": "127049",
+          "sku": "",
+          "values": ["1 kg", "Transparent Dark Blue"]
+        },
+        {
+          "id": "127051",
+          "sku": "",
+          "values": ["1 kg", "Transparent Purple"]
+        },
+        {
+          "id": "127047",
+          "sku": "",
+          "values": ["1 kg", "Transparent"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "127057",
+      "handle": "refill-petg-neon-hyper-speed",
+      "title": "Refill PETG Hyper Speed Neon 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Fixtures, Neon, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PETG",
+      "url": "https://azurefilm.com/product/refill-petg-neon-hyper-speed/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "201636",
+          "sku": "",
+          "values": ["1 kg", "Neon Lime"]
+        },
+        {
+          "id": "201637",
+          "sku": "",
+          "values": ["1 kg", "Neon Yellow"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "127084",
+      "handle": "refill-petg-pastel-hyper-speed",
+      "title": "Refill PETG Hyper Speed Pastel 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Fixtures, Outdoor, Pastel, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PETG",
+      "url": "https://azurefilm.com/product/refill-petg-pastel-hyper-speed/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "127098",
+          "sku": "",
+          "values": ["1 kg", "Pastel Ice Cream Pink"]
+        },
+        {
+          "id": "201098",
+          "sku": "",
+          "values": ["1 kg", "Pastel Peach"]
+        },
+        {
+          "id": "127097",
+          "sku": "",
+          "values": ["1 kg", "Pastel Banana Yellow"]
+        },
+        {
+          "id": "127099",
+          "sku": "",
+          "values": ["1 kg", "Pastel Mint Green"]
+        },
+        {
+          "id": "127096",
+          "sku": "",
+          "values": ["1 kg", "Pastel Baby Blue"]
+        },
+        {
+          "id": "201099",
+          "sku": "",
+          "values": ["1 kg", "Pastel Lavender"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "127110",
+      "handle": "refill-petg-skin-hyper-speed",
+      "title": "Refill PETG Hyper Speed Skin 1.75mm",
+      "type": "3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Fixtures, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PETG, Skin",
+      "url": "https://azurefilm.com/product/refill-petg-skin-hyper-speed/",
+      "options": ["Filament weight", "Color"],
+      "variants": [
+        {
+          "id": "127126",
+          "sku": "",
+          "values": ["1 kg", "Skin Latte"]
+        },
+        {
+          "id": "127127",
+          "sku": "",
+          "values": ["1 kg", "Skin Macchiato"]
+        },
+        {
+          "id": "127124",
+          "sku": "",
+          "values": ["1 kg", "Skin Cappuccino"]
+        },
+        {
+          "id": "127125",
+          "sku": "",
+          "values": ["1 kg", "Skin Espresso"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "128928",
+      "handle": "unset-pla-original-1-75mm",
+      "title": "Unset PLA Original 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Filaments on spool, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, Unset",
+      "url": "https://azurefilm.com/product/unset-pla-original-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "128928",
+          "sku": "FP171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "128973",
+      "handle": "refill-unset-pla-original-1-75mm",
+      "title": "Refill Unset PLA Original 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Unset",
+      "url": "https://azurefilm.com/product/refill-unset-pla-original-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "128973",
+          "sku": "FPR171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129008",
+      "handle": "unset-pla-matte-hs-1-75mm",
+      "title": "Unset PLA Matte HS 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, Matte, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, Unset",
+      "url": "https://azurefilm.com/product/unset-pla-matte-hs-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129008",
+          "sku": "FM171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129022",
+      "handle": "refill-unset-pla-matte-hs-1-75mm",
+      "title": "Refill Unset PLA Matte HS 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Home decoration, Matte, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Unset",
+      "url": "https://azurefilm.com/product/refill-unset-pla-matte-hs-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129022",
+          "sku": "FMR171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129036",
+      "handle": "unset-pla-silk-1-75mm",
+      "title": "Unset PLA Silk 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Silky, Unset",
+      "url": "https://azurefilm.com/product/unset-pla-silk-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129036",
+          "sku": "FL171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129063",
+      "handle": "refill-unset-pla-silk-1-75mm",
+      "title": "Refill Unset PLA Silk 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Silky, Unset",
+      "url": "https://azurefilm.com/product/refill-unset-pla-silk-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129063",
+          "sku": "FLR171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129091",
+      "handle": "unset-pla-strongman-1-75mm",
+      "title": "Unset PLA Strongman 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Filaments on spool, Fixtures, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Prototyping, RC, Unset",
+      "url": "https://azurefilm.com/product/unset-pla-strongman-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129091",
+          "sku": "FPS171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129102",
+      "handle": "unset-pla-glitter-1-75mm",
+      "title": "Unset PLA Glitter 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Filaments on spool, Glitter Filament, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, Unset",
+      "url": "https://azurefilm.com/product/unset-pla-glitter-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129102",
+          "sku": "FP171-8888G",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129109",
+      "handle": "refill-unset-pla-wood-lumberlay-1-75mm",
+      "title": "Refill Unset PLA Wood LumberLay 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, Home decoration, PLA FILAMENTS: Choose your PLA 3D printer filament for easy, beginner-friendly, and reliable 3D printing, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PLA, Unset, Wood",
+      "url": "https://azurefilm.com/product/refill-unset-pla-wood-lumberlay-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129109",
+          "sku": "FWR171-8888",
+          "values": ["0.75 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129117",
+      "handle": "unset-petg-hyper-speed-1-75mm",
+      "title": "Unset PETG Hyper Speed 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Filaments on spool, Fixtures, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, Unset",
+      "url": "https://azurefilm.com/product/unset-petg-hyper-speed-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129117",
+          "sku": "FG171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129145",
+      "handle": "refill-unset-petg-hyper-speed-1-75mm",
+      "title": "Refill Unset PETG Hyper Speed 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Basic, Beginner, Fixtures, Outdoor, PETG FILAMENTS: Choose your PETG 3D printer filament for durable, resistant, and high-speed prints, Prototyping, RC, REFILL FILAMENTS: Choose your Refill filament without spool for sustainable 3D printing, Refill PETG, Unset",
+      "url": "https://azurefilm.com/product/refill-unset-petg-hyper-speed-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129145",
+          "sku": "FGR171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129164",
+      "handle": "unset-asa-original-1-75mm",
+      "title": "Unset ASA Original 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Advanced, ASA FILAMENTS: Choose your ASA 3D printer filament for UV, water, and chemical-resistant projects, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, Outdoor, RC, Unset",
+      "url": "https://azurefilm.com/product/unset-asa-original-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129164",
+          "sku": "FS171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129188",
+      "handle": "unset-abs-plus-1-75mm",
+      "title": "Unset ABS PLUS 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, ABS FILAMENTS: Choose your ABS 3D printer filament for home or industrial 3D printing, Advanced, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, Prototyping, RC, Unset",
+      "url": "https://azurefilm.com/product/unset-abs-plus-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129188",
+          "sku": "FAP171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129205",
+      "handle": "unset-pc-abs-1-75mm",
+      "title": "Unset PC ABS 1.75mm",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, ABS FILAMENTS: Choose your ABS 3D printer filament for home or industrial 3D printing, Advanced, Basic, Filaments on spool, Fixtures, Heat-resistant Parts, RC, Unset",
+      "url": "https://azurefilm.com/product/unset-pc-abs-1-75mm/",
+      "options": ["Filament weight"],
+      "variants": [
+        {
+          "id": "129205",
+          "sku": "FB171-8888",
+          "values": ["1 kg"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "129328",
+      "handle": "azurefilm-master-spool-11-gratis",
+      "title": "AzureFilm Master Spool: 1+1 GRATIS",
+      "type": "Sale, 3D FILAMENT SALE, 3D PRINTER FILAMENTS: Find the perfect 3D printer filament for all your 3D printing needs, Beginner, Master spools",
+      "url": "https://azurefilm.com/product/azurefilm-master-spool-11-gratis/",
+      "options": [],
+      "variants": [
+        {
+          "id": "129328",
+          "sku": "FMS2-0000",
+          "values": []
+        }
+      ]
+    },
+    {
+      "id": "196548",
+      "handle": "creality-space-pi-filament-dryer-v2-plus",
+      "title": "Creality Space Pi Filament Dryer V2 Plus",
+      "type": "Accessories, Filament Dryers, Print Essentials",
+      "url": "https://azurefilm.com/product/creality-space-pi-filament-dryer-v2-plus/",
+      "options": [],
+      "variants": [
+        {
+          "id": "196548",
+          "sku": "SPACEPI2V2",
+          "values": []
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    }
+  ]
+}

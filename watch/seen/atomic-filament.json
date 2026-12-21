@@ -1,0 +1,3998 @@
+{
+  "brand": "Atomic Filament",
+  "url": "https://atomicfilament.com",
+  "products": [
+    {
+      "id": "416676877",
+      "handle": "1-kg-red-pla-filament",
+      "title": "Perfect Red PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/1-kg-red-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248993439805",
+          "sku": "707568780374",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "416682293",
+      "handle": "black-abs-filament",
+      "title": "Black ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/black-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "1091884133",
+          "sku": "707568780299",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "422765921",
+      "handle": "1-kg-blue-pla-filament",
+      "title": "Royal Blue PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/1-kg-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "1108939865",
+          "sku": "707568780428",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "756524993",
+      "handle": "1-kg-navy-blue-pla-filament",
+      "title": "Navy Blue PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/1-kg-navy-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248993701949",
+          "sku": "707568780671",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "756557825",
+      "handle": "1-kg-neon-orange-uv-reactive-pla-filament",
+      "title": "Neon Orange UV Reactive PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/1-kg-neon-orange-uv-reactive-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "2079226305",
+          "sku": "707568780725",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "884062465",
+      "handle": "1-kg-true-gold-pla-filament",
+      "title": "True Gold v2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/1-kg-true-gold-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "2521233345",
+          "sku": "707568781074",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "885347201",
+      "handle": "1-kg-dark-cherry-red-pla-filament",
+      "title": "Dark Cherry Red PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/1-kg-dark-cherry-red-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "2546214465",
+          "sku": "707568780398",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "886014401",
+      "handle": "natural-pla-filament",
+      "title": "Clear / Natural PLA Filament \"NO YELLOW HUE\" AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/natural-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "2553280513",
+          "sku": "707568780503",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "935522241",
+      "handle": "gray-abs-filament",
+      "title": "Gray ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/gray-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "2819298113",
+          "sku": "707568781357",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "953208449",
+      "handle": "black-pla-filament",
+      "title": "Black PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/black-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "2948449345",
+          "sku": "707568780237",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1132669889",
+      "handle": "bright-white-abs-filament",
+      "title": "Bright White ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/bright-white-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "3471467457",
+          "sku": "707568780916",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1132695745",
+      "handle": "perfect-blue-abs-filament",
+      "title": "Perfect Blue ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/perfect-blue-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "3471514049",
+          "sku": "707568781142",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1166427201",
+      "handle": "neon-green-uv-reactive-pla-filament",
+      "title": "Neon Green UV Reactive PLA v2 Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/neon-green-uv-reactive-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "3560487361",
+          "sku": "707568780770",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1231804481",
+      "handle": "bright-white-pla-filament",
+      "title": "Bright White PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/bright-white-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "3779526209",
+          "sku": "707568780244",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1258757185",
+      "handle": "impact-modified-white-pla-filament",
+      "title": "Ultra Impact Modified White v2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/impact-modified-white-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "3885760001",
+          "sku": "707568780336",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1258784129",
+      "handle": "neon-yellow-uv-reactive-pla-filament",
+      "title": "Neon Yellow UV Reactive PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/neon-yellow-uv-reactive-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "3885888833",
+          "sku": "707568781722",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1258794689",
+      "handle": "yellow-pla-filament",
+      "title": "Perfect Yellow PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/yellow-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "3885974913",
+          "sku": "707568780817",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1489198849",
+      "handle": "gray-pla-filament",
+      "title": "Gray PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/gray-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248994947133",
+          "sku": "707568781005",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1521990593",
+      "handle": "gun-metal-gray-pla-filament",
+      "title": "Gun Metal Gray PLA v2 Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/gun-metal-gray-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "4610115457",
+          "sku": "707568780275",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1835116929",
+      "handle": "hot-pink-pla-filament",
+      "title": "Hot Pink PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/hot-pink-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248996323389",
+          "sku": "707568780992",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1845602113",
+      "handle": "perfect-purple-pla-filament",
+      "title": "Perfect Purple PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/perfect-purple-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "5695690689",
+          "sku": "707568780701",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1863798209",
+      "handle": "perfect-orange-pla-filament",
+      "title": "Perfect Orange PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/perfect-orange-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248997535805",
+          "sku": "707568780442",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1895887041",
+      "handle": "translucent-starry-night-pla",
+      "title": "Starry Night Translucent v3 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/translucent-starry-night-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248998420541",
+          "sku": "707568780534",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "2039110785",
+      "handle": "gemstone-ruby-red-translucent-pla",
+      "title": "Gemstone Ruby Red Translucent PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/gemstone-ruby-red-translucent-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "6515346241",
+          "sku": "707568781081",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2047367361",
+      "handle": "misc-charge",
+      "title": "Misc charge",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/misc-charge",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "6538457601",
+          "sku": "",
+          "values": ["Misc charge"]
+        }
+      ]
+    },
+    {
+      "id": "2053655873",
+      "handle": "emerald-green-gemstone-translucent-pla",
+      "title": "Emerald Green Gemstone Translucent PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/emerald-green-gemstone-translucent-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "6549257473",
+          "sku": "707568780862",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2053795521",
+      "handle": "amethyst-violet-gemstone-translucent-pla",
+      "title": "Amethyst Violet Gemstone Translucent PLA AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/amethyst-violet-gemstone-translucent-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "6549679169",
+          "sku": "707568781234",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2082204929",
+      "handle": "gun-metal-gray-abs-filament",
+      "title": "Gun Metal Gray ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/gun-metal-gray-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "6661268417",
+          "sku": "707568780824",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2112884289",
+      "handle": "dark-cherry-red-abs-filament",
+      "title": "Dark Cherry Red ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/dark-cherry-red-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "6779140033",
+          "sku": "707568781463",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "2232630657",
+      "handle": "bright-orange-translucent-pla",
+      "title": "Translucent Bright Orange PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/bright-orange-translucent-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "7291828033",
+          "sku": "707568781739",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "2429651521",
+      "handle": "translucent-sapphire-blue-petg-pro",
+      "title": "Translucent Sapphire Blue PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/translucent-sapphire-blue-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "8147223361",
+          "sku": "707568780800",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "3536707393",
+      "handle": "royal-blue-petg-pro",
+      "title": "Royal Blue Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/royal-blue-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "10302164865",
+          "sku": "707568780695",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "3610469313",
+      "handle": "emerald-green-translucent-petg-pro",
+      "title": "Emerald Green Translucent PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/emerald-green-translucent-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "10553033537",
+          "sku": "707568781210",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "3638917889",
+      "handle": "perfect-red-petg-pro",
+      "title": "Perfect Red Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/perfect-red-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "10643631681",
+          "sku": "707568780558",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "3682538049",
+      "handle": "deep-black-opaque-petg-pro",
+      "title": "Deep Black Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/deep-black-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249008250941",
+          "sku": "707568780619",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "3737087681",
+      "handle": "gun-metal-gray-opaque-petg-pro",
+      "title": "Gun Metal Gray Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/gun-metal-gray-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "10871477697",
+          "sku": "707568780367",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "3796006209",
+      "handle": "crystal-clear-natural-petg-pro",
+      "title": "Crystal Clear / Natural PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/crystal-clear-natural-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "11046086145",
+          "sku": "707568780596",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "3796012737",
+      "handle": "bright-white-opaque-pctg-pro",
+      "title": "Bright White Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/bright-white-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "11046098497",
+          "sku": "742259871931",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "5385884545",
+      "handle": "fluorescent-trans-uv-reactive-neon-green",
+      "title": "Translucent Neon Green PLA v2 - UV REACTIVE Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/fluorescent-trans-uv-reactive-neon-green",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "16552903041",
+          "sku": "707568780572",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "5452863361",
+      "handle": "aqua-gemstone-translucent-pla",
+      "title": "Aqua Gemstone Translucent PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/aqua-gemstone-translucent-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248999796797",
+          "sku": "707568780459",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "5643978241",
+      "handle": "translucent-sapphire-blue-pla-filament",
+      "title": "Translucent Sapphire Blue PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/translucent-sapphire-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "17355980801",
+          "sku": "707568781036",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "5852505089",
+      "handle": "ruby-red-translucent-petg-pro-1",
+      "title": "Gemstone Ruby Red Translucent PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/ruby-red-translucent-petg-pro-1",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "17918695233",
+          "sku": "707568780688",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "5924461633",
+      "handle": "aqua-translucent-petg-pro",
+      "title": "Aqua Translucent PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/aqua-translucent-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "18214158849",
+          "sku": "707568780664",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6052968385",
+      "handle": "bronze-metallic-pla-filament",
+      "title": "Bronze Metallic PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/bronze-metallic-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "18643518593",
+          "sku": "707568781012",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7835610049",
+      "handle": "carbon-fiber-ultra-black-abs",
+      "title": "CARBON FIBER Ultra Black ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/carbon-fiber-ultra-black-abs",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249004810301",
+          "sku": "707568781524",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8105147713",
+      "handle": "perfect-orange-opaque-petg-pro",
+      "title": "Perfect Orange Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/perfect-orange-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "26748811969",
+          "sku": "707568780640",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8126663361",
+      "handle": "carbon-fiber-black-petg-pro-ams-compatible",
+      "title": "CARBON FIBER Extreme Black PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/carbon-fiber-black-petg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "26891393281",
+          "sku": "707568780251",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8441140493",
+      "handle": "light-gray-pla-filament",
+      "title": "Light Gray v2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/light-gray-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "28495624269",
+          "sku": "707568780329",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8534579597",
+      "handle": "neon-green-uv-react-opaque-petg",
+      "title": "Neon Green UV Reactive Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/neon-green-uv-react-opaque-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "29043766413",
+          "sku": "707568780633",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8556156045",
+      "handle": "extreme-impact-gun-metal-gray-pla",
+      "title": "Extreme Impact Gun Metal Gray v2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/extreme-impact-gun-metal-gray-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "29164965773",
+          "sku": "707568780305",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8566073357",
+      "handle": "pearlescent-blue-pla-filament",
+      "title": "Pearlescent Blue PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/pearlescent-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "29247352781",
+          "sku": "707568780732",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8581420301",
+      "handle": "hot-pink-opaque-petg-pro",
+      "title": "Hot Pink Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/hot-pink-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "29331404173",
+          "sku": "707568780947",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8652949965",
+      "handle": "pastel-lilac-pla-filament",
+      "title": "Pastel Lilac PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/pastel-lilac-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249000321085",
+          "sku": "707568781326",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8699878541",
+      "handle": "metallic-silver-pla-filament",
+      "title": "Metallic Silver V2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/metallic-silver-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249000779837",
+          "sku": "707568780404",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8699889229",
+      "handle": "pine-green-pla-filament",
+      "title": "Pine Green v2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/pine-green-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "29765251661",
+          "sku": "707568780541",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "9057742349",
+      "handle": "extreme-jet-black-pla-filament",
+      "title": "Extreme JET Black PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/extreme-jet-black-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "31786884493",
+          "sku": "707568780343",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9150220877",
+      "handle": "carbon-fiber-extreme-pla-filament",
+      "title": "CARBON FIBER Extreme Black PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/carbon-fiber-extreme-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249005891645",
+          "sku": "707568781807",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "9687000333",
+      "handle": "silky-aqua-pla",
+      "title": "Silky Aqua PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/silky-aqua-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "36229892109",
+          "sku": "707568781548",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "10564004045",
+      "handle": "starry-night-translucent-petg-pro",
+      "title": "Starry Night Translucent v3 PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/starry-night-translucent-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249009168445",
+          "sku": "707568780794",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "534174433341",
+      "handle": "perfect-orange-abs-filament",
+      "title": "Perfect Orange ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/perfect-orange-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "6974773788733",
+          "sku": "707568780985",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "638420615229",
+      "handle": "silky-electric-blue-pla-filament",
+      "title": "Silky Electric Blue v2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/silky-electric-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "7364673011773",
+          "sku": "707568781562",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "787334529085",
+      "handle": "silky-ext-bright-neon-green-uv-react-pla",
+      "title": "Silky Extreme Bright Neon Green UV Reactive PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/silky-ext-bright-neon-green-uv-react-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "8175647621181",
+          "sku": "707568781616",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "850633097277",
+      "handle": "pearl-trans-neon-green-pla-uv-reactive",
+      "title": "Pearlescent Translucent Neon Green v2 PLA - UV REACTIVE Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/pearl-trans-neon-green-pla-uv-reactive",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "8551655505981",
+          "sku": "707568781791",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1411461677117",
+      "handle": "metallic-silver-v2-petg-pro",
+      "title": "Metallic Silver v2 PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/metallic-silver-v2-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12611603464253",
+          "sku": "707568780657",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1423756066877",
+      "handle": "marble-pla-filament",
+      "title": "Marble PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/marble-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12675846799421",
+          "sku": "707568780350",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1428521713725",
+      "handle": "marble-petg-pro",
+      "title": "Marble v2 PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/marble-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249009627197",
+          "sku": "707568780565",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504554713149",
+      "handle": "3-5kg-black-abs-filament",
+      "title": "3.5KG Black ABS Filament",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-black-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892802220093",
+          "sku": "707568780480",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1504555597885",
+      "handle": "3-5kg-black-pla-filament",
+      "title": "3.5KG Black PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-black-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892804055101",
+          "sku": "707568780435",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1504560873533",
+      "handle": "3-5kg-bright-white-abs-filament",
+      "title": "3.5KG Bright White ABS Filament",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-bright-white-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892814704701",
+          "sku": "707568781265",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504572964925",
+      "handle": "3-5kg-bright-white-opaque-petg-pro",
+      "title": "3.5KG Bright White Opaque PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-bright-white-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892851077181",
+          "sku": "707568780831",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504574701629",
+      "handle": "3-5kg-bright-white-pla-filament",
+      "title": "3.5KG Bright White PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-bright-white-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892852617277",
+          "sku": "707568780756",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1504578928701",
+      "handle": "3-5kg-clear-natural-pla",
+      "title": "3.5KG Clear / Natural PLA Filament \" NO YELLOW HUE\"",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-clear-natural-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892859170877",
+          "sku": "707568781241",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504584794173",
+      "handle": "3-5kg-carbon-fiber-extreme-black-petg",
+      "title": "3.5KG CARBON FIBER Extreme Black PETG PRO Filament",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-carbon-fiber-extreme-black-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892871589949",
+          "sku": "707568780749",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504597671997",
+      "handle": "3-5kg-crystal-clear-natural-petg-pro",
+      "title": "3.5KG Crystal Clear / Natural PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-crystal-clear-natural-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892901670973",
+          "sku": "707568781227",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504599244861",
+      "handle": "3-5kg-deep-black-opaque-petg-pro",
+      "title": "3.5KG Deep Black Opaque PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-deep-black-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892903866429",
+          "sku": "707568780268",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504602030141",
+      "handle": "3-5kg-gray-abs-filament",
+      "title": "3.5KG Gray ABS Filament",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-gray-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892909928509",
+          "sku": "707568781661",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504606421053",
+      "handle": "3-5kg-carbon-fiber-ultra-black-abs",
+      "title": "3.5KG CARBON FIBER Ultra Black ABS Filament",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-carbon-fiber-ultra-black-abs",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892918710333",
+          "sku": "707568781531",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504612188221",
+      "handle": "3-5kg-extreme-jet-black-pla-filament",
+      "title": "3.5KG Extreme JET Black PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-extreme-jet-black-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892932505661",
+          "sku": "707568781258",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504614711357",
+      "handle": "3-5kg-gun-metal-gray-pla-v2-filament",
+      "title": "3.5KG Gun Metal Gray PLA v2 Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-gun-metal-gray-pla-v2-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892936994877",
+          "sku": "707568780855",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504616251453",
+      "handle": "3-5kg-gun-metal-gray-opaque-petg-pro",
+      "title": "3.5KG Gun Metal Gray Opaque PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-gun-metal-gray-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892940828733",
+          "sku": "707568781067",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1504619855933",
+      "handle": "3-5kg-light-gray-v2-pla-filament",
+      "title": "3.5KG Light Gray v2 PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-light-gray-v2-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892948660285",
+          "sku": "707568780848",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1504622477373",
+      "handle": "3-5kg-natural-abs-filament",
+      "title": "3.5KG Natural ABS Filament",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-natural-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892954722365",
+          "sku": "707568781685",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "1504627097661",
+      "handle": "3-5kg-gray-pla-filament",
+      "title": "3.5KG Gray PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-gray-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892967108669",
+          "sku": "707568781296",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1504636141629",
+      "handle": "3-5kg-gun-metal-gray-abs-filament",
+      "title": "3.5KG Gun Metal Gray ABS Filament",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-gun-metal-gray-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12892987785277",
+          "sku": "707568781166",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1506034286653",
+      "handle": "starlight-gray-pla",
+      "title": "Starlight Gray PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/starlight-gray-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "12897943420989",
+          "sku": "707568782170",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1546721689661",
+      "handle": "candy-apple-golden-pearl-pla-filament",
+      "title": "Candy Apple Golden Pearl PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/candy-apple-golden-pearl-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "13185356136509",
+          "sku": "707568781043",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1555780468797",
+      "handle": "neon-green-uv-reactive-abs-filament",
+      "title": "Neon Green UV Reactive ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/neon-green-uv-reactive-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249016180797",
+          "sku": "707568781203",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1558793322557",
+      "handle": "neon-yellow-uv-reactive-abs-filament",
+      "title": "Neon Yellow UV Reactive ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/neon-yellow-uv-reactive-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249010085949",
+          "sku": "707568781500",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1558795943997",
+      "handle": "neon-yellow-uv-reactive-opaque-petg-pro",
+      "title": "Neon Yellow UV Reactive Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/neon-yellow-uv-reactive-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249010872381",
+          "sku": "707568781029",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1565965090877",
+      "handle": "neon-orange-uv-reactive-opaque-petg-pro",
+      "title": "Neon Orange UV Reactive Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/neon-orange-uv-reactive-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249011658813",
+          "sku": "707568780923",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1580685819965",
+      "handle": "baby-blue-pla-filament",
+      "title": "Baby Blue v2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/baby-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "13369884377149",
+          "sku": "707568781760",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1614979498045",
+      "handle": "black-marble-pla-filament",
+      "title": "Black Marble PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/black-marble-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "13490187567165",
+          "sku": "707568780909",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1622217916477",
+      "handle": "tropical-sea-iridescent-translucent-pla",
+      "title": "Tropical Sea Iridescent Translucent v2 PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/tropical-sea-iridescent-translucent-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "13532137259069",
+          "sku": "707568781586",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1787478933565",
+      "handle": "translucent-smoke-black-pla",
+      "title": "Translucent Smoke Black PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/translucent-smoke-black-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "13854490067005",
+          "sku": "707568780763",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1795366912061",
+      "handle": "indigo-golden-sparkle-translucent",
+      "title": "Indigo Golden Sparkle v3 Translucent PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/indigo-golden-sparkle-translucent",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248972894269",
+          "sku": "707568780589",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1812900347965",
+      "handle": "trans-neon-hot-pink-pla-uvreact",
+      "title": "Fluorescent Translucent Neon Hot Pink PLA - UV REACTIVE Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/trans-neon-hot-pink-pla-uvreact",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "13940796620861",
+          "sku": "707568781753",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1824002211901",
+      "handle": "rose-gold-metallic-translucent",
+      "title": "Rose Gold Metallic Translucent PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/rose-gold-metallic-translucent",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "13964805898301",
+          "sku": "707568780466",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1854852628541",
+      "handle": "light-gray-abs-filament",
+      "title": "Light Gray ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/light-gray-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "14071138615357",
+          "sku": "707568781432",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1856746750013",
+      "handle": "dark-cherry-red-petg-pro",
+      "title": "Dark Cherry Red PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/dark-cherry-red-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "14079128141885",
+          "sku": "707568780626",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "1861386797117",
+      "handle": "reprap-green-pla-filament",
+      "title": "RepRap Green PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/reprap-green-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "14093602422845",
+          "sku": "707568780930",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1865463693373",
+      "handle": "silky-extreme-bright-neon-pink-uv-react-pla",
+      "title": "Silky Extreme Bright Neon Pink UV Reactive PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/silky-extreme-bright-neon-pink-uv-react-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248976334909",
+          "sku": "707568781593",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "1868132286525",
+      "handle": "silky-sunset-pla-filament",
+      "title": "Silky Sunset PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/silky-sunset-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248978595901",
+          "sku": "707568780961",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "3822945828925",
+      "handle": "translucent-bright-neon-green-petg-uv-react",
+      "title": "Extreme Translucent Fluorescent Neon Green PETG - UV REACTIVE Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/translucent-bright-neon-green-petg-uv-react",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "29045359345725",
+          "sku": "707568780978",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "3822951071805",
+      "handle": "mysterious-abyss-pearl-pla",
+      "title": "Mysterious Abyss v2 Pearl PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/mysterious-abyss-pearl-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "29045383462973",
+          "sku": "707568781456",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "4171636441149",
+      "handle": "carbon-fiber-nuclear-nylon",
+      "title": "Black CARBON FIBER Nuclear Nylon v3 Filament",
+      "type": "Nylon Filament",
+      "url": "https://atomicfilament.com/products/carbon-fiber-nuclear-nylon",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "30520209702973",
+          "sku": "707568780497",
+          "values": ["1.75mm - 1KG (2.2) LBS"]
+        },
+        {
+          "id": "30520202362941",
+          "sku": "707568780886",
+          "values": ["1.75mm - ONE POUND"]
+        }
+      ]
+    },
+    {
+      "id": "4324236361789",
+      "handle": "golden-blood-diamond-translucent-pla",
+      "title": "Golden Blood Diamond Translucent PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/golden-blood-diamond-translucent-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "31186712723517",
+          "sku": "707568780527",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "4367116337213",
+      "handle": "light-gray-opaque-petg-pro",
+      "title": "Light Gray PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/light-gray-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "31468764528701",
+          "sku": "707568780718",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "4369179607101",
+      "handle": "turquoise-pla-filament",
+      "title": "Turquoise PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/turquoise-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248980299837",
+          "sku": "707568780954",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "4369397121085",
+      "handle": "minty-green-pla-filament",
+      "title": "Minty Green PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/minty-green-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248982298685",
+          "sku": "707568781111",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "4370233065533",
+      "handle": "rose-gold-metallic-translucent-petg-pro",
+      "title": "Rose Gold Metallic Translucent PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/rose-gold-metallic-translucent-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "31476397047869",
+          "sku": "707568781272",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "4372437860413",
+      "handle": "perfect-blue-pla-filament",
+      "title": "Perfect Blue PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/perfect-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "31481627967549",
+          "sku": "707568780602",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "4401450549309",
+      "handle": "perfect-red-abs-filament",
+      "title": "Perfect Red ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/perfect-red-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "31565953859645",
+          "sku": "707568780893",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "4429796474941",
+      "handle": "3-5kg-light-gray-petg-pro",
+      "title": "3.5KG Light Gray PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-light-gray-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "31648109428797",
+          "sku": "707568781098",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "4483616276541",
+      "handle": "dark-cherry-carbon-fiber-extreme-petg",
+      "title": "Dark Cherry CARBON FIBER Extreme PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/dark-cherry-carbon-fiber-extreme-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249006678077",
+          "sku": "707568780787",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "4497932582973",
+      "handle": "extreme-impact-modified-black-pla-filament",
+      "title": "Extreme Impact Modified Black PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/extreme-impact-modified-black-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "31929831653437",
+          "sku": "707568780312",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "4792418992189",
+      "handle": "cosmic-graphite-pla-filament",
+      "title": "Cosmic Graphite PLA v2 Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/cosmic-graphite-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248983380029",
+          "sku": "707568780510",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "4854960717885",
+      "handle": "dark-blue-carbon-fiber-extreme-petg",
+      "title": "Dark Blue CARBON FIBER Extreme PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/dark-blue-carbon-fiber-extreme-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "33002642636861",
+          "sku": "707568780381",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6566070353981",
+      "handle": "smoke-blue-carbon-fiber-extreme-petg",
+      "title": "Smoke Blue CARBON FIBER Extreme PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/smoke-blue-carbon-fiber-extreme-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39303687635005",
+          "sku": "707568781197",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6586749812797",
+      "handle": "3-5kg-perfect-red-pla-filament",
+      "title": "3.5KG Perfect Red PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-perfect-red-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39346086641725",
+          "sku": "707568781401",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6586750795837",
+      "handle": "3-5kg-perfect-blue-pla-filament",
+      "title": "3.5KG Perfect Blue PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-perfect-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39346089099325",
+          "sku": "707568781395",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6586751418429",
+      "handle": "3-5kg-extreme-impact-black-pla-filament",
+      "title": "3.5KG Extreme Impact Modified Black PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-extreme-impact-black-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39346090147901",
+          "sku": "707568781487",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "6586752172093",
+      "handle": "3-5kg-ext-impact-gun-metal-gray-pla",
+      "title": "3.5KG Extreme Impact Gun Metal Gray PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-ext-impact-gun-metal-gray-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39346091753533",
+          "sku": "707568781470",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "6586753155133",
+      "handle": "3-5kg-royal-blue-pla-filament",
+      "title": "3.5KG Royal Blue PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-royal-blue-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39346093785149",
+          "sku": "707568781388",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6593298169917",
+      "handle": "perfect-blue-opaque-petg-pro",
+      "title": "Perfect Blue Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/perfect-blue-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39358230495293",
+          "sku": "707568781371",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6596037509181",
+      "handle": "3-5kg-perfect-orange-pla-filament",
+      "title": "3.5KG Perfect Orange PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-perfect-orange-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39362856419389",
+          "sku": "707568781418",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "6597340397629",
+      "handle": "3-5kg-marble-pla-filament",
+      "title": "3.5KG Marble PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-marble-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39365984845885",
+          "sku": "707568781425",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6600070234173",
+      "handle": "royal-blue-abs-filament",
+      "title": "Royal Blue ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/royal-blue-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39372408029245",
+          "sku": "707568781494",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6600662515773",
+      "handle": "natural-abs-filament",
+      "title": "Natural ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/natural-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249017196605",
+          "sku": "707568781517",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6609798430781",
+      "handle": "olive-drab-green-petg",
+      "title": "Olive Drab Green PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/olive-drab-green-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39392902676541",
+          "sku": "707568781623",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6610740019261",
+      "handle": "khaki-petg-pro",
+      "title": "Khaki PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/khaki-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39394400075837",
+          "sku": "707568781630",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6611403309117",
+      "handle": "khaki-pla-filament",
+      "title": "Khaki PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/khaki-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248985542717",
+          "sku": "707568781647",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6611403571261",
+      "handle": "olive-drab-green-pla-filament",
+      "title": "Olive Drab Green PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/olive-drab-green-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39395713941565",
+          "sku": "707568781654",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6618284359741",
+      "handle": "3-5kg-carbon-fiber-extreme-black-pla",
+      "title": "3.5KG CARBON FIBER Extreme Black PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-carbon-fiber-extreme-black-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39409792417853",
+          "sku": "707568781814",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "6622528962621",
+      "handle": "baby-blue-petg-pro",
+      "title": "Baby Blue v2 PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/baby-blue-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39419139620925",
+          "sku": "707568781838",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6622840258621",
+      "handle": "bronze-metallic-petg-pro",
+      "title": "Bronze Metallic PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/bronze-metallic-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39419877457981",
+          "sku": "707568781852",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6622844092477",
+      "handle": "cosmic-graphite-v2-petg-pro",
+      "title": "Cosmic Graphite PETG PRO v2 AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/cosmic-graphite-v2-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248984690749",
+          "sku": "707568781876",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6622851366973",
+      "handle": "extreme-jet-black-petg-pro",
+      "title": "Extreme JET Black PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/extreme-jet-black-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39419891318845",
+          "sku": "707568781883",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6622853660733",
+      "handle": "golden-blood-diamond-translucent-petg-pro",
+      "title": "Golden Blood Diamond Translucent PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/golden-blood-diamond-translucent-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249012412477",
+          "sku": "707568781906",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6625182974013",
+      "handle": "gray-petg-pro",
+      "title": "Gray PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/gray-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425339654205",
+          "sku": "707568781937",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6625193066557",
+      "handle": "minty-green-petg-pro",
+      "title": "Minty Green PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/minty-green-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425350205501",
+          "sku": "707568781968",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625193394237",
+      "handle": "mysterious-abyss-petg-pro",
+      "title": "Mysterious Abyss v2 Pearl PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/mysterious-abyss-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425350402109",
+          "sku": "707568781975",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625193590845",
+      "handle": "navy-blue-petg-pro",
+      "title": "Navy Blue PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/navy-blue-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425350729789",
+          "sku": "707568781982",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625194180669",
+      "handle": "pearl-trans-neon-green-petg-uv-react",
+      "title": "Pearlescent Translucent Neon Green PETG PRO v2 - UV Reactive Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/pearl-trans-neon-green-petg-uv-react",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425351352381",
+          "sku": "707568782002",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625194246205",
+      "handle": "perfect-purple-petg-pro",
+      "title": "Perfect Purple PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/perfect-purple-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425351548989",
+          "sku": "707568782019",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625195163709",
+      "handle": "perfect-yellow-petg-pro",
+      "title": "Perfect Yellow PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/perfect-yellow-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425352237117",
+          "sku": "707568782026",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625198571581",
+      "handle": "pine-green-petg-pro",
+      "title": "Pine Green v2 PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/pine-green-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425357676605",
+          "sku": "707568782033",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6625199685693",
+      "handle": "reprap-green-petg-pro",
+      "title": "RepRap Green PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/reprap-green-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425358692413",
+          "sku": "707568782040",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6625200635965",
+      "handle": "starlight-gray-petg-pro",
+      "title": "Starlight Gray PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/starlight-gray-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425359773757",
+          "sku": "707568782057",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625201160253",
+      "handle": "translucent-bright-orange-petg-pro",
+      "title": "Translucent Bright Orange PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/translucent-bright-orange-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425360560189",
+          "sku": "707568782064",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625223344189",
+      "handle": "translucent-neon-yellow-petg-pro-uv-reactive",
+      "title": "Translucent Neon Yellow PETG PRO - UV Reactive Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/translucent-neon-yellow-petg-pro-uv-reactive",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249011298365",
+          "sku": "707568782088",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625223639101",
+      "handle": "translucent-smoke-black-petg-pro",
+      "title": "Translucent Smoke Black PETG PRO AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/translucent-smoke-black-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425419051069",
+          "sku": "734896201257",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625223901245",
+      "handle": "tropical-sea-iridescent-translucent-petg-pro",
+      "title": "Tropical Sea Iridescent Translucent PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/tropical-sea-iridescent-translucent-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425419575357",
+          "sku": "707568782101",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625260699709",
+      "handle": "amethyst-violet-gemstone-trans-petg",
+      "title": "Amethyst Violet Gemstone Translucent v2 PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/amethyst-violet-gemstone-trans-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425531150397",
+          "sku": "707568781821",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6625265614909",
+      "handle": "indigo-golden-sparkle-trans-petg",
+      "title": "Indigo Golden Sparkle v3 Translucent PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/indigo-golden-sparkle-trans-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425536917565",
+          "sku": "707568781944",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6625268924477",
+      "handle": "trans-neon-hot-pink-petg-uv-react",
+      "title": "Translucent Neon Hot Pink PETG PRO - UV REACTIVE Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/trans-neon-hot-pink-petg-uv-react",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425540292669",
+          "sku": "707568782071",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6625270005821",
+      "handle": "3-5kg-gray-petg-pro",
+      "title": "3.5KG Gray PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-gray-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425543700541",
+          "sku": "707568782132",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6625272266813",
+      "handle": "3-5kg-extreme-jet-black-petg-pro",
+      "title": "3.5KG Extreme Jet Black PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-extreme-jet-black-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39425546485821",
+          "sku": "707568782149",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "6757131223101",
+      "handle": "stone-gray-carbon-fiber-extreme-petg-pro",
+      "title": "Stone Gray CARBON FIBER Extreme PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/stone-gray-carbon-fiber-extreme-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39872926089277",
+          "sku": "707568782118",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6779659157565",
+      "handle": "flame-retardant-black-abs-filament",
+      "title": "FLAME RETARDANT Sabic FR15U Black ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/flame-retardant-black-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39943214891069",
+          "sku": "707568781128",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6779668234301",
+      "handle": "3-5kg-flame-retardant-sabic-fr15u-black-abs",
+      "title": "3.5KG FLAME RETARDANT Sabic FR15U Black ABS Filament",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-flame-retardant-sabic-fr15u-black-abs",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "39943228653629",
+          "sku": "707568781340",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6833115201597",
+      "handle": "black-hi-flow-pro-pla-filament",
+      "title": "Black Hi-Flow Pro PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/black-hi-flow-pro-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40065231880253",
+          "sku": "707568781319",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6843189559357",
+      "handle": "pearly-peach-translucent-pla",
+      "title": "Pearly Peach PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/pearly-peach-translucent-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40095859703869",
+          "sku": "734896201561",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6855526547517",
+      "handle": "light-gray-hi-flow-pro-pla-filament",
+      "title": "Light Gray Hi-Flow Pro PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/light-gray-hi-flow-pro-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40158417846333",
+          "sku": "707568781302",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "6868869873725",
+      "handle": "translucent-midnight-blue-pla",
+      "title": "Translucent Midnight Blue PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/translucent-midnight-blue-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248988852285",
+          "sku": "707568781364",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6890847338557",
+      "handle": "shamrock-sparkle-pla",
+      "title": "Shamrock Sparkle PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/shamrock-sparkle-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40257471086653",
+          "sku": "707568781159",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6916957798461",
+      "handle": "true-gold-petg-pro",
+      "title": "True Gold v2 PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/true-gold-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40325939626045",
+          "sku": "734896201608",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6931670859837",
+      "handle": "majestic-brown-petg-pro",
+      "title": "Majestic Brown PETG Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/majestic-brown-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40352913883197",
+          "sku": "734896201615",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6931877331005",
+      "handle": "majestic-brown-pla-filament",
+      "title": "Majestic Brown PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/majestic-brown-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248989638717",
+          "sku": "734896201622",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "6981041815613",
+      "handle": "3-5kg-perfect-red-opaque-petg-pro",
+      "title": "3.5KG Perfect Red Opaque PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-perfect-red-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40476467134525",
+          "sku": "734896201707",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "6997069758525",
+      "handle": "3-5kg-neon-orange-uv-reactive-opaque-petg",
+      "title": "3.5KG Neon Orange UV Reactive Opaque PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-neon-orange-uv-reactive-opaque-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40518094094397",
+          "sku": "734896202155",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7005093167165",
+      "handle": "3-5kg-metallic-silver-v2-pla-filament",
+      "title": "3.5KG Metallic Silver v2 PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-metallic-silver-v2-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40534867968061",
+          "sku": "734896202483",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7008010076221",
+      "handle": "3-5kg-perfect-red-abs-filament",
+      "title": "3.5KG Perfect Red ABS Filament",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-perfect-red-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40540126249021",
+          "sku": "734896202520",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7021716111421",
+      "handle": "meltmiser-black-pla",
+      "title": "MeltMiser Black PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/meltmiser-black-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42248990097469",
+          "sku": "734896201790",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7021719453757",
+      "handle": "meltmiser-white-pla",
+      "title": "MeltMiser White PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/meltmiser-white-pla",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40582070042685",
+          "sku": "734896201806",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7023555510333",
+      "handle": "3-5kg-meltmiser-black-pla-filament",
+      "title": "3.5KG MeltMiser Black PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-meltmiser-black-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40586910400573",
+          "sku": "734896202933",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7023555608637",
+      "handle": "3-5kg-meltmiser-white-pla-filament",
+      "title": "3.5KG MeltMiser White PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-meltmiser-white-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40586910498877",
+          "sku": "734896202940",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7043172663357",
+      "handle": "metallic-silver-v2-petg-pro-1",
+      "title": "3.5KG Metallic Silver v2 PETG PRO",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/metallic-silver-v2-petg-pro-1",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40654855045181",
+          "sku": "734896202476",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7048552087613",
+      "handle": "army-green-abs-filament",
+      "title": "Army Green ABS Filament AMS Compatible",
+      "type": "ABS Filament",
+      "url": "https://atomicfilament.com/products/army-green-abs-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40672319963197",
+          "sku": "734896201820",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7066881949757",
+      "handle": "bug-eyes-pla-filament",
+      "title": "Bug Eyes PLA Shade-Shifting Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/bug-eyes-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40721472520253",
+          "sku": "734896201936",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7119184363581",
+      "handle": "bug-eyes-petg-pro",
+      "title": "Bug Eyes Shade-Shifting PETG Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/bug-eyes-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40771534782525",
+          "sku": "734896202063",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7120529162301",
+      "handle": "chameleon-coastline-shade-shift-petg",
+      "title": "Chameleon Coastline Shade-Shifting PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/chameleon-coastline-shade-shift-petg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40778414456893",
+          "sku": "734896202070",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7154237079613",
+      "handle": "cool-gray-asa-filament",
+      "title": "Cool Gray ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/cool-gray-asa-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40875612307517",
+          "sku": "734896202117",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7154240290877",
+      "handle": "black-asa-filament",
+      "title": "Black ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/black-asa-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249021259837",
+          "sku": "734896202124",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7199993757757",
+      "handle": "3-5kg-perfect-yellow-pla-filament-1",
+      "title": "3.5KG Perfect Yellow PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-perfect-yellow-pla-filament-1",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "40987979939901",
+          "sku": "734896202537",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7213582843965",
+      "handle": "silky-off-shore-mist-pla-filament",
+      "title": "Silky Offshore Mist PLA Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/silky-off-shore-mist-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "41020379627581",
+          "sku": "734896202216",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7216668672061",
+      "handle": "too-good-to-be-blue-pla-shade-shifting",
+      "title": "Too Good to be Blue PLA Shade-Shifting Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/too-good-to-be-blue-pla-shade-shifting",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "41027398402109",
+          "sku": "734896202223",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7238941442109",
+      "handle": "3-5kg-black-asa-filament",
+      "title": "3.5KG Black ASA Filament",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-black-asa-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "41073733304381",
+          "sku": "734896202261",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7288515788861",
+      "handle": "carbon-fiber-black-asa",
+      "title": "CARBON FIBER Black ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/carbon-fiber-black-asa",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "41196186665021",
+          "sku": "734896202346",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7482455588925",
+      "handle": "micropolitan-bright-white-pla-filament",
+      "title": "MICROPOLITAN Bright White PLA Filament",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/micropolitan-bright-white-pla-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "41687152033853",
+          "sku": "",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7520477675581",
+      "handle": "3-5kg-carbon-fiber-extreme-black-petg-pro-copy",
+      "title": "2.85mm - 3.5KG CARBON FIBER Extreme Black PETG PRO Filament",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-carbon-fiber-extreme-black-petg-pro-copy",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "41805157531709",
+          "sku": "",
+          "values": ["2.85mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "7557968035901",
+      "handle": "carbon-fiber-black-asa-copy",
+      "title": "3.5KG CARBON FIBER Black ASA Filament",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/carbon-fiber-black-asa-copy",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "41956494999613",
+          "sku": "",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7574787948605",
+      "handle": "too-good-to-be-blue-shifting-petg-pro",
+      "title": "Too Good to be Blue PETG Shade-Shifting Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/too-good-to-be-blue-shifting-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42249014607933",
+          "sku": "734896202926",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7628883394621",
+      "handle": "perfect-yellow-asa-filament",
+      "title": "Perfect Yellow ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/perfect-yellow-asa-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42338047655997",
+          "sku": "734896202964",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7640282038333",
+      "handle": "black-pla-filament2-85",
+      "title": "Black PLA Filament 2.85mm NOT 1.75mm",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/black-pla-filament2-85",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42376652226621",
+          "sku": "707568781180",
+          "values": ["2.85mm - 1KG Original Atomic Design"]
+        }
+      ]
+    },
+    {
+      "id": "7640282726461",
+      "handle": "3-5kg-black-pla-filament2-85",
+      "title": "2.85mm - 3.5KG Black PLA Filament 2.85mm",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-black-pla-filament2-85",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42376657567805",
+          "sku": "",
+          "values": ["2.85mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7640285577277",
+      "handle": "3-5kg-crystal-clear-natural-petg-pro-2-85mm",
+      "title": "2.85mm - 3.5KG Crystal Clear / Natural PETG PRO Filament 2.85mm",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-crystal-clear-natural-petg-pro-2-85mm",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42376709177405",
+          "sku": "",
+          "values": ["2.85mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7640462655549",
+      "handle": "atomic-filament-brand-shirt-2025-charcoal-gray",
+      "title": "Atomic Filament Brand Shirt - 2026 Charcoal Gray",
+      "type": "Accessories",
+      "url": "https://atomicfilament.com/products/atomic-filament-brand-shirt-2025-charcoal-gray",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42377558130749",
+          "sku": "",
+          "values": ["Small"]
+        },
+        {
+          "id": "42377558163517",
+          "sku": "",
+          "values": ["Medium"]
+        },
+        {
+          "id": "42377558196285",
+          "sku": "",
+          "values": ["Large"]
+        },
+        {
+          "id": "42377558229053",
+          "sku": "",
+          "values": ["Extra Large"]
+        },
+        {
+          "id": "42377558261821",
+          "sku": "",
+          "values": ["2XL"]
+        },
+        {
+          "id": "42377558294589",
+          "sku": "",
+          "values": ["3XL"]
+        },
+        {
+          "id": "42377558327357",
+          "sku": "",
+          "values": ["4XL"]
+        }
+      ]
+    },
+    {
+      "id": "7644773548093",
+      "handle": "atomic-filament-brand-shirt-2025-black",
+      "title": "Atomic Filament Brand Shirt - 2026 Black",
+      "type": "Accessories",
+      "url": "https://atomicfilament.com/products/atomic-filament-brand-shirt-2025-black",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42404063903805",
+          "sku": "",
+          "values": ["Small"]
+        },
+        {
+          "id": "42404063936573",
+          "sku": "",
+          "values": ["Medium"]
+        },
+        {
+          "id": "42404063969341",
+          "sku": "",
+          "values": ["Large"]
+        },
+        {
+          "id": "42404064002109",
+          "sku": "",
+          "values": ["Extra Large"]
+        },
+        {
+          "id": "42404064034877",
+          "sku": "",
+          "values": ["2XL"]
+        },
+        {
+          "id": "42404064067645",
+          "sku": "",
+          "values": ["3XL"]
+        },
+        {
+          "id": "42404064100413",
+          "sku": "",
+          "values": ["4XL"]
+        }
+      ]
+    },
+    {
+      "id": "7664197140541",
+      "handle": "3-5kg-bright-white-pla-filament-copy",
+      "title": "2.85mm - 3.5KG Bright White PLA Filament 2.85mm",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-bright-white-pla-filament-copy",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42469404278845",
+          "sku": "742259871689",
+          "values": ["2.85mm - 3.5KG"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "7697443258429",
+      "handle": "neon-green-uv-reactive-asa-ams-compatible",
+      "title": "Neon Green UV Reactive Opaque ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/neon-green-uv-reactive-asa-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42560029589565",
+          "sku": "742259871757",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7697456300093",
+      "handle": "perfect-orange-asa-ams-compatible",
+      "title": "Perfect Orange ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/perfect-orange-asa-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42560072810557",
+          "sku": "742259871740",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7723231379517",
+      "handle": "royal-blue-asa-filament-ams-compatible",
+      "title": "Royal Blue ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/royal-blue-asa-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42649194922045",
+          "sku": "742259871818",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7724677627965",
+      "handle": "army-green-asa-filament-ams-compatible",
+      "title": "Army Green ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/army-green-asa-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42653007052861",
+          "sku": "742259871849",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7741772562493",
+      "handle": "groovy-purple-pla-shade-shifting-ams-comp",
+      "title": "Groovy Purple PLA Shade-Shifting Filament AMS Compatible",
+      "type": "PLA Filament",
+      "url": "https://atomicfilament.com/products/groovy-purple-pla-shade-shifting-ams-comp",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "42712713560125",
+          "sku": "742259871863",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7825516855357",
+      "handle": "dark-gray-asa-filament-ams-compatible",
+      "title": "Dark Gray ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/dark-gray-asa-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43044506796093",
+          "sku": "742259871900",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7837034283069",
+      "handle": "bright-white-opaque-petg-pro",
+      "title": "Bright White Opaque PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/bright-white-opaque-petg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43089372676157",
+          "sku": "707568780282",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7839900139581",
+      "handle": "gun-metal-gray-opaque-pctg-pro",
+      "title": "Gun Metal Gray Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/gun-metal-gray-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43106805383229",
+          "sku": "742259871948",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7839913345085",
+      "handle": "deep-black-opaque-pctg-pro",
+      "title": "Deep Black Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/deep-black-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43106829598781",
+          "sku": "742259871955",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7839918424125",
+      "handle": "crystal-clear-natural-pctg-pro",
+      "title": "Crystal Clear / Natural PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/crystal-clear-natural-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43106838282301",
+          "sku": "742259872013",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7839922323517",
+      "handle": "extreme-jet-black-pctg-pro",
+      "title": "Extreme JET Black PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/extreme-jet-black-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43106846375997",
+          "sku": "742259872037",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7839926091837",
+      "handle": "light-gray-pctg-pro",
+      "title": "Light Gray PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/light-gray-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43106855485501",
+          "sku": "742259872075",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7843292020797",
+      "handle": "metallic-silver-pctg-pro",
+      "title": "Metallic Silver Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/metallic-silver-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43122094571581",
+          "sku": "742259872259",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7852980731965",
+      "handle": "perfect-yellow-opaque-pctg-pro",
+      "title": "Perfect Yellow Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/perfect-yellow-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43155246022717",
+          "sku": "742259872174",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7852983582781",
+      "handle": "neon-green-uv-reactive-opaque-pctg-pro",
+      "title": "Neon Green UV Reactive Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/neon-green-uv-reactive-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43155263160381",
+          "sku": "742259872198",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7853096075325",
+      "handle": "cosmic-graphite-pctg-pro",
+      "title": "Cosmic Graphite Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/cosmic-graphite-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43155548995645",
+          "sku": "742259872235",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7853111902269",
+      "handle": "pctg-marble-1-75mm",
+      "title": "Marble PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/pctg-marble-1-75mm",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43155583991869",
+          "sku": "742259872051",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7853113901117",
+      "handle": "perfect-orange-opaque-pctg-pro",
+      "title": "Perfect Orange Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/perfect-orange-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43155587432509",
+          "sku": "742259872273",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7853118259261",
+      "handle": "perfect-purple-opaque-pctg-pro-ams-compatible",
+      "title": "Perfect Purple Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/perfect-purple-opaque-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43155594510397",
+          "sku": "742259872297",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7853121568829",
+      "handle": "khaki-opaque-pctg-pro",
+      "title": "Khaki Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/khaki-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43155609157693",
+          "sku": "742259872310",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7853123764285",
+      "handle": "translucent-smoke-black-pctg-pro-ams-compatible",
+      "title": "Translucent Smoke Black PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-smoke-black-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43155619119165",
+          "sku": "742259872334",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7857916772413",
+      "handle": "neon-orange-uv-reactive-opaque-pctg-pro",
+      "title": "Neon Orange UV Reactive Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/neon-orange-uv-reactive-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43166843306045",
+          "sku": "742259872181",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7861804204093",
+      "handle": "perfect-red-asa",
+      "title": "Perfect Red ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/perfect-red-asa",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43183571173437",
+          "sku": "742259872358",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7893172813885",
+      "handle": "turquoise-pctg-pro",
+      "title": "Turquoise PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/turquoise-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43252166000701",
+          "sku": "742259872372",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7897194397757",
+      "handle": "carbon-fiber-extreme-black-pctg-pro",
+      "title": "Carbon Fiber Extreme Black PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/carbon-fiber-extreme-black-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43263767904317",
+          "sku": "742259872402",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7902055530557",
+      "handle": "royal-blue-pctg-pro",
+      "title": "Royal Blue PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/royal-blue-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43283575078973",
+          "sku": "742259872426",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7903857082429",
+      "handle": "perfect-red-pctg-pro",
+      "title": "Perfect Red PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/perfect-red-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43291230634045",
+          "sku": "742259872440",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7910195363901",
+      "handle": "olive-drab-opaque-pctg-pro",
+      "title": "Olive Drab Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/olive-drab-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43305613656125",
+          "sku": "742259872464",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7912917729341",
+      "handle": "3-5kg-deep-black-opaque-pctg-pro",
+      "title": "3.5 KG Deep Black Opaque PCTG PRO Filament",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/3-5kg-deep-black-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43314459246653",
+          "sku": "742259872099",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7919927492669",
+      "handle": "3-5-bright-white-opaque-pctg-pro",
+      "title": "3.5KG Bright White Opaque PCTG PRO Filament",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/3-5-bright-white-opaque-pctg-pro",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43326858788925",
+          "sku": "742259872105",
+          "values": ["1.75mm - 3.5KG"]
+        }
+      ]
+    },
+    {
+      "id": "7920913023037",
+      "handle": "natural-asa-filament",
+      "title": "Natural ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/natural-asa-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43330775384125",
+          "sku": "742259872518",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7920915710013",
+      "handle": "perfect-blue-asa",
+      "title": "Perfect Blue ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/perfect-blue-asa",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43330780430397",
+          "sku": "742259872532",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7920922001469",
+      "handle": "pctg-pro-perfect-blue-opaque",
+      "title": "Perfect Blue Opaque PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/pctg-pro-perfect-blue-opaque",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43330801500221",
+          "sku": "742259872556",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7944682373181",
+      "handle": "gemstone-ruby-red-translucent-pctg-pro-ams-compatible",
+      "title": "Gemstone Ruby Red Translucent PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/gemstone-ruby-red-translucent-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43408563863613",
+          "sku": "742259872587",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7944683716669",
+      "handle": "translucent-neon-hot-pink-uv-reactive-pctg-pro-ams-compatible",
+      "title": "Translucent Neon Hot Pink UV Reactive PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-neon-hot-pink-uv-reactive-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43408569073725",
+          "sku": "742259872600",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7951136522301",
+      "handle": "dark-cherry-opaque-pctg-pro-ams-compatible",
+      "title": "Dark Cherry Opaque PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/dark-cherry-opaque-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43424611926077",
+          "sku": "742259872624",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7970863644733",
+      "handle": "true-gold-pctg-pro-ams-compatible",
+      "title": "True Gold PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/true-gold-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43515698184253",
+          "sku": "742259872655",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7971692412989",
+      "handle": "majestic-brown-opaque-pctg-pro-ams-compatible",
+      "title": "Majestic Brown PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/majestic-brown-opaque-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43517355884605",
+          "sku": "742259872679",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7971700867133",
+      "handle": "bronze-metallic-opaque-pctg-pro-ams-compatible",
+      "title": "Bronze Metallic Opaque PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/bronze-metallic-opaque-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43517365944381",
+          "sku": "742259872693",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7976710766653",
+      "handle": "bright-white-asa-filament-ams-compatible",
+      "title": "Bright White ASA Filament AMS Compatible",
+      "type": "ASA Filament",
+      "url": "https://atomicfilament.com/products/bright-white-asa-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43532082872381",
+          "sku": "742259872747",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7998081466429",
+      "handle": "translucent-sapphire-blue-pctg-pro-ams-compatible",
+      "title": "Translucent Sapphire Blue PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-sapphire-blue-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43570215780413",
+          "sku": "742259872808",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8014044397629",
+      "handle": "translucent-neon-yellow-uv-reactive-pctg-pro-ams-compatible",
+      "title": "Translucent Neon Yellow UV Reactive PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-neon-yellow-uv-reactive-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43627048009789",
+          "sku": "742259872761",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8014064943165",
+      "handle": "translucent-neon-green-uv-reactive-pctg-pro-ams-compatible",
+      "title": "Translucent Extreme Neon Green UV Reactive PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-neon-green-uv-reactive-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43627078877245",
+          "sku": "742259872785",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8033309032509",
+      "handle": "translucent-emerald-green-pctg-pro-ams-compatible",
+      "title": "Translucent Emerald Green PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-emerald-green-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43711195611197",
+          "sku": "742259872822",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8033490370621",
+      "handle": "crystal-clear-natural-petg-pro-2-85mm-1kg",
+      "title": "2.85mm Crystal Clear / Natural PETG PRO Filament (NOT 1.75MM!)",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/crystal-clear-natural-petg-pro-2-85mm-1kg",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43712560037949",
+          "sku": "742259872921",
+          "values": ["2.85mm - 1KG"]
+        }
+      ],
+      "description_diameters": [2.85]
+    },
+    {
+      "id": "8033679867965",
+      "handle": "translucent-bright-orange-pctg-pro-ams-compatible",
+      "title": "Translucent Bright Orange PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-bright-orange-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43712916881469",
+          "sku": "742259872907",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8033703133245",
+      "handle": "hot-pink-opaque-pctg-pro-ams-compatible",
+      "title": "Hot Pink Opaque PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/hot-pink-opaque-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43712944865341",
+          "sku": "742259872938",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8033737244733",
+      "handle": "translucent-rose-gold-metallic-pctg-pro-ams-compatible",
+      "title": "Translucent Rose Gold Metallic PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-rose-gold-metallic-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43712984383549",
+          "sku": "742259872846",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8053110112317",
+      "handle": "translucent-indigo-golden-sparkle-translucent-pctg-pro-ams-compatible",
+      "title": "Indigo Golden Sparkle Translucent PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/translucent-indigo-golden-sparkle-translucent-pctg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43778422014013",
+          "sku": "742259872860",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8094763352125",
+      "handle": "cashmere-petg-pro-ams-compatible",
+      "title": "Cashmere PETG PRO Filament AMS Compatible",
+      "type": "PETG Filament",
+      "url": "https://atomicfilament.com/products/cashmere-petg-pro-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "43906098495549",
+          "sku": "742259872716",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8119115743293",
+      "handle": "bug-eyes-shade-shifting-opaque-pctg-pro-filament-ams-compatible",
+      "title": "Bug Eyes Shade-Shifting PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/bug-eyes-shade-shifting-opaque-pctg-pro-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44539287207997",
+          "sku": "742259871993",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8119334862909",
+      "handle": "groovy-purple-pctg-pro-filament-ams-compatible",
+      "title": "Groovy Purple Shade Shifting  PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/groovy-purple-pctg-pro-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44539626487869",
+          "sku": "742259872976",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8119363960893",
+      "handle": "too-good-to-be-blue-shade-shifting-pctg-pro-filament",
+      "title": "Too Good to be Blue Shade Shifting  PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/too-good-to-be-blue-shade-shifting-pctg-pro-filament",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44539674689597",
+          "sku": "742259872952",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8119440244797",
+      "handle": "mysterious-abyss-pearl-pctg-pro-filament-ams-compatible",
+      "title": "Mysterious Abyss Pearl PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/mysterious-abyss-pearl-pctg-pro-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44539854749757",
+          "sku": "742259872990",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8124531507261",
+      "handle": "reprap-green-pctg-pro-filament-ams-compatible",
+      "title": "RepRap Green PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/reprap-green-pctg-pro-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44556037750845",
+          "sku": "742259873010",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8124559491133",
+      "handle": "neon-yellow-uv-reactive-opaque-pctg-pro-filament-ams-compatible",
+      "title": "Neon Yellow UV Reactive Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/neon-yellow-uv-reactive-opaque-pctg-pro-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44556204474429",
+          "sku": "742259873034",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    }
+  ]
+}

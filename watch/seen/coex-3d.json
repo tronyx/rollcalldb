@@ -1,0 +1,4631 @@
+{
+  "brand": "COEX 3D",
+  "url": "https://www.coex3d.com",
+  "products": [
+    {
+      "id": "7158111830199",
+      "handle": "salsa-red-abs-175mm-1kg",
+      "title": "Salsa Red ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/salsa-red-abs-175mm-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41291787993271",
+          "sku": "CX01-1400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41276016885943",
+          "sku": "CX01-1400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41291788026039",
+          "sku": "CX01-1400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41631663259831",
+          "sku": "CX01-1400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41636498047159",
+          "sku": "CX01-1400-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158112420023",
+      "handle": "natural-pla-175mm-1kg",
+      "title": "Natural PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/natural-pla-175mm-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41294745469111",
+          "sku": "CX02-0100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41276017442999",
+          "sku": "CX02-0100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41294745501879",
+          "sku": "CX02-0100-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41294745534647",
+          "sku": "CX02-0100-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41294745567415",
+          "sku": "CX02-0100-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41294745632951",
+          "sku": "CX02-0100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41294745665719",
+          "sku": "CX02-0100-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41294745698487",
+          "sku": "CX02-0100-30-9LB",
+          "values": ["2.85mm", "9lb"]
+        },
+        {
+          "id": "41294745731255",
+          "sku": "CX02-0100-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158112616631",
+      "handle": "white-pla",
+      "title": "White PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/white-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41297286627511",
+          "sku": "CX02-0200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41276017803447",
+          "sku": "CX02-0200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41297286660279",
+          "sku": "CX02-0200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41297286693047",
+          "sku": "CX02-0200-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41297286725815",
+          "sku": "CX02-0200-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41297286758583",
+          "sku": "CX02-0200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41297286791351",
+          "sku": "CX02-0200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41297286824119",
+          "sku": "CX02-0200-30-9LB",
+          "values": ["2.85mm", "9lb"]
+        },
+        {
+          "id": "41297286856887",
+          "sku": "CX02-0200-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "53979774288236",
+          "sku": "CX02-0200-30-22LB",
+          "values": ["2.85mm", "22lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158112911543",
+      "handle": "magenta-pink-pla",
+      "title": "Magenta Pink PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/magenta-pink-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41297049092279",
+          "sku": "CX02-1200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41276018098359",
+          "sku": "CX02-1200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41297049125047",
+          "sku": "CX02-1200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41297049157815",
+          "sku": "CX02-1200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41297049190583",
+          "sku": "CX02-1200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158113271991",
+      "handle": "taxicab-yellow-pla",
+      "title": "Taxicab Yellow PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/taxicab-yellow-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41294764802231",
+          "sku": "CX02-3600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41276018458807",
+          "sku": "CX02-3600-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41294764834999",
+          "sku": "CX02-3600-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41294764966071",
+          "sku": "CX02-3600-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41294764998839",
+          "sku": "CX02-3600-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158113534135",
+      "handle": "neon-green-pla",
+      "title": "Neon Green PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/neon-green-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41294751105207",
+          "sku": "CX02-4100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41276018720951",
+          "sku": "CX02-4100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41294751137975",
+          "sku": "CX02-4100-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41294751203511",
+          "sku": "CX02-4100-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41294751269047",
+          "sku": "CX02-4100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41294751301815",
+          "sku": "CX02-4100-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41297167188151",
+          "sku": "CX02-4100-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "67836367044972",
+          "sku": "CX02-4100-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158113992887",
+      "handle": "stone-gray-pla",
+      "title": "Stone Gray PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/stone-gray-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41294758740151",
+          "sku": "CX02-7200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41276019179703",
+          "sku": "CX02-7200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41294758772919",
+          "sku": "CX02-7200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41294758805687",
+          "sku": "CX02-7200-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41294758838455",
+          "sku": "CX02-7200-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41297189699767",
+          "sku": "CX02-7200-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        },
+        {
+          "id": "41294758903991",
+          "sku": "CX02-7200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41294758936759",
+          "sku": "CX02-7200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41294759002295",
+          "sku": "CX02-7200-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "41765084364983",
+          "sku": "CX02-7200-30-18LB",
+          "values": ["2.85mm", "18lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158114058423",
+      "handle": "metallic-silver-pla",
+      "title": "Metallic Silver PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/metallic-silver-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41297094213815",
+          "sku": "CX02-7500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41276019245239",
+          "sku": "CX02-7500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41297094246583",
+          "sku": "CX02-7500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41297094279351",
+          "sku": "CX02-7500-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41297094312119",
+          "sku": "CX02-7500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41297094344887",
+          "sku": "CX02-7500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41331802702007",
+          "sku": "CX02-7500-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158115336375",
+      "handle": "midnight-blue-abs",
+      "title": "Midnight Blue ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/midnight-blue-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276021145783",
+          "sku": "CX01-5900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279440421047",
+          "sku": "CX01-5900-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158115696823",
+      "handle": "scarlet-red-pla-prime",
+      "title": "Scarlet Red PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/scarlet-red-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276021506231",
+          "sku": "CX08-1500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279444910263",
+          "sku": "CX08-1500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279444877495",
+          "sku": "CX08-1500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279444943031",
+          "sku": "CX08-1500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158115958967",
+      "handle": "white-petg",
+      "title": "White PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/white-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276021768375",
+          "sku": "CX13-0200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279446745271",
+          "sku": "CX13-0200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279446778039",
+          "sku": "CX13-0200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41297272438967",
+          "sku": "CX13-0200-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41279446810807",
+          "sku": "CX13-0200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279446843575",
+          "sku": "CX13-0200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279446876343",
+          "sku": "CX13-0200-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158116057271",
+      "handle": "natural-petg",
+      "title": "Natural PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/natural-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279442092215",
+          "sku": "CX13-0100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279442124983",
+          "sku": "CX13-0100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41276021866679",
+          "sku": "CX13-0100-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279442157751",
+          "sku": "CX13-0100-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41297161322679",
+          "sku": "CX13-0100-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279442223287",
+          "sku": "CX13-0100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279442288823",
+          "sku": "CX13-0100-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279442190519",
+          "sku": "CX13-0100-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158116090039",
+      "handle": "gunmetal-gray-petg",
+      "title": "Gunmetal Gray PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/gunmetal-gray-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276021899447",
+          "sku": "CX13-0400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41296888266935",
+          "sku": "CX13-0400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279438848183",
+          "sku": "CX13-0400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279438815415",
+          "sku": "CX13-0400-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41296885186743",
+          "sku": "CX13-0400-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279438880951",
+          "sku": "CX13-0400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279438913719",
+          "sku": "CX13-0400-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41296891281591",
+          "sku": "CX13-0400-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158116155575",
+      "handle": "black-petg",
+      "title": "Black PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/black-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279436030135",
+          "sku": "CX13-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279436062903",
+          "sku": "CX13-0300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41276021964983",
+          "sku": "CX13-0300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279436095671",
+          "sku": "CX13-0300-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41296613966007",
+          "sku": "CX13-0300-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279436161207",
+          "sku": "CX13-0300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279436193975",
+          "sku": "CX13-0300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279436128439",
+          "sku": "CX13-0300-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158116352183",
+      "handle": "stealth-gray-petg",
+      "title": "Stealth Gray PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/stealth-gray-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276022161591",
+          "sku": "CX13-0350-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279445106871",
+          "sku": "CX13-0350-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279445074103",
+          "sku": "CX13-0350-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279445139639",
+          "sku": "CX13-0350-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279445172407",
+          "sku": "CX13-0350-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158116417719",
+      "handle": "pumpkin-orange-pla",
+      "title": "Pumpkin Orange PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/pumpkin-orange-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276022227127",
+          "sku": "CX02-2800-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279443140791",
+          "sku": "CX02-2800-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279443173559",
+          "sku": "CX02-2800-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279443206327",
+          "sku": "CX02-2800-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279443239095",
+          "sku": "CX02-2800-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158120644791",
+      "handle": "cobalt-blue-abs-prime",
+      "title": "Cobalt Blue ABS Prime",
+      "type": "ABS Prime",
+      "url": "https://www.coex3d.com/products/cobalt-blue-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276026978487",
+          "sku": "CX09-5500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158122938551",
+      "handle": "translucent-blood-red-pla-prime",
+      "title": "Translucent Blood Red PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/translucent-blood-red-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276029632695",
+          "sku": "CX08-1600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41297266442423",
+          "sku": "CX08-1600-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279446155447",
+          "sku": "CX08-1600-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279446188215",
+          "sku": "CX08-1600-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279446220983",
+          "sku": "CX08-1600-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158124478647",
+      "handle": "coex-next-1-75mm",
+      "title": "C♻EXNext 1.75mm",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/coex-next-1-75mm",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276032680119",
+          "sku": "CX02-0001-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158126084279",
+      "handle": "natural-coexnylex-unfilled-nylon",
+      "title": "Natural COEXNylex™ Unfilled Nylon",
+      "type": "Nylon",
+      "url": "https://www.coex3d.com/products/natural-coexnylex-unfilled-nylon",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276034711735",
+          "sku": "CX21-0100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279441469623",
+          "sku": "CX21-0100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7158126706871",
+      "handle": "black-coexnylex-unfilled-nylon",
+      "title": "Black COEXNylex™ Unfilled Nylon",
+      "type": "Nylon",
+      "url": "https://www.coex3d.com/products/black-coexnylex-unfilled-nylon",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41276035629239",
+          "sku": "CX21-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279435997367",
+          "sku": "CX21-0300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198089399",
+      "handle": "aqua-blue-abs",
+      "title": "Aqua Blue ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/aqua-blue-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279434588343",
+          "sku": "CX01-5200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279434621111",
+          "sku": "CX01-5200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41385095659703",
+          "sku": "CX01-5200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41385095692471",
+          "sku": "CX01-5200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "43131707031735",
+          "sku": "CX01-5200-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198122167",
+      "handle": "aqua-blue-pla",
+      "title": "Aqua Blue PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/aqua-blue-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279434653879",
+          "sku": "CX02-5200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279434686647",
+          "sku": "CX02-5200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279434719415",
+          "sku": "CX02-5200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279434752183",
+          "sku": "CX02-5200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279434784951",
+          "sku": "CX02-5200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198220471",
+      "handle": "banana-yellow-petg",
+      "title": "Banana Yellow PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/banana-yellow-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279434817719",
+          "sku": "CX13-3400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279434850487",
+          "sku": "CX13-3400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279434883255",
+          "sku": "CX13-3400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279434916023",
+          "sku": "CX13-3400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279434948791",
+          "sku": "CX13-3400-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198253239",
+      "handle": "black-abs-prime",
+      "title": "Black ABS Prime",
+      "type": "ABS Prime",
+      "url": "https://www.coex3d.com/products/black-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41296604561591",
+          "sku": "CX09-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41296603971767",
+          "sku": "CX09-0300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279435079863",
+          "sku": "CX09-0300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279435178167",
+          "sku": "CX09-0300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279435210935",
+          "sku": "CX09-0300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41765069062327",
+          "sku": "CX09-0300-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "42088423915703",
+          "sku": "CX09-0300-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198318775",
+      "handle": "black-abs",
+      "title": "Black ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/black-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279435342007",
+          "sku": "CX01-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279435374775",
+          "sku": "CX01-0300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41280557613239",
+          "sku": "CX01-0300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41280557646007",
+          "sku": "CX01-0300-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        },
+        {
+          "id": "41280557711543",
+          "sku": "CX01-0300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41280557744311",
+          "sku": "CX01-0300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41280557842615",
+          "sku": "CX01-0300-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "41296599351479",
+          "sku": "CX01-0300-30-8LB",
+          "values": ["2.85mm", "8lb"]
+        },
+        {
+          "id": "41973564211383",
+          "sku": "CX01-0300-30-22LB",
+          "values": ["2.85mm", "22lb"]
+        },
+        {
+          "id": "42335420743863",
+          "sku": "CX01-0300-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "43131670724791",
+          "sku": "CX01-0300-18-22LB",
+          "values": ["1.75mm", "22lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198548151",
+      "handle": "black-pla-prime",
+      "title": "Black PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/black-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279436259511",
+          "sku": "CX08-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279436292279",
+          "sku": "CX08-0300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279436325047",
+          "sku": "CX08-0300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279436357815",
+          "sku": "CX08-0300-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        },
+        {
+          "id": "41279436226743",
+          "sku": "CX08-0300-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279436423351",
+          "sku": "CX08-0300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279436456119",
+          "sku": "CX08-0300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41296626712759",
+          "sku": "CX08-0300-30-8LB",
+          "values": ["2.85mm", "8lb"]
+        },
+        {
+          "id": "41279436390583",
+          "sku": "CX08-0300-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "53341506699628",
+          "sku": "CX08-0300-30-22LB",
+          "values": ["2.85mm", "22lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198646455",
+      "handle": "blueberry-petg",
+      "title": "Blueberry PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/blueberry-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279436619959",
+          "sku": "CX13-5700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41403782004919",
+          "sku": "CX13-5700-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279436652727",
+          "sku": "CX13-5700-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279436685495",
+          "sku": "CX13-5700-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279436718263",
+          "sku": "CX13-5700-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198679223",
+      "handle": "bone-brown-pla",
+      "title": "Bone Brown PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/bone-brown-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279436751031",
+          "sku": "CX02-0500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279436816567",
+          "sku": "CX02-0500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279436783799",
+          "sku": "CX02-0500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41296678879415",
+          "sku": "CX02-0500-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279436849335",
+          "sku": "CX02-0500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279436882103",
+          "sku": "CX02-0500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41296685170871",
+          "sku": "CX02-0500-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198711991",
+      "handle": "cobalt-blue-abs",
+      "title": "Cobalt Blue ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/cobalt-blue-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279436914871",
+          "sku": "CX01-5500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279436947639",
+          "sku": "CX01-5500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279436980407",
+          "sku": "CX01-5500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279437013175",
+          "sku": "CX01-5500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41296690905271",
+          "sku": "CX01-5500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198744759",
+      "handle": "cobalt-blue-petg",
+      "title": "Cobalt Blue PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/cobalt-blue-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279437078711",
+          "sku": "CX13-5500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279437111479",
+          "sku": "CX13-5500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279437045943",
+          "sku": "CX13-5500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41296702963895",
+          "sku": "CX13-5500-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41296698474679",
+          "sku": "CX13-5500-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279437144247",
+          "sku": "CX13-5500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279437177015",
+          "sku": "CX13-5500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41296705814711",
+          "sku": "CX13-5500-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198777527",
+      "handle": "cobalt-blue-pla",
+      "title": "Cobalt Blue PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/cobalt-blue-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279437275319",
+          "sku": "CX02-5500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279437308087",
+          "sku": "CX02-5500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279437209783",
+          "sku": "CX02-5500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279437242551",
+          "sku": "CX02-5500-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279437340855",
+          "sku": "CX02-5500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279437406391",
+          "sku": "CX02-5500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279437373623",
+          "sku": "CX02-5500-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198810295",
+      "handle": "cobalt-blue-pla-prime",
+      "title": "Cobalt Blue PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/cobalt-blue-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279437439159",
+          "sku": "CX08-5500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279437471927",
+          "sku": "CX08-5500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279437504695",
+          "sku": "CX08-5500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7159198843063",
+      "handle": "construction-yellow-pla",
+      "title": "Construction Yellow PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/construction-yellow-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279437537463",
+          "sku": "CX02-3900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279437570231",
+          "sku": "CX02-3900-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279437602999",
+          "sku": "CX02-3900-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279437635767",
+          "sku": "CX02-3900-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279437668535",
+          "sku": "CX02-3900-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "41279437701303",
+          "sku": "CX02-3900-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41296719478967",
+          "sku": "CX02-3900-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198875831",
+      "handle": "desert-tan-pla",
+      "title": "Desert Tan PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/desert-tan-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279437734071",
+          "sku": "CX02-0600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279437766839",
+          "sku": "CX02-0600-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279437799607",
+          "sku": "CX02-0600-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279437832375",
+          "sku": "CX02-0600-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279437865143",
+          "sku": "CX02-0600-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159198908599",
+      "handle": "desert-tan-pla-prime",
+      "title": "Desert Tan PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/desert-tan-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279437897911",
+          "sku": "CX08-0600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7159198974135",
+      "handle": "flame-retardant-black-abs",
+      "title": "Flame Retardant Black ABS",
+      "type": "Flame Retardant ABS",
+      "url": "https://www.coex3d.com/products/flame-retardant-black-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279438028983",
+          "sku": "CX16-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279437963447",
+          "sku": "CX16-0300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279437996215",
+          "sku": "CX16-0300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279438061751",
+          "sku": "CX16-0300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "51832442323308",
+          "sku": "CX16-0300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199006903",
+      "handle": "forest-green-petg",
+      "title": "Forest Green PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/forest-green-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279438192823",
+          "sku": "CX13-4900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279438127287",
+          "sku": "CX13-4900-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279438160055",
+          "sku": "CX13-4900-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279438225591",
+          "sku": "CX13-4900-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279438258359",
+          "sku": "CX13-4900-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199039671",
+      "handle": "gamer-green-chartreuse-pla",
+      "title": "Gamer Green (Chartreuse) PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/gamer-green-chartreuse-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279438389431",
+          "sku": "CX02-4200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41296748642487",
+          "sku": "CX02-4200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279438356663",
+          "sku": "CX02-4200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41296744186039",
+          "sku": "CX02-4200-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279438422199",
+          "sku": "CX02-4200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279438454967",
+          "sku": "CX02-4200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199072439",
+      "handle": "glow-green-pla",
+      "title": "Glow in the Dark Green PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/glow-green-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279438553271",
+          "sku": "CX02-4000-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279438586039",
+          "sku": "CX02-4000-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279438487735",
+          "sku": "CX02-4000-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279438618807",
+          "sku": "CX02-4000-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279438520503",
+          "sku": "CX02-4000-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199105207",
+      "handle": "green-bay-green-pla",
+      "title": "Green Bay Green PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/green-bay-green-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279438684343",
+          "sku": "CX02-4800-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279438717111",
+          "sku": "CX02-4800-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279438651575",
+          "sku": "CX02-4800-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279438749879",
+          "sku": "CX02-4800-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279438782647",
+          "sku": "CX02-4800-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41296880926903",
+          "sku": "CX02-4800-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "53784334893420",
+          "sku": "CX02-4800-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199170743",
+      "handle": "iced-amethyst-pla",
+      "title": "Iced Amethyst PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/iced-amethyst-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279438979255",
+          "sku": "CX02-6300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279439012023",
+          "sku": "CX02-6300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279438946487",
+          "sku": "CX02-6300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279439044791",
+          "sku": "CX02-6300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279439077559",
+          "sku": "CX02-6300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199203511",
+      "handle": "inferno-orange-abs",
+      "title": "Inferno Orange ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/inferno-orange-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279439143095",
+          "sku": "CX01-2700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279439175863",
+          "sku": "CX01-2700-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279439110327",
+          "sku": "CX01-2700-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41296998629559",
+          "sku": "CX01-2700-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199269047",
+      "handle": "inferno-orange-pla",
+      "title": "Inferno Orange PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/inferno-orange-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279439241399",
+          "sku": "CX02-2700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279439274167",
+          "sku": "CX02-2700-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279439306935",
+          "sku": "CX02-2700-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279439339703",
+          "sku": "CX02-2700-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279439372471",
+          "sku": "CX02-2700-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199301815",
+      "handle": "legion-grey-pla",
+      "title": "Legion Gray PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/legion-grey-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279439405239",
+          "sku": "CX02-7100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41417056616631",
+          "sku": "CX02-7100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279439438007",
+          "sku": "CX02-7100-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279439470775",
+          "sku": "CX02-7100-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        },
+        {
+          "id": "41279439503543",
+          "sku": "CX02-7100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279439536311",
+          "sku": "CX02-7100-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "41680784883895",
+          "sku": "CX02-7100-30-22LB",
+          "values": ["2.85mm", "22lb"]
+        },
+        {
+          "id": "41885171679415",
+          "sku": "CX02-7100-30-8LB",
+          "values": ["2.85mm", "8lb"]
+        },
+        {
+          "id": "41939988381879",
+          "sku": "CX02-7100-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "52590006075756",
+          "sku": "CX02-7100-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199334583",
+      "handle": "lemon-yellow-abs",
+      "title": "Lemon Yellow ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/lemon-yellow-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279439569079",
+          "sku": "CX01-3500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279439601847",
+          "sku": "CX01-3500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279439634615",
+          "sku": "CX01-3500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41656573919415",
+          "sku": "CX01-3500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199400119",
+      "handle": "lilac-purple-pla",
+      "title": "Lilac Purple PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/lilac-purple-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279439700151",
+          "sku": "CX02-6500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41297037263031",
+          "sku": "CX02-6500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279439732919",
+          "sku": "CX02-6500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199432887",
+      "handle": "maroon-red-pla",
+      "title": "Maroon Red PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/maroon-red-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279439798455",
+          "sku": "CX02-1900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279439831223",
+          "sku": "CX02-1900-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279439765687",
+          "sku": "CX02-1900-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279439863991",
+          "sku": "CX02-1900-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279439896759",
+          "sku": "CX02-1900-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199465655",
+      "handle": "metallic-gunmetal-silver-pla",
+      "title": "Metallic Gunmetal Silver PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/metallic-gunmetal-silver-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279439995063",
+          "sku": "CX02-7700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279440060599",
+          "sku": "CX02-7700-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279439962295",
+          "sku": "CX02-7700-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279440093367",
+          "sku": "CX02-7700-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41279440027831",
+          "sku": "CX02-7700-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279440158903",
+          "sku": "CX02-7700-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279440191671",
+          "sku": "CX02-7700-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279440126135",
+          "sku": "CX02-7700-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "41739115823287",
+          "sku": "CX02-7700-30-9LB",
+          "values": ["2.85mm", "9lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199498423",
+      "handle": "metallic-gunmetal-silver-pla-prime",
+      "title": "Metallic Gunmetal Silver PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/metallic-gunmetal-silver-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279439929527",
+          "sku": "CX08-7700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41297083891895",
+          "sku": "CX08-7700-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41297083924663",
+          "sku": "CX08-7700-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41297083957431",
+          "sku": "CX08-7700-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41297083859127",
+          "sku": "CX08-7700-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7159199531191",
+      "handle": "metallic-silver-abs",
+      "title": "Metallic Silver ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/metallic-silver-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279440224439",
+          "sku": "CX01-7500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279440257207",
+          "sku": "CX01-7500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279440289975",
+          "sku": "CX01-7500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199596727",
+      "handle": "metallic-silver-abs-prime",
+      "title": "Metallic Silver ABS Prime",
+      "type": "ABS Prime",
+      "url": "https://www.coex3d.com/products/metallic-silver-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279440355511",
+          "sku": "CX09-7500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41297088643255",
+          "sku": "CX09-7500-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199629495",
+      "handle": "metallic-silver-pla-prime",
+      "title": "Metallic Silver PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/metallic-silver-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279440388279",
+          "sku": "CX08-7500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7159199662263",
+      "handle": "natural-abs",
+      "title": "Natural ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/natural-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279440519351",
+          "sku": "CX01-0100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279440552119",
+          "sku": "CX01-0100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279440584887",
+          "sku": "CX01-0100-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41297150967991",
+          "sku": "CX01-0100-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279440650423",
+          "sku": "CX01-0100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279440683191",
+          "sku": "CX01-0100-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279440715959",
+          "sku": "CX01-0100-30-8LB",
+          "values": ["2.85mm", "8lb"]
+        },
+        {
+          "id": "41279440617655",
+          "sku": "CX01-0100-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159199727799",
+      "handle": "natural-abs-prime",
+      "title": "Natural ABS Prime",
+      "type": "ABS Prime",
+      "url": "https://www.coex3d.com/products/natural-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279440912567",
+          "sku": "CX09-0100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279440945335",
+          "sku": "CX09-0100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41297155195063",
+          "sku": "CX09-0100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41297155555511",
+          "sku": "CX09-0100-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "54080791806316",
+          "sku": "CX09-0100-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200022711",
+      "handle": "natural-pla-prime",
+      "title": "Natural PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/natural-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279442256055",
+          "sku": "CX08-0100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279442321591",
+          "sku": "CX08-0100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279442354359",
+          "sku": "CX08-0100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279442387127",
+          "sku": "CX08-0100-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41297162272951",
+          "sku": "CX08-0100-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200088247",
+      "handle": "navy-blue-pla",
+      "title": "Navy Blue PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/navy-blue-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279442518199",
+          "sku": "CX02-5600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41297165385911",
+          "sku": "CX02-5600-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279442550967",
+          "sku": "CX02-5600-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279442583735",
+          "sku": "CX02-5600-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279442616503",
+          "sku": "CX02-5600-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200121015",
+      "handle": "ocean-blue-pla",
+      "title": "Ocean Blue PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/ocean-blue-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279442649271",
+          "sku": "CX02-5300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279442682039",
+          "sku": "CX02-5300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279442714807",
+          "sku": "CX02-5300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279442747575",
+          "sku": "CX02-5300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279442780343",
+          "sku": "CX02-5300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41297167974583",
+          "sku": "CX02-5300-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "67836346532204",
+          "sku": "CX02-5300-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200153783",
+      "handle": "olive-drab-green-pla",
+      "title": "Olive Drab Green PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/olive-drab-green-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279442813111",
+          "sku": "CX02-4600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279442845879",
+          "sku": "CX02-4600-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279442878647",
+          "sku": "CX02-4600-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279442911415",
+          "sku": "CX02-4600-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279442944183",
+          "sku": "CX02-4600-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200186551",
+      "handle": "plum-purple-pla",
+      "title": "Plum Purple PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/plum-purple-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279442976951",
+          "sku": "CX02-6400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41297170563255",
+          "sku": "CX02-6400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279443009719",
+          "sku": "CX02-6400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279443042487",
+          "sku": "CX02-6400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279443075255",
+          "sku": "CX02-6400-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200252087",
+      "handle": "raspberry-petg",
+      "title": "Raspberry PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/raspberry-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279443271863",
+          "sku": "CX13-1300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41636497555639",
+          "sku": "CX13-1300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279443304631",
+          "sku": "CX13-1300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41297172234423",
+          "sku": "CX13-1300-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41279443337399",
+          "sku": "CX13-1300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279443370167",
+          "sku": "CX13-1300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200284855",
+      "handle": "rust-orange-petg",
+      "title": "Rust Orange PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/rust-orange-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279443402935",
+          "sku": "CX13-2600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279443435703",
+          "sku": "CX13-2600-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279443468471",
+          "sku": "CX13-2600-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279443501239",
+          "sku": "CX13-2600-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279443534007",
+          "sku": "CX13-2600-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200350391",
+      "handle": "salsa-red-pla",
+      "title": "Salsa Red PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/salsa-red-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41291782226103",
+          "sku": "CX02-1400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279444222135",
+          "sku": "CX02-1400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41291782258871",
+          "sku": "CX02-1400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41291782389943",
+          "sku": "CX02-1400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41291782422711",
+          "sku": "CX02-1400-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "51717055971692",
+          "sku": "CX02-1400-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "67836348301676",
+          "sku": "CX02-1400-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200415927",
+      "handle": "salsa-red-abs-prime",
+      "title": "Salsa Red ABS Prime",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/salsa-red-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279444254903",
+          "sku": "CX09-1400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279444287671",
+          "sku": "CX09-1400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41397290401975",
+          "sku": "CX09-1400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200448695",
+      "handle": "salsa-red-petg",
+      "title": "Salsa Red PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/salsa-red-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279444385975",
+          "sku": "CX13-1400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279444418743",
+          "sku": "CX13-1400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279444320439",
+          "sku": "CX13-1400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279444353207",
+          "sku": "CX13-1400-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279444484279",
+          "sku": "CX13-1400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279444451511",
+          "sku": "CX13-1400-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279444517047",
+          "sku": "CX13-1400-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200481463",
+      "handle": "scarlet-red-petg",
+      "title": "Scarlet Red PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/scarlet-red-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279444549815",
+          "sku": "CX13-1500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279444582583",
+          "sku": "CX13-1500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279444615351",
+          "sku": "CX13-1500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279444648119",
+          "sku": "CX13-1500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279444680887",
+          "sku": "CX13-1500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200514231",
+      "handle": "scarlet-red-pla",
+      "title": "Scarlet Red PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/scarlet-red-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279444746423",
+          "sku": "CX02-1500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279444779191",
+          "sku": "CX02-1500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279444713655",
+          "sku": "CX02-1500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41790075470007",
+          "sku": "CX02-1500-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41279444844727",
+          "sku": "CX02-1500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279444811959",
+          "sku": "CX02-1500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41297180426423",
+          "sku": "CX02-1500-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "53208987664748",
+          "sku": "CX02-1500-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200546999",
+      "handle": "shamrock-green-abs",
+      "title": "Shamrock Green ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/shamrock-green-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279444975799",
+          "sku": "CX01-4500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279445008567",
+          "sku": "CX01-4500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279445041335",
+          "sku": "CX01-4500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200579767",
+      "handle": "stone-gray-abs",
+      "title": "Stone Gray  ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/stone-gray-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279445205175",
+          "sku": "CX01-7200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279445336247",
+          "sku": "CX01-7200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279445237943",
+          "sku": "CX01-7200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279445270711",
+          "sku": "CX01-7200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279445303479",
+          "sku": "CX01-7200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "42659170713783",
+          "sku": "CX01-7200-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200612535",
+      "handle": "taxicab-yellow-pla-prime",
+      "title": "Taxicab Yellow PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/taxicab-yellow-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279445369015",
+          "sku": "CX08-3600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279445401783",
+          "sku": "CX08-3600-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7159200874679",
+      "handle": "translucent-blood-red-pla",
+      "title": "Translucent Blood Red PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/translucent-blood-red-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279446024375",
+          "sku": "CX02-1600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41297265066167",
+          "sku": "CX02-1600-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279446057143",
+          "sku": "CX02-1600-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279446089911",
+          "sku": "CX02-1600-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279446122679",
+          "sku": "CX02-1600-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159200907447",
+      "handle": "white-abs",
+      "title": "White ABS",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/white-abs",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279446286519",
+          "sku": "CX01-0200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279446319287",
+          "sku": "CX01-0200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41279446352055",
+          "sku": "CX01-0200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279446384823",
+          "sku": "CX01-0200-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        },
+        {
+          "id": "41279446253751",
+          "sku": "CX01-0200-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41279446450359",
+          "sku": "CX01-0200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279446483127",
+          "sku": "CX01-0200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41279446417591",
+          "sku": "CX01-0200-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7159201005751",
+      "handle": "white-pla-prime",
+      "title": "White PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/white-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41279446909111",
+          "sku": "CX08-0200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41279446941879",
+          "sku": "CX08-0200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41279446974647",
+          "sku": "CX08-0200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41279447007415",
+          "sku": "CX08-0200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41937609490615",
+          "sku": "CX08-0200-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7164586000567",
+      "handle": "black-pla",
+      "title": "Black PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/black-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41299712409783",
+          "sku": "CX02-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41299712442551",
+          "sku": "CX02-0300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41299712475319",
+          "sku": "CX02-0300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41839776465079",
+          "sku": "CX02-0300-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        },
+        {
+          "id": "41299712377015",
+          "sku": "CX02-0300-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41299717095607",
+          "sku": "CX02-0300-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        },
+        {
+          "id": "41299712573623",
+          "sku": "CX02-0300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41299712606391",
+          "sku": "CX02-0300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41299712639159",
+          "sku": "CX02-0300-30-8LB",
+          "values": ["2.85mm", "8lb"]
+        },
+        {
+          "id": "41299712540855",
+          "sku": "CX02-0300-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "41680401334455",
+          "sku": "CX02-0300-30-22LB",
+          "values": ["2.85mm", "22lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7173216567479",
+      "handle": "green-bay-yellow-pla",
+      "title": "Green Bay Yellow PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/green-bay-yellow-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41331681951927",
+          "sku": "CX02-3700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41331681919159",
+          "sku": "CX02-3700-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41331681984695",
+          "sku": "CX02-3700-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41331682017463",
+          "sku": "CX02-3700-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41331682050231",
+          "sku": "CX02-3700-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "67836356198764",
+          "sku": "CX02-3700-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7173228888247",
+      "handle": "army-green-pla",
+      "title": "Army Green PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/army-green-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41331730874551",
+          "sku": "CX02-4400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41331730841783",
+          "sku": "CX02-4400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41331730907319",
+          "sku": "CX02-4400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41331730940087",
+          "sku": "CX02-4400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "52373324595564",
+          "sku": "CX02-4400-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7173256577207",
+      "handle": "pumpkin-orange-pla-prime",
+      "title": "Pumpkin Orange PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/pumpkin-orange-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41331854442679",
+          "sku": "CX08-2800-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41331854475447",
+          "sku": "CX08-2800-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41331854508215",
+          "sku": "CX08-2800-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7178233741495",
+      "handle": "army-green-pla-prime",
+      "title": "Army Green PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/army-green-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41355022434487",
+          "sku": "CX08-4400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7178234265783",
+      "handle": "lilac-purple-pla-prime",
+      "title": "Lilac Purple PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/lilac-purple-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41355025645751",
+          "sku": "CX08-6500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41355029250231",
+          "sku": "CX08-6500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41355029282999",
+          "sku": "CX08-6500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41355029315767",
+          "sku": "CX08-6500-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "41355029348535",
+          "sku": "CX08-6500-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7229255680183",
+      "handle": "green-bay-yellow-pla-prime",
+      "title": "Green Bay Yellow PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/green-bay-yellow-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41536050954423",
+          "sku": "CX08-3700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "51717222105452",
+          "sku": "CX08-3700-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7235574792375",
+      "handle": "white-abs-prime",
+      "title": "White ABS  Prime",
+      "type": "ABS",
+      "url": "https://www.coex3d.com/products/white-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41554742935735",
+          "sku": "CX09-0200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41597711548599",
+          "sku": "CX09-0200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41554743099575",
+          "sku": "CX09-0200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41738599858359",
+          "sku": "CX09-0200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "41554745000119",
+          "sku": "CX09-0200-30-8LB",
+          "values": ["2.85mm", "8lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7239148634295",
+      "handle": "galaxy-blue-pla",
+      "title": "Galaxy Blue PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/galaxy-blue-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41567365693623",
+          "sku": "CX02-5100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41567365726391",
+          "sku": "CX02-5100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41885170630839",
+          "sku": "CX02-5100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7239148961975",
+      "handle": "glacier-blue-pla",
+      "title": "Glacier Blue PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/glacier-blue-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41567366512823",
+          "sku": "CX02-5400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41567366545591",
+          "sku": "CX02-5400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41567366873271",
+          "sku": "CX02-5400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7239149093047",
+      "handle": "chocolate-brown-pla",
+      "title": "Chocolate Brown PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/chocolate-brown-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41567366906039",
+          "sku": "CX02-0700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41567366938807",
+          "sku": "CX02-0700-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7243359420599",
+      "handle": "stone-gray-pla-prime",
+      "title": "Stone Gray PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/stone-gray-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41584232202423",
+          "sku": "CX08-7200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41584232267959",
+          "sku": "CX08-7200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41584232300727",
+          "sku": "CX08-7200-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "52008838201708",
+          "sku": "CX08-7200-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7252790182071",
+      "handle": "inferno-orange-abs-prime",
+      "title": "Inferno Orange ABS Prime",
+      "type": "ABS Prime",
+      "url": "https://www.coex3d.com/products/inferno-orange-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41616624287927",
+          "sku": "CX09-2700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41616624320695",
+          "sku": "CX09-2700-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7261577052343",
+      "handle": "milkshake-pink-petg",
+      "title": "Milkshake Pink PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/milkshake-pink-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41637495996599",
+          "sku": "CX13-1100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41637496029367",
+          "sku": "CX13-1100-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7269833703607",
+      "handle": "lemon-yellow-abs-prime",
+      "title": "Lemon Yellow ABS Prime",
+      "type": "ABS Prime",
+      "url": "https://www.coex3d.com/products/lemon-yellow-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41660861317303",
+          "sku": "CX09-3500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7270187073719",
+      "handle": "construction-yellow-pla-prime",
+      "title": "Construction Yellow PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/construction-yellow-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41661676617911",
+          "sku": "CX08-3900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "51945087435116",
+          "sku": "CX08-3900-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "7283937673399",
+      "handle": "stone-grey-petg",
+      "title": "Stone Gray PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/stone-grey-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41695897288887",
+          "sku": "CX13-7200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41743878684855",
+          "sku": "CX13-7200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41743877996727",
+          "sku": "CX13-7200-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41934480769207",
+          "sku": "CX13-7200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "42079331418295",
+          "sku": "CX13-7200-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "51810635514220",
+          "sku": "CX13-7200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "52603938472300",
+          "sku": "CX13-7200-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7287135240375",
+      "handle": "pumpkin-orange-petg",
+      "title": "Pumpkin Orange PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/pumpkin-orange-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41703931740343",
+          "sku": "CX13-2800-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41703931773111",
+          "sku": "CX13-2800-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41703931805879",
+          "sku": "CX13-2800-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41703931838647",
+          "sku": "CX13-2800-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41703931871415",
+          "sku": "CX13-2800-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7348543979703",
+      "handle": "white-asa-prime",
+      "title": "White ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/white-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41868041453751",
+          "sku": "CX04-0200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41868041420983",
+          "sku": "CX04-0200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41868041486519",
+          "sku": "CX04-0200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41908207911095",
+          "sku": "CX04-0200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "52635501756780",
+          "sku": "CX04-0200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7348544045239",
+      "handle": "black-asa",
+      "title": "Black ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/black-asa",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41868041584823",
+          "sku": "CX04-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41868041552055",
+          "sku": "CX04-0300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41868041617591",
+          "sku": "CX04-0300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41930123739319",
+          "sku": "CX04-0300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "42018044870839",
+          "sku": "CX04-0300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "42904653103287",
+          "sku": "CX04-0300-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "43209389736119",
+          "sku": "CX04-0300-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7348545388727",
+      "handle": "salsa-red-asa-prime",
+      "title": "Salsa Red ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/salsa-red-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41868052725943",
+          "sku": "CX04-1400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41868052693175",
+          "sku": "CX04-1400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41868052758711",
+          "sku": "CX04-1400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "42177875968183",
+          "sku": "CX04-1400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "42177876230327",
+          "sku": "CX04-1400-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7348545552567",
+      "handle": "inferno-orange-asa-prime",
+      "title": "Inferno Orange ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/inferno-orange-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41868052955319",
+          "sku": "CX04-2700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41868052922551",
+          "sku": "CX04-2700-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41868052988087",
+          "sku": "CX04-2700-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41988498129079",
+          "sku": "CX04-2700-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7348545945783",
+      "handle": "natural-asa-prime",
+      "title": "Natural ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/natural-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41868054397111",
+          "sku": "CX04-0100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41868054364343",
+          "sku": "CX04-0100-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41868054429879",
+          "sku": "CX04-0100-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41930176856247",
+          "sku": "CX04-0100-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41930176921783",
+          "sku": "CX04-0100-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7348546568375",
+      "handle": "lemon-yellow-asa-prime",
+      "title": "Lemon Yellow ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/lemon-yellow-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41868058755255",
+          "sku": "CX04-3500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41868058722487",
+          "sku": "CX04-3500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41868058788023",
+          "sku": "CX04-3500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "42018021310647",
+          "sku": "CX04-3500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "42018026520759",
+          "sku": "CX04-3500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7348546764983",
+      "handle": "cobalt-blue-asa-prime",
+      "title": "Cobalt Blue ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/cobalt-blue-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41868059214007",
+          "sku": "CX04-5500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41868059181239",
+          "sku": "CX04-5500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41868059246775",
+          "sku": "CX04-5500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41930176626871",
+          "sku": "CX04-5500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41930176659639",
+          "sku": "CX04-5500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7348546896055",
+      "handle": "stone-gray-asa-prime",
+      "title": "Stone Gray ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/stone-gray-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41868060360887",
+          "sku": "CX04-7200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41868060328119",
+          "sku": "CX04-7200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41885226205367",
+          "sku": "CX04-7200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41868060393655",
+          "sku": "CX04-7200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41885226238135",
+          "sku": "CX04-7200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7353938542775",
+      "handle": "metallic-silver-asa-prime",
+      "title": "Metallic Silver ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/metallic-silver-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41885220962487",
+          "sku": "CX04-7500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41885220995255",
+          "sku": "CX04-7500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41885221028023",
+          "sku": "CX04-7500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7353938870455",
+      "handle": "aqua-blue-asa-prime",
+      "title": "Aqua Blue ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/aqua-blue-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41885222207671",
+          "sku": "CX04-5200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41885222240439",
+          "sku": "CX04-5200-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41885222895799",
+          "sku": "CX04-5200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41885222273207",
+          "sku": "CX04-5200-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "42018036023479",
+          "sku": "CX04-5200-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "43143288586423",
+          "sku": "CX04-5200-18-8LB",
+          "values": ["1.75mm", "8lb"]
+        },
+        {
+          "id": "51844888559980",
+          "sku": "CX04-5200-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7353939034295",
+      "handle": "shamrock-green-asa-prime",
+      "title": "Shamrock Green ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/shamrock-green-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41885224468663",
+          "sku": "CX04-4500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41885224501431",
+          "sku": "CX04-4500-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41885224534199",
+          "sku": "CX04-4500-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "41930122363063",
+          "sku": "CX04-4500-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "41930122887351",
+          "sku": "CX04-4500-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7361103364279",
+      "handle": "natural-pla-silk",
+      "title": "Frost White PLA+Silk",
+      "type": "PLA+Silk",
+      "url": "https://www.coex3d.com/products/natural-pla-silk",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41908608106679",
+          "sku": "CX03-0260-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41908608139447",
+          "sku": "CX03-0260-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "43500497764535",
+          "sku": "CX03-0260-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "43500098584759",
+          "sku": "CX03-0260-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "42211264823479",
+          "sku": "CX03-0260-18-22LB",
+          "values": ["1.75mm", "22lb"]
+        },
+        {
+          "id": "41914591543479",
+          "sku": "CX03-0260-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "43147214028983",
+          "sku": "CX03-0260-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7361110376631",
+      "handle": "black-chrome-pla-silk",
+      "title": "Black Chrome PLA+Silk",
+      "type": "PLA+Silk",
+      "url": "https://www.coex3d.com/products/black-chrome-pla-silk",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41908627439799",
+          "sku": "CX03-0360-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41908627472567",
+          "sku": "CX03-0360-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "43500508577975",
+          "sku": "CX03-0360-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "43500108611767",
+          "sku": "CX03-0360-18-15LB",
+          "values": ["1.75mm", "15lb"]
+        },
+        {
+          "id": "41914586628279",
+          "sku": "CX03-0360-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "43147211178167",
+          "sku": "CX03-0360-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7361110704311",
+      "handle": "silver-pla-silk",
+      "title": "Silver PLA+Silk",
+      "type": "PLA+Silk",
+      "url": "https://www.coex3d.com/products/silver-pla-silk",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41908627734711",
+          "sku": "CX03-7560-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41908627767479",
+          "sku": "CX03-7560-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41914593542327",
+          "sku": "CX03-7560-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7361112146103",
+      "handle": "gold-pla-silk",
+      "title": "Gold PLA+Silk",
+      "type": "PLA+Silk",
+      "url": "https://www.coex3d.com/products/gold-pla-silk",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41908631863479",
+          "sku": "CX03-7960-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41908631896247",
+          "sku": "CX03-7960-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41914591641783",
+          "sku": "CX03-7960-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7361112670391",
+      "handle": "electric-blue-pla-silk",
+      "title": "Electric Blue PLA+Silk",
+      "type": "PLA+Silk",
+      "url": "https://www.coex3d.com/products/electric-blue-pla-silk",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41908633305271",
+          "sku": "CX03-5560-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41908633338039",
+          "sku": "CX03-5560-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41914590724279",
+          "sku": "CX03-5560-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7361288306871",
+      "handle": "copper-pla-silk",
+      "title": "Copper PLA+Silk",
+      "type": "PLA+Silk",
+      "url": "https://www.coex3d.com/products/copper-pla-silk",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41909278867639",
+          "sku": "CX03-7860-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41909278900407",
+          "sku": "CX03-7860-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41914590363831",
+          "sku": "CX03-7860-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7361292402871",
+      "handle": "lipstick-pink-pla-silk",
+      "title": "Lipstick Pink PLA+Silk",
+      "type": "PLA+Silk",
+      "url": "https://www.coex3d.com/products/lipstick-pink-pla-silk",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41909292204215",
+          "sku": "CX03-1560-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41909292236983",
+          "sku": "CX03-1560-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41914593312951",
+          "sku": "CX03-1560-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7361299972279",
+      "handle": "midnight-blue-asa-prime",
+      "title": "Midnight Blue ASA Prime",
+      "type": "ASA",
+      "url": "https://www.coex3d.com/products/midnight-blue-asa-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "41909336375479",
+          "sku": "CX04-5900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "41909336408247",
+          "sku": "CX04-5900-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "41909336441015",
+          "sku": "CX04-5900-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7419326857399",
+      "handle": "fog-gray-pla",
+      "title": "Fog Gray PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/fog-gray-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "42041959841975",
+          "sku": "CX02-7300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "42041959874743",
+          "sku": "CX02-7300-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "42041959907511",
+          "sku": "CX02-7300-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "42041959940279",
+          "sku": "CX02-7300-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "42041959973047",
+          "sku": "CX02-7300-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "67836345090412",
+          "sku": "CX02-7300-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7462267453623",
+      "handle": "gunmetal-gray-pla",
+      "title": "Gunmetal Gray PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/gunmetal-gray-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "42168030527671",
+          "sku": "CX02-0400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "42168030560439",
+          "sku": "CX02-0400-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "42168030593207",
+          "sku": "CX02-0400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "42168030625975",
+          "sku": "CX02-0400-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "42168030658743",
+          "sku": "CX02-0400-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "67836345516396",
+          "sku": "CX02-0400-18-18LB",
+          "values": ["1.75mm", "18lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7528086831287",
+      "handle": "matte-black-petg",
+      "title": "Matte Black PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/matte-black-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "42384455008439",
+          "sku": "CX13-0900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "42384455139511",
+          "sku": "CX13-0900-18-500G",
+          "values": ["1.75mm", "500g"]
+        },
+        {
+          "id": "42384455172279",
+          "sku": "CX13-0900-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        },
+        {
+          "id": "42384455270583",
+          "sku": "CX13-0900-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        },
+        {
+          "id": "42384455303351",
+          "sku": "CX13-0900-30-5LB",
+          "values": ["2.85mm", "5lb"]
+        },
+        {
+          "id": "52609905000812",
+          "sku": "CX13-0900-30-9LB",
+          "values": ["2.85mm", "9lb"]
+        },
+        {
+          "id": "51784283685228",
+          "sku": "CX13-0900-30-15LB",
+          "values": ["2.85mm", "15lb"]
+        },
+        {
+          "id": "52609967554924",
+          "sku": "CX13-0900-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "7613290545335",
+      "handle": "stone-gray-abs-prime",
+      "title": "Stone Gray ABS Prime",
+      "type": "ABS Prime",
+      "url": "https://www.coex3d.com/products/stone-gray-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "42659183657143",
+          "sku": "CX09-7200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "42659183722679",
+          "sku": "CX09-7200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14731609342316",
+      "handle": "black-coexnylex™-pa6-carbon",
+      "title": "Black COEXNylex™ PA6-CF",
+      "type": "Nylon",
+      "url": "https://www.coex3d.com/products/black-coexnylex™-pa6-carbon",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52018123407724",
+          "sku": "CX23-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "52386765701484",
+          "sku": "CX23-0300-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14758195855724",
+      "handle": "peach-pink-pla",
+      "title": "Peach Pink PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/peach-pink-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52126341497196",
+          "sku": "CX02-1800-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "52126341529964",
+          "sku": "CX02-1800-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14794673586540",
+      "handle": "black-pctg-prime",
+      "title": "Black PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/black-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52477498687852",
+          "sku": "CX15-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "53336470028652",
+          "sku": "CX15-0300-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14794682794348",
+      "handle": "white-pctg-prime",
+      "title": "White PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/white-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52477554852204",
+          "sku": "CX15-0200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14794685514092",
+      "handle": "cobalt-blue-pctg-prime",
+      "title": "Cobalt Blue PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/cobalt-blue-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52477567795564",
+          "sku": "CX15-5500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14794686759276",
+      "handle": "stone-gray-pctg-prime",
+      "title": "Stone Gray PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/stone-gray-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52477589750124",
+          "sku": "CX15-7200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "67644717072748",
+          "sku": "CX15-7200-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14800361881964",
+      "handle": "natural-pctg-prime",
+      "title": "Natural PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/natural-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52514949136748",
+          "sku": "CX15-0100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14903696163180",
+      "handle": "white-coexnylex™-unfilled-nylon",
+      "title": "White COEXNylex™ Unfilled Nylon",
+      "type": "Nylon",
+      "url": "https://www.coex3d.com/products/white-coexnylex™-unfilled-nylon",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52725748695404",
+          "sku": "CX21-0200-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14906746700140",
+      "handle": "stealth-gray-pctg-prime",
+      "title": "Stealth Gray PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/stealth-gray-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52737178599788",
+          "sku": "CX15-0350-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "53336469078380",
+          "sku": "CX15-0350-18-9LB",
+          "values": ["1.75mm", "9lb"]
+        },
+        {
+          "id": "67644787884396",
+          "sku": "CX15-0350-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14906746831212",
+      "handle": "forest-green-pctg-prime",
+      "title": "Forest Green PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/forest-green-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52737180238188",
+          "sku": "CX15-4900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "14907222065516",
+      "handle": "green-bay-green-pla-prime",
+      "title": "Green Bay Green PLA Prime",
+      "type": "PLA Prime",
+      "url": "https://www.coex3d.com/products/green-bay-green-pla-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52739950149996",
+          "sku": "CX08-4800-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "52739950182764",
+          "sku": "CX08-4800-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [2.85, 1.75]
+    },
+    {
+      "id": "14950801867116",
+      "handle": "banana-yellow-pctg-prime",
+      "title": "Banana Yellow PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/banana-yellow-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "52886755082604",
+          "sku": "CX15-3400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15083222696300",
+      "handle": "carbon-pla",
+      "title": "Carbon Filled PLA",
+      "type": "PLA",
+      "url": "https://www.coex3d.com/products/carbon-pla",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "53601796489580",
+          "sku": "CX02-0390-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "67683561734508",
+          "sku": "CX02-0390-18-500G",
+          "values": ["1.75mm", "500g"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15149641073004",
+      "handle": "scarlet-red-pctg-prime",
+      "title": "Scarlet Red PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/scarlet-red-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "53815348035948",
+          "sku": "CX15-1500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15172151640428",
+      "handle": "pumpkin-orange-pctg-prime",
+      "title": "Pumpkin Orange PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/pumpkin-orange-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "53937048846700",
+          "sku": "CX15-2800-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15176847098220",
+      "handle": "blueberry-pctg-prime",
+      "title": "Blueberry PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/blueberry-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "53952031850860",
+          "sku": "CX15-5700-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15212658196844",
+      "handle": "gunmetalgray-pctg-prime",
+      "title": "Gunmetal Gray PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/gunmetalgray-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54081535770988",
+          "sku": "CX15-0400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "67644663169388",
+          "sku": "CX15-0400-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15258475692396",
+      "handle": "shamrock-green-abs-prime",
+      "title": "Shamrock Green ABS Prime",
+      "type": "ABS Prime",
+      "url": "https://www.coex3d.com/products/shamrock-green-abs-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54230429598060",
+          "sku": "CX09-4500-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15260726985068",
+      "handle": "black-esd-petg",
+      "title": "Black ESD PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/black-esd-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54242248982892",
+          "sku": "CX14-0300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15422712578412",
+      "handle": "matte-black-pctg-prime",
+      "title": "Matte Black PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/matte-black-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "67701403418988",
+          "sku": "CX15-0900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "67701403484524",
+          "sku": "CX15-0900-18-5LB",
+          "values": ["1.75mm", "5lb"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15422731125100",
+      "handle": "rust-orange-pctg-prime-copy",
+      "title": "Rust Orange PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/rust-orange-pctg-prime-copy",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "67701509521772",
+          "sku": "CX15-2600-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15422731878764",
+      "handle": "milkshake-pink-pctg-prime-copy-1",
+      "title": "Milkshake Pink PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/milkshake-pink-pctg-prime-copy-1",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "67701519745388",
+          "sku": "CX15-1100-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15422802198892",
+      "handle": "salsa-red-pctg-prime",
+      "title": "Salsa Red PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/salsa-red-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "67701677261164",
+          "sku": "CX15-1400-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15422802952556",
+      "handle": "raspberry-pctg-prime",
+      "title": "Raspberry PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/raspberry-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "67701683683692",
+          "sku": "CX15-1300-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15583419859308",
+      "handle": "construction-yellow-petg",
+      "title": "Construction Yellow PETG",
+      "type": "PETG",
+      "url": "https://www.coex3d.com/products/construction-yellow-petg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "68638681563500",
+          "sku": "CX13-3900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        },
+        {
+          "id": "68638681596268",
+          "sku": "CX13-3900-30-1KG",
+          "values": ["2.85mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    },
+    {
+      "id": "15583419990380",
+      "handle": "construction-yellow-pctg-prime",
+      "title": "Construction Yellow PCTG Prime",
+      "type": "PCTG",
+      "url": "https://www.coex3d.com/products/construction-yellow-pctg-prime",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "68638682546540",
+          "sku": "CX15-3900-18-1KG",
+          "values": ["1.75mm", "1kg"]
+        }
+      ],
+      "description_diameters": [1.75, 2.85]
+    }
+  ]
+}

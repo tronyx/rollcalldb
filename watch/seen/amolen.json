@@ -1,0 +1,740 @@
+{
+  "brand": "Amolen",
+  "url": "https://amolen.com",
+  "products": [
+    {
+      "id": "6961541611543",
+      "handle": "pla-silk-s-series",
+      "title": "PLA Silk S-Series Filament 1.75mm, 1KG/2.2LB",
+      "type": "PLA",
+      "url": "https://amolen.com/products/pla-silk-s-series",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "45484644597783",
+          "sku": "#1-3DSILKSSSBOP",
+          "values": ["Black Orange Purple", "U.S. to U.S."]
+        },
+        {
+          "id": "45484644630551",
+          "sku": "#1-3DSILKSSSBOP",
+          "values": ["Black Orange Purple", "Global Express Direct"]
+        },
+        {
+          "id": "45672288419863",
+          "sku": "#1-3DSILKSSSCSGRG-1",
+          "values": ["Gold Red Green", "U.S. to U.S."]
+        },
+        {
+          "id": "45672288452631",
+          "sku": "#1-3DSILKSSSCSGRG-CN",
+          "values": ["Gold Red Green", "Global Express Direct"]
+        },
+        {
+          "id": "41788949921815",
+          "sku": "#1-3DSILKSSEW-NP",
+          "values": ["Red White", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388429335",
+          "sku": "#1-3DSILKSSEW-CN",
+          "values": ["Red White", "Global Express Direct"]
+        },
+        {
+          "id": "40833693319191",
+          "sku": "3DSSSRB",
+          "values": ["Black Red", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388593175",
+          "sku": "3DSSSRB-CN",
+          "values": ["Black Red", "Global Express Direct"]
+        },
+        {
+          "id": "40744162066455",
+          "sku": "3DSSSRBLUG",
+          "values": ["Blue Red Yellow Green", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388658711",
+          "sku": "3DSSSRBLUG-CN",
+          "values": ["Blue Red Yellow Green", "Global Express Direct"]
+        },
+        {
+          "id": "41817241944087",
+          "sku": "#1-3DSILKBPOP",
+          "values": ["Berry Pop", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388625943",
+          "sku": "#1-3DSILKBPOP-CN",
+          "values": ["Berry Pop", "Global Express Direct"]
+        },
+        {
+          "id": "41872301064215",
+          "sku": "#1-3DSILKNR",
+          "values": ["Nebula Ribbon", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388691479",
+          "sku": "#1-3DSILKNR-CN",
+          "values": ["Nebula Ribbon", "Global Express Direct"]
+        },
+        {
+          "id": "41647021654039",
+          "sku": "#1-3DSILKBTF",
+          "values": ["Black Turquoise Magenta", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388494871",
+          "sku": "#1-3DSILKBTF-CN",
+          "values": ["Black Turquoise Magenta", "Global Express Direct"]
+        },
+        {
+          "id": "40767941345303",
+          "sku": "3DSSSRBLAG",
+          "values": ["Black Red Yellow", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388527639",
+          "sku": "3DSSSRBLAG-CN",
+          "values": ["Black Red Yellow", "Global Express Direct"]
+        },
+        {
+          "id": "45343894831127",
+          "sku": "#1-3DSILKSSSBYG",
+          "values": ["Black Yellow Green", "U.S. to U.S."]
+        },
+        {
+          "id": "45343894863895",
+          "sku": "#1-3DSILKSSSBYG",
+          "values": ["Black Yellow Green", "Global Express Direct"]
+        },
+        {
+          "id": "40819068895255",
+          "sku": "3DSSSBPW",
+          "values": ["Black Pink White", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388560407",
+          "sku": "3DSSSBPW-CN",
+          "values": ["Black Pink White", "Global Express Direct"]
+        },
+        {
+          "id": "41866778574871",
+          "sku": "#1-3DSILKGPR",
+          "values": ["Gold Purple Red", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388953623",
+          "sku": "#1-3DSILKGPR-CN",
+          "values": ["Gold Purple Red", "Global Express Direct"]
+        },
+        {
+          "id": "41788950020119",
+          "sku": "#1-3DSILKBPW",
+          "values": ["Blue Pink White", "U.S. to U.S."]
+        },
+        {
+          "id": "42017388724247",
+          "sku": "#1-3DSILKBPW-CN",
+          "values": ["Blue Pink White", "Global Express Direct"]
+        }
+      ]
+    },
+    {
+      "id": "7386563018775",
+      "handle": "pla-silk-dual",
+      "title": "PLA Silk Dual Color Filament 1.75mm, 1KG/2.2LB",
+      "type": "PLA",
+      "url": "https://amolen.com/products/pla-silk-dual",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "41795993436183",
+          "sku": "#1-3DSDCBOR",
+          "values": ["Black & Orange", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346021911",
+          "sku": "#1-3DSDCBOR-CN",
+          "values": ["Black & Orange", "Global Express Direct"]
+        },
+        {
+          "id": "41760017252375",
+          "sku": "3DSKRDBK",
+          "values": ["Red & Black", "U.S. to U.S."]
+        },
+        {
+          "id": "42000345956375",
+          "sku": "3DSKRDBK-CN",
+          "values": ["Red & Black", "Global Express Direct"]
+        },
+        {
+          "id": "41795993337879",
+          "sku": "#1-3DSDCBPI",
+          "values": ["Black & Pink", "U.S. to U.S."]
+        },
+        {
+          "id": "42000345890839",
+          "sku": "#1-3DSDCBPI-CN",
+          "values": ["Black & Pink", "Global Express Direct"]
+        },
+        {
+          "id": "45233018798103",
+          "sku": "#5-3DDCPKWH",
+          "values": ["Pink & White", "U.S. to U.S."]
+        },
+        {
+          "id": "45233018830871",
+          "sku": "#5-3DDCPKWH-CN",
+          "values": ["Pink & White", "Global Express Direct"]
+        },
+        {
+          "id": "43057557700631",
+          "sku": "NEW-3DSDCSBP",
+          "values": ["Sky Blue & Pink", "U.S. to U.S."]
+        },
+        {
+          "id": "43057557733399",
+          "sku": "NEW-3DSDCSBP-CN",
+          "values": ["Sky Blue & Pink", "Global Express Direct"]
+        },
+        {
+          "id": "41760017285143",
+          "sku": "#1-3DSKBEGN",
+          "values": ["Blue Green", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346152983",
+          "sku": "#1-3DSKBEGN-CN",
+          "values": ["Blue Green", "Global Express Direct"]
+        },
+        {
+          "id": "41760058146839",
+          "sku": "3DDCBLSIL",
+          "values": ["Black & Silver", "U.S. to U.S."]
+        },
+        {
+          "id": "42000347201559",
+          "sku": "3DDCBLSIL-CN",
+          "values": ["Black & Silver", "Global Express Direct"]
+        },
+        {
+          "id": "41760017317911",
+          "sku": "3DDCDPBG",
+          "values": ["Blue Green & Dark Violet", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346218519",
+          "sku": "3DDCDPBG-CN",
+          "values": ["Blue Green & Dark Violet", "Global Express Direct"]
+        },
+        {
+          "id": "45233018863639",
+          "sku": "#5-3DDCBLSV",
+          "values": ["Blue & Silver", "U.S. to U.S."]
+        },
+        {
+          "id": "45233018896407",
+          "sku": "#5-3DDCBLSV-CN",
+          "values": ["Blue & Silver", "Global Express Direct"]
+        },
+        {
+          "id": "41760017219607",
+          "sku": "#1-3DSDCOP",
+          "values": ["Peach Orange", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346087447",
+          "sku": "#1-3DSDCOP-CN",
+          "values": ["Peach Orange", "Global Express Direct"]
+        },
+        {
+          "id": "41760057982999",
+          "sku": "3DDCBG2",
+          "values": ["Black & Gold", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346873879",
+          "sku": "3DDCBG2-CN",
+          "values": ["Black & Gold", "Global Express Direct"]
+        },
+        {
+          "id": "41760017416215",
+          "sku": "3DDCBLBL",
+          "values": ["Black & Blue", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346415127",
+          "sku": "3DDCBLBL-CN",
+          "values": ["Black & Blue", "Global Express Direct"]
+        },
+        {
+          "id": "41760057917463",
+          "sku": "#1-3DSDCPB",
+          "values": ["Black & Purple", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346742807",
+          "sku": "#7-3DSDCBP-CN",
+          "values": ["Black & Purple", "Global Express Direct"]
+        },
+        {
+          "id": "41760017350679",
+          "sku": "3DBGOR",
+          "values": ["Blue Green & Coral", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346284055",
+          "sku": "3DBGOR-CN",
+          "values": ["Blue Green & Coral", "Global Express Direct"]
+        },
+        {
+          "id": "41760057884695",
+          "sku": "3DSKBUPR",
+          "values": ["Blue & Fuchsia", "U.S. to U.S."]
+        },
+        {
+          "id": "42000346677271",
+          "sku": "3DSKRDGD-02-CN",
+          "values": ["Blue & Fuchsia", "Global Express Direct"]
+        },
+        {
+          "id": "41760058081303",
+          "sku": "3DSKRDGD-02",
+          "values": ["Red & Gold", "U.S. to U.S."]
+        },
+        {
+          "id": "42000347070487",
+          "sku": "3DSKRDGD-02-CN",
+          "values": ["Red & Gold", "Global Express Direct"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7541324742679",
+      "handle": "pla-matte-dual-filament-1-75mm-1kg-2-2lb",
+      "title": "PLA Matte Dual Filament 1.75mm, 1KG/2.2LB",
+      "type": "PLA",
+      "url": "https://amolen.com/products/pla-matte-dual-filament-1-75mm-1kg-2-2lb",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "42111988563991",
+          "sku": "#4-3DMEDCGP",
+          "values": ["Green Purple", "U.S. to U.S."]
+        },
+        {
+          "id": "42111988596759",
+          "sku": "#4-3DMEDCGP-CN",
+          "values": ["Green Purple", "Global Express Direct"]
+        }
+      ]
+    },
+    {
+      "id": "7541350858775",
+      "handle": "pla-matte-triple-filament-1-75mm-1kg-2-2lb",
+      "title": "PLA Matte Triple Filament 1.75mm, 1KG/2.2LB",
+      "type": "PLA",
+      "url": "https://amolen.com/products/pla-matte-triple-filament-1-75mm-1kg-2-2lb",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "42112075595799",
+          "sku": "3DMETCPWPP",
+          "values": ["White Pink Purple", "U.S. to U.S."]
+        },
+        {
+          "id": "42112075628567",
+          "sku": "",
+          "values": ["White Pink Purple", "Global Express Direct"]
+        },
+        {
+          "id": "42112075464727",
+          "sku": "3DMETCPCC",
+          "values": ["Pink Cyan Chartreuse", "U.S. to U.S."]
+        },
+        {
+          "id": "42112075497495",
+          "sku": "3DMETCPCC-CN",
+          "values": ["Pink Cyan Chartreuse", "Global Express Direct"]
+        },
+        {
+          "id": "42112075530263",
+          "sku": "3DMETCRYB",
+          "values": ["Red Yellow Blue", "U.S. to U.S."]
+        },
+        {
+          "id": "42112075563031",
+          "sku": "3DMETCRYB-CN",
+          "values": ["Red Yellow Blue", "Global Express Direct"]
+        }
+      ]
+    },
+    {
+      "id": "7541361115159",
+      "handle": "pla-matte-rainbow-filament-1-75mm-1kg-2-2lb",
+      "title": "PLA Matte Rainbow Filament 1.75mm, 1KG/2.2LB",
+      "type": "PLA",
+      "url": "https://amolen.com/products/pla-matte-rainbow-filament-1-75mm-1kg-2-2lb",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "42112112689175",
+          "sku": "#4-3DMERW-1",
+          "values": ["Multicolor Rainbow", "U.S. to U.S."]
+        },
+        {
+          "id": "42112112721943",
+          "sku": "#4-3DMERW-CN",
+          "values": ["Multicolor Rainbow", "Global Express Direct"]
+        },
+        {
+          "id": "42112112820247",
+          "sku": "3DMESR",
+          "values": ["Sunset Rainbow", "U.S. to U.S."]
+        },
+        {
+          "id": "42112112853015",
+          "sku": "3DMESR-CN",
+          "values": ["Sunset Rainbow", "Global Express Direct"]
+        },
+        {
+          "id": "42112112754711",
+          "sku": "3DMEPR",
+          "values": ["Pastel Berry Rainbow", "U.S. to U.S."]
+        },
+        {
+          "id": "42112112787479",
+          "sku": "3DMEPR-CN",
+          "values": ["Pastel Berry Rainbow", "Global Express Direct"]
+        },
+        {
+          "id": "42112112623639",
+          "sku": "3DMECR",
+          "values": ["Candy Rainbow", "U.S. to U.S."]
+        },
+        {
+          "id": "42112112656407",
+          "sku": "3DMECR-CN",
+          "values": ["Candy Rainbow", "Global Express Direct"]
+        },
+        {
+          "id": "42112112230423",
+          "sku": "3DMELMR",
+          "values": ["Lemon Mint Rainbow", "U.S. to U.S."]
+        },
+        {
+          "id": "42112112263191",
+          "sku": "3DMELMR-CN",
+          "values": ["Lemon Mint Rainbow", "Global Express Direct"]
+        },
+        {
+          "id": "43040517324823",
+          "sku": "NEW-3DMRR",
+          "values": ["Rosy Rainbow", "U.S. to U.S."]
+        },
+        {
+          "id": "43040517357591",
+          "sku": "NEW-3DMRR",
+          "values": ["Rosy Rainbow", "Global Express Direct"]
+        }
+      ]
+    },
+    {
+      "id": "8635930673175",
+      "handle": "peba-basic",
+      "title": "PEBA 90A Flexible Filament 1.75mm, 1KG",
+      "type": "PEBA",
+      "url": "https://amolen.com/products/peba-basic",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "45403521875991",
+          "sku": "#7-3DPEBARB5",
+          "values": ["Apex Rainbow", "U.S. to U.S."]
+        },
+        {
+          "id": "45403521908759",
+          "sku": "#7-3DPEBARB5",
+          "values": ["Apex Rainbow", "Global Express Direct"]
+        },
+        {
+          "id": "45169228480535",
+          "sku": "#7-3DPEBAPB",
+          "values": ["Pink Blue", "U.S. to U.S."]
+        },
+        {
+          "id": "45169228513303",
+          "sku": "#7-3DPEBAPB-CN",
+          "values": ["Pink Blue", "Global Express Direct"]
+        },
+        {
+          "id": "44080714317847",
+          "sku": "#7-3DPEBABLUE",
+          "values": ["Blue", "U.S. to U.S."]
+        },
+        {
+          "id": "44080714350615",
+          "sku": "#7-3DPEBABLUE-CN",
+          "values": ["Blue", "Global Express Direct"]
+        },
+        {
+          "id": "44080714711063",
+          "sku": "#7-3DPEBABLACK",
+          "values": ["Black", "U.S. to U.S."]
+        },
+        {
+          "id": "44080714743831",
+          "sku": "#7-3DPEBABLACK-CN",
+          "values": ["Black", "Global Express Direct"]
+        },
+        {
+          "id": "44080714383383",
+          "sku": "#7-3DPEBAWHITE",
+          "values": ["White", "U.S. to U.S."]
+        },
+        {
+          "id": "44080714416151",
+          "sku": "#7-3DPEBAWHITE-CN",
+          "values": ["White", "Global Express Direct"]
+        },
+        {
+          "id": "44082464587799",
+          "sku": "#7-3DPEBABROWN",
+          "values": ["Brown", "U.S. to U.S."]
+        },
+        {
+          "id": "44082464620567",
+          "sku": "#7-3DPEBABROWN-CN",
+          "values": ["Brown", "Global Express Direct"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8929482080279",
+      "handle": "abs-filament-1-75-mm-1kg",
+      "title": "ABS Filament 1.75mm, 1KG/2.2LB",
+      "type": "ABS",
+      "url": "https://amolen.com/products/abs-filament-1-75-mm-1kg",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "45460658651159",
+          "sku": "3DABSBL",
+          "values": ["Black", "U.S. to U.S."]
+        },
+        {
+          "id": "45460658683927",
+          "sku": "3DABSBL-CN",
+          "values": ["Black", "Global Express Direct"]
+        },
+        {
+          "id": "45449372958743",
+          "sku": "3DABSWH",
+          "values": ["White", "U.S. to U.S."]
+        },
+        {
+          "id": "45449372991511",
+          "sku": "3DABSWH-CN",
+          "values": ["White", "Global Express Direct"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8929610137623",
+      "handle": "abs-glow-in-the-dark-filament-1-75mm-1kg-2-2lb",
+      "title": "ABS Glow In The Dark Filament 1.75mm, 1KG/2.2LB",
+      "type": "ABS",
+      "url": "https://amolen.com/products/abs-glow-in-the-dark-filament-1-75mm-1kg-2-2lb",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "45449601581079",
+          "sku": "3DABSWH",
+          "values": ["Red", "U.S. to U.S."]
+        },
+        {
+          "id": "45449601613847",
+          "sku": "3DABSWH-CN",
+          "values": ["Red", "Global Express Direct"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8936122089495",
+      "handle": "tpu-basic-9075a-1-75mm-800g",
+      "title": "TPU Basic 9075A Filament 1.75mm, 800G",
+      "type": "TPU",
+      "url": "https://amolen.com/products/tpu-basic-9075a-1-75mm-800g",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "45479776354327",
+          "sku": "#8-3DTPU9075AGR800",
+          "values": ["9075A Grey", "U.S. to U.S."]
+        },
+        {
+          "id": "45479776387095",
+          "sku": "#8-3DTPU9075AGR800-CN",
+          "values": ["9075A Grey", "Global Express Direct"]
+        },
+        {
+          "id": "45479776419863",
+          "sku": "#8-3DTPU9075ABL800",
+          "values": ["9075A Blue", "U.S. to U.S."]
+        },
+        {
+          "id": "45479776452631",
+          "sku": "#8-3DTPU9075ABL800-CN",
+          "values": ["9075A Blue", "Global Express Direct"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8975361933335",
+      "handle": "amolen-petg-3d-printer-filament-1-75mm-1kg-transparent-watermelon-red",
+      "title": "AMOLEN PETG 3D Printer Filament 1.75mm, 1KG Transparent Watermelon Red",
+      "type": "",
+      "url": "https://amolen.com/products/amolen-petg-3d-printer-filament-1-75mm-1kg-transparent-watermelon-red",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "45683475808279",
+          "sku": "",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9052276064279",
+      "handle": "petg-glow-in-the-dark-1-75mm-1kg-2-2lb",
+      "title": "PETG Glow In The Dark Filament 1.75mm, 1KG/2.2LB",
+      "type": "PETG",
+      "url": "https://amolen.com/products/petg-glow-in-the-dark-1-75mm-1kg-2-2lb",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "46057323167767",
+          "sku": "#1-3DPETGLT-G-BL-1",
+          "values": ["Glow Blue", "U.S. to U.S."]
+        },
+        {
+          "id": "46057323200535",
+          "sku": "#1-3DPETGLT-G-BL-CN",
+          "values": ["Glow Blue", "Global Express Direct"]
+        },
+        {
+          "id": "46057323233303",
+          "sku": "#1-3DPETGLT-G-GREEN-1",
+          "values": ["Glow Green", "U.S. to U.S."]
+        },
+        {
+          "id": "46057323266071",
+          "sku": "#1-3DPETGLT-G-GREEN-CN",
+          "values": ["Glow Green", "Global Express Direct"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9069095845911",
+      "handle": "pla-silk-dual-color-filament-1-75mm-1kg-2-2lb-clearance",
+      "title": "PLA Silk Dual Color Filament 1.75mm, 1KG/2.2LB - Special Offers",
+      "type": "PLA",
+      "url": "https://amolen.com/products/pla-silk-dual-color-filament-1-75mm-1kg-2-2lb-clearance",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "46105038389271",
+          "sku": "#1-3DSDCBPI",
+          "values": ["Black & Pink", "U.S. to U.S."]
+        },
+        {
+          "id": "46105039044631",
+          "sku": "#1-3DSDCPB",
+          "values": ["Black & Purple", "U.S. to U.S."]
+        },
+        {
+          "id": "46116317757463",
+          "sku": "3DDCBLSIL",
+          "values": ["Black & Silver", "U.S. to U.S."]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9072516890647",
+      "handle": "pla-silk-s-series-filament-1-75mm-1kg-2-2lb-special-offers",
+      "title": "PLA Silk S-Series Filament 1.75mm, 1KG/2.2LB - Special Offers",
+      "type": "PLA",
+      "url": "https://amolen.com/products/pla-silk-s-series-filament-1-75mm-1kg-2-2lb-special-offers",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "46116350132247",
+          "sku": "#1-3DSILKNR",
+          "values": ["Nebula Ribbon", "U.S. to U.S."]
+        }
+      ]
+    },
+    {
+      "id": "9093384765463",
+      "handle": "petg-multi-color-1-75mm-1kg-2-2lb",
+      "title": "PETG Multi-Color Filament 1.75mm, 1KG/2.2LB",
+      "type": "PETG",
+      "url": "https://amolen.com/products/petg-multi-color-1-75mm-1kg-2-2lb",
+      "options": ["Color", "Delivery Option"],
+      "variants": [
+        {
+          "id": "46165814345751",
+          "sku": "#1-3DPETGLT-SOD",
+          "values": ["Olive Drab", "U.S. to U.S."]
+        },
+        {
+          "id": "46165814378519",
+          "sku": "#1-3DPETGLT-SOD-CN",
+          "values": ["Olive Drab", "Global Express Direct"]
+        },
+        {
+          "id": "46165814411287",
+          "sku": "#1-3DPETGLT-SCB",
+          "values": ["Coyote Brown", "U.S. to U.S."]
+        },
+        {
+          "id": "46165814444055",
+          "sku": "#1-3DPETGLT-SCB-CN",
+          "values": ["Coyote Brown", "Global Express Direct"]
+        },
+        {
+          "id": "46165814476823",
+          "sku": "#1-3DPETGLT-SDS",
+          "values": ["Desert Yellow", "U.S. to U.S."]
+        },
+        {
+          "id": "46165814509591",
+          "sku": "#1-3DPETGLT-SDS-CN",
+          "values": ["Desert Yellow", "Global Express Direct"]
+        },
+        {
+          "id": "46165814542359",
+          "sku": "#1-3DPETGLT-SAFB",
+          "values": ["Navy Blue", "U.S. to U.S."]
+        },
+        {
+          "id": "46165814575127",
+          "sku": "#1-3DPETGLT-SAFB-CN",
+          "values": ["Navy Blue", "Global Express Direct"]
+        }
+      ],
+      "description_diameters": [1.75]
+    }
+  ]
+}
