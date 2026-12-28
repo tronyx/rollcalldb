@@ -8,6 +8,7 @@ Changes waiting on `develop` are listed under **Unreleased**.
 
 ### Fixed
 
+- **Shop watch**: Atomic Filament's pages now give a hex as "Indicative color reference: #142A71" instead of "HEX COLOR: #142A71", so drafts from them came without `color_hex`. The rule in `watch/shops.json` reads both.
 - **Matching**: SpoolmanDB names AzureFilm's ABS Plus "Plus BLACK" and so on under ABS, so since the PLA+ change it no longer matched the Open Filament Database's ABS Plus. A "Plus" in front of a SpoolmanDB color now also counts as part of the material, as Rollcall does (`test/fixtures/spoolmandb-keys.json` holds the cases both share).
 - **OCR models**: the weekly check now fails when `git ls-remote` fails instead of treating it as "no branch", gives each download a 120 second limit, and names the folder when a `SHA256SUMS` file is missing.
 

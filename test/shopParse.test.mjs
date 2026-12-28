@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
 	cleanColor,
 	diametersIn,
@@ -202,6 +203,23 @@ test('hex: from the color option, or from the description when the shop states i
 	);
 	assert.equal(fromBody.groups[0].hex, '#3D4B4B');
 	assert.equal(fromBody.groups[0].from.color_hex, 'description');
+});
+
+test('the Atomic Filament rule reads both ways its pages state a hex', () => {
+	const shops = JSON.parse(readFileSync(new URL('../watch/shops.json', import.meta.url), 'utf8'));
+	const atomic = shops.find((s) => s.brand === 'Atomic Filament');
+	const bodies = {
+		'<p>HEX COLOR: #3d4b4b.</p>': '#3D4B4B',
+		'<p>Indicative color reference: #142A71, attributed to Filamentcolors.xyz.</p>': '#142A71'
+	};
+	for (const [body, hex] of Object.entries(bodies)) {
+		const { groups } = filamentsOf(atomic, [
+			product('Navy Opaque PCTG PRO Filament AMS Compatible', ['Size'], [['1.75mm - 1KG']], {
+				body
+			})
+		]);
+		assert.equal(groups[0]?.hex, hex, body);
+	}
 });
 
 test('a filament without a stated diameter, weight or color is skipped, never guessed', () => {

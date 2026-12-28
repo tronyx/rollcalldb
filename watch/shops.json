@@ -32,7 +32,7 @@
     "enabled": true,
     "title": "^(?<color>.+?)\\s+(?<product>(?:PLA|PETG|PCTG|ABS|ASA|Nylon|TPU)\\b.*?)\\s+Filament\\b",
     "colorOption": "(?!)",
-    "hexInBody": "HEX COLOR:\\s*#([0-9A-F]{6})"
+    "hexInBody": "(?:HEX COLOR:|Indicative colou?r reference:)\\s*#([0-9A-F]{6})"
   },
   {
     "brand": "AzureFilm",
