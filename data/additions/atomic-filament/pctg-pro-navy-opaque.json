@@ -3,7 +3,9 @@
   "material": "PCTG",
   "product": "PCTG PRO",
   "color": "Navy Opaque",
+  "color_hex": "#142A71",
   "nozzle_temp_c": [255, 272],
+  "bed_temp_c": [70, 90],
   "sizes": [
     {
       "weight_g": 1000,

@@ -2,8 +2,11 @@
   "brand": "Atomic Filament",
   "material": "PCTG",
   "product": "PCTG PRO",
-  "color": "Amethyst Translucent",
+  "color": "Amethyst Violet Gemstone Translucent",
+  "color_hex": "#B94CA7",
+  "translucent": true,
   "nozzle_temp_c": [255, 272],
+  "bed_temp_c": [70, 90],
   "sizes": [
     {
       "weight_g": 1000,
