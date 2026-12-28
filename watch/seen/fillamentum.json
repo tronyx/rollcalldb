@@ -1,0 +1,3764 @@
+{
+  "brand": "Fillamentum",
+  "url": "https://shop.fillamentum.com",
+  "products": [
+    {
+      "id": "395493515",
+      "handle": "abs-extrafill-cobalt-blue",
+      "title": "ABS Extrafill \"Cobalt Blue\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-cobalt-blue",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "929491331",
+          "sku": "8595632811077",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "929491335",
+          "sku": "8595632812074",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "395498663",
+      "handle": "pla-extrafill-luminous-yellow",
+      "title": "PLA Extrafill \"Luminous Yellow\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-luminous-yellow",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "929526059",
+          "sku": "8595632814122",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "395811599",
+      "handle": "hips-extrafill-natural",
+      "title": "HIPS Extrafill \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/hips-extrafill-natural",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "930529015",
+          "sku": "8595632822004",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "15152437958",
+          "sku": "8595632823001",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399517307",
+      "handle": "timberfill-cinnamon",
+      "title": "Timberfill® \"Cinnamon\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/timberfill-cinnamon",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "941223935",
+          "sku": "8595632815013",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "941223939",
+          "sku": "8595632816010",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "399533219",
+      "handle": "timberfill-light-wood-tone",
+      "title": "Timberfill® \"Light Wood Tone\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/timberfill-light-wood-tone",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "941253683",
+          "sku": "8595632815006",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "941253687",
+          "sku": "8595632816003",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "399615007",
+      "handle": "pla-extrafill-pearl-ruby-red",
+      "title": "PLA Extrafill \"Pearl Ruby Red\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-pearl-ruby-red",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "941467175",
+          "sku": "8595632813262",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "8815211651",
+          "sku": "8595632814252",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "399654947",
+      "handle": "pla-extrafill-signal-red",
+      "title": "PLA Extrafill \"Signal Red\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-signal-red",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "31299635590",
+          "sku": "8595632814283",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "399658203",
+      "handle": "pla-extrafill-purple-red",
+      "title": "PLA Extrafill \"Purple Red\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-purple-red",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "28949517126",
+          "sku": "8595632814375",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "399658731",
+      "handle": "pla-extrafill-traffic-purple",
+      "title": "PLA Extrafill \"Traffic Purple\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-traffic-purple",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "28949599878",
+          "sku": "8595632814405",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "399673215",
+      "handle": "abs-extrafill-turquoise-green",
+      "title": "ABS Extrafill \"Turquoise Green\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-turquoise-green",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941559615",
+          "sku": "8595632811114",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941559619",
+          "sku": "8595632812111",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399673531",
+      "handle": "abs-extrafill-concrete-grey",
+      "title": "ABS Extrafill \"Concrete Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-concrete-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941560339",
+          "sku": "8595632811121",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941560343",
+          "sku": "8595632812128",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399674075",
+      "handle": "abs-extrafill-traffic-red",
+      "title": "ABS Extrafill \"Traffic Red\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-red",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941561883",
+          "sku": "8595632811107",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941561887",
+          "sku": "8595632812104",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399675987",
+      "handle": "abs-extrafill-traffic-yellow",
+      "title": "ABS Extrafill \"Traffic Yellow\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-yellow",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941566063",
+          "sku": "8595632811039",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941566067",
+          "sku": "8595632812036",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399676291",
+      "handle": "abs-extrafill-signal-brown",
+      "title": "ABS Extrafill \"Signal Brown\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-signal-brown",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941567203",
+          "sku": "8595632811152",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941567207",
+          "sku": "8595632812142",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399676627",
+      "handle": "abs-extrafill-sky-blue",
+      "title": "ABS Extrafill \"Sky Blue\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-sky-blue",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941568435",
+          "sku": "8595632811053",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941568439",
+          "sku": "8595632812050",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399677027",
+      "handle": "abs-extrafill-traffic-black",
+      "title": "ABS Extrafill \"Traffic Black\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-black",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "941569595",
+          "sku": "8595632811022",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "941569599",
+          "sku": "8595632812029",
+          "values": ["2.85 mm", "750 g"]
+        },
+        {
+          "id": "29540528652386",
+          "sku": "8595632811183",
+          "values": ["1.75 mm", "2.5 Kg"]
+        },
+        {
+          "id": "29540528783458",
+          "sku": "8595632812180",
+          "values": ["2.85 mm", "2.5 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "399677399",
+      "handle": "abs-extrafill-traffic-white",
+      "title": "ABS Extrafill \"Traffic White\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-white",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "941570635",
+          "sku": "8595632811015",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "941570639",
+          "sku": "8595632812012",
+          "values": ["2.85 mm", "750 g"]
+        },
+        {
+          "id": "29540527276130",
+          "sku": "8595632811190",
+          "values": ["1.75 mm", "2.5 Kg"]
+        },
+        {
+          "id": "29540527407202",
+          "sku": "8595632812197",
+          "values": ["2.85 mm", "2.5 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "399677711",
+      "handle": "abs-extrafill-transparent",
+      "title": "ABS Extrafill \"Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941571815",
+          "sku": "8595632811169",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941571819",
+          "sku": "8595632812166",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399677959",
+      "handle": "abs-extrafill-luminous-orange",
+      "title": "ABS Extrafill \"Luminous Orange\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-luminous-orange",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941573163",
+          "sku": "8595632811145",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941573167",
+          "sku": "8595632812159",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "399679367",
+      "handle": "abs-extrafill-natural",
+      "title": "ABS Extrafill \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-natural",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "941578699",
+          "sku": "8595632811008",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "941578703",
+          "sku": "8595632812005",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "457238543",
+      "handle": "abs-extrafill-metallic-grey",
+      "title": "ABS Extrafill \"Metallic Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/abs-extrafill-metallic-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "1181084863",
+          "sku": "8595632811176",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "1181084867",
+          "sku": "8595632812173",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "472082223",
+      "handle": "flexfill-tpu-98a-natural",
+      "title": "Flexfill TPU 98A \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-natural",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "1260388027",
+          "sku": "8595632826057",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "18983759814",
+          "sku": "8595632827108",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "472082335",
+      "handle": "flexfill-tpu-98a-metallic-grey",
+      "title": "Flexfill TPU 98A \"Metallic Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-metallic-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "1260388391",
+          "sku": "8595632826019",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "18983737222",
+          "sku": "8595632827153",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "472082431",
+      "handle": "flexfill-tpu-98a-sky-blue",
+      "title": "Flexfill TPU 98A \"Sky Blue\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-sky-blue",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "1260388659",
+          "sku": "8595632826040",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "18983764742",
+          "sku": "8595632827115",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "472082487",
+      "handle": "flexfill-tpu-98a-traffic-black",
+      "title": "Flexfill TPU 98A \"Traffic Black\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-traffic-black",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "1260388955",
+          "sku": "8595632826002",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "16396999878",
+          "sku": "8595632827009",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "472082567",
+      "handle": "flexfill-tpu-98a-signal-red",
+      "title": "Flexfill TPU 98A \"Signal Red\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-signal-red",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "1260389963",
+          "sku": "8595632826026",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "18983762182",
+          "sku": "8595632827146",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "472086219",
+      "handle": "flexfill-tpu-98a-luminous-green",
+      "title": "Flexfill TPU 98A \"Luminous Green\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-luminous-green",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "1260410591",
+          "sku": "8595632826033",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "18983757382",
+          "sku": "8595632827139",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "472395795",
+      "handle": "timberfill-rosewood",
+      "title": "Timberfill® \"Rosewood\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/timberfill-rosewood",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "1261596987",
+          "sku": "8595632815020",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "1261596991",
+          "sku": "8595632816027",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "472396371",
+      "handle": "timberfill-champagne",
+      "title": "Timberfill® \"Champagne\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/timberfill-champagne",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "1261597627",
+          "sku": "8595632815037",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "1261597631",
+          "sku": "8595632816034",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "729075075",
+      "handle": "asa-extrafill-natural",
+      "title": "ASA Extrafill \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-natural",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "2068215491",
+          "sku": "8595632824008",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "53604293214534",
+          "sku": "8595632824213",
+          "values": ["1.75 mm", "2.5 Kg"]
+        },
+        {
+          "id": "2068413571",
+          "sku": "8595632825005",
+          "values": ["2.85 mm", "750 g"]
+        },
+        {
+          "id": "53604293247302",
+          "sku": "8595632825135",
+          "values": ["2.85 mm", "2.5 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "1416173507",
+      "handle": "flexfill-tpu-98a-signal-yellow",
+      "title": "Flexfill TPU 98A \"Signal Yellow\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-signal-yellow",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "4261576259",
+          "sku": "8595632826064",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "18983763782",
+          "sku": "8595632827122",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4831807174",
+      "handle": "asa-extrafill-traffic-white",
+      "title": "ASA Extrafill \"Traffic White\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-traffic-white",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "15822597510",
+          "sku": "8595632824015",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "15822597574",
+          "sku": "8595632825029",
+          "values": ["2.85 mm", "750 g"]
+        },
+        {
+          "id": "29540517937250",
+          "sku": "8595632824121",
+          "values": ["1.75 mm", "2.5 Kg"]
+        },
+        {
+          "id": "29540518985826",
+          "sku": "8595632825128",
+          "values": ["2.85 mm", "2.5 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "4831809734",
+      "handle": "asa-extrafill-traffic-black",
+      "title": "ASA Extrafill \"Traffic Black\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-traffic-black",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "15822601478",
+          "sku": "8595632824039",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "15822601542",
+          "sku": "8595632825036",
+          "values": ["2.85 mm", "750 g"]
+        },
+        {
+          "id": "29540521214050",
+          "sku": "8595632824114",
+          "values": ["1.75 mm", "2.5 Kg"]
+        },
+        {
+          "id": "29540521312354",
+          "sku": "8595632825111",
+          "values": ["2.85 mm", "2.5 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "4831810502",
+      "handle": "asa-extrafill-traffic-red",
+      "title": "ASA Extrafill \"Traffic Red\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-traffic-red",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "15822603846",
+          "sku": "8595632824060",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "15822603910",
+          "sku": "8595632825067",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4831811014",
+      "handle": "asa-extrafill-traffic-yellow",
+      "title": "ASA Extrafill \"Traffic Yellow\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-traffic-yellow",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "15822604486",
+          "sku": "8595632824022",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "15822604550",
+          "sku": "8595632825012",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4831812294",
+      "handle": "asa-extrafill-sky-blue",
+      "title": "ASA Extrafill \"Sky Blue\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-sky-blue",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "15822606278",
+          "sku": "8595632824053",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "46802010997062",
+          "sku": "8595632828167",
+          "values": ["1.75 mm", "2.5 Kg"]
+        },
+        {
+          "id": "15822606342",
+          "sku": "8595632825050",
+          "values": ["2.85 mm", "750 g"]
+        },
+        {
+          "id": "55250369773894",
+          "sku": "8595632829140",
+          "values": ["2.85 mm", "2.5 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "4831812998",
+      "handle": "asa-extrafill-green-grass",
+      "title": "ASA Extrafill \"Green Grass\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-green-grass",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "15822607110",
+          "sku": "8595632824077",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "15822607174",
+          "sku": "8595632825074",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4831813894",
+      "handle": "asa-extrafill-metallic-grey",
+      "title": "ASA Extrafill \"Metallic Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-metallic-grey",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "15822608390",
+          "sku": "8595632824046",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "46802080301382",
+          "sku": "8595632828174",
+          "values": ["1.75 mm", "2.5 Kg"]
+        },
+        {
+          "id": "15822608454",
+          "sku": "8595632825043",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "6421459142",
+      "handle": "flexfill-tpu-92a-luminous-green",
+      "title": "Flexfill TPU 92A \"Luminous Green\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-92a-luminous-green",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "20289176134",
+          "sku": "8595632826101",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "20289176198",
+          "sku": "8595632827207",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6421464262",
+      "handle": "flexfill-tpu-92a-natural",
+      "title": "Flexfill TPU 92A \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-92a-natural",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "20289182214",
+          "sku": "8595632826095",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "20289182278",
+          "sku": "8595632827160",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6421469510",
+      "handle": "flexfill-tpu-92a-traffic-black",
+      "title": "Flexfill TPU 92A \"Traffic Black\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-92a-traffic-black",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "20289197190",
+          "sku": "8595632826132",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "20289197254",
+          "sku": "8595632827221",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6421613254",
+      "handle": "nylon-fx256-natural",
+      "title": "Nylon FX256 \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-fx256-natural",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "20289626310",
+          "sku": "8595632828006",
+          "values": ["1.75 mm"]
+        }
+      ]
+    },
+    {
+      "id": "8779095686",
+      "handle": "nylon-cf15-carbon",
+      "title": "Nylon CF15 Carbon",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-cf15-carbon",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31448674950",
+          "sku": "8595632828020",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31448675014",
+          "sku": "8595632829010",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "8779102342",
+      "handle": "nylon-af80-aramid",
+      "title": "Nylon AF80 Aramid",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-af80-aramid",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31448757958",
+          "sku": "8595632828013",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31914875289698",
+          "sku": "Je to 8595632829027",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "8779104582",
+      "handle": "cpe-hg100-natural",
+      "title": "CPE HG100 \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-natural",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31448779078",
+          "sku": "8595632830009",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31448779142",
+          "sku": "8595632831006",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "10696723014",
+      "handle": "flexfill-tpu-98a-powder-beige",
+      "title": "Flexfill TPU 98A \"Powder Beige\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-powder-beige",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "43633356806",
+          "sku": "8595632826071",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "43633356870",
+          "sku": "8595632827238",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "258366767133",
+      "handle": "flexfill-tpu-98a-traffic-white",
+      "title": "Flexfill TPU 98A \"Traffic White\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-traffic-white",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "3722470621213",
+          "sku": "8595632826088",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "3722470653981",
+          "sku": "8595632827245",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "335764520989",
+      "handle": "cpe-hg100-black-soul",
+      "title": "CPE HG100 \"Black Soul\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-black-soul",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "4962665562141",
+          "sku": "8595632830016",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "4962665594909",
+          "sku": "8595632831013",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "335765110813",
+      "handle": "cpe-hg100-deep-sea-transparent",
+      "title": "CPE HG100 \"Deep Sea Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-deep-sea-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "4962671919133",
+          "sku": "8595632830054",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "4962671951901",
+          "sku": "8595632831051",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "335765307421",
+      "handle": "cpe-hg100-morning-sun-transparent",
+      "title": "CPE HG100 \"Morning Sun Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-morning-sun-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "4962677227549",
+          "sku": "8595632830030",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "4962677260317",
+          "sku": "8595632831037",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "335765471261",
+      "handle": "cpe-hg100-red-hood-transparent",
+      "title": "CPE HG100 \"Red Hood Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-red-hood-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "4962677620765",
+          "sku": "8595632830023",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "4962677653533",
+          "sku": "8595632831020",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "335765602333",
+      "handle": "cpe-hg100-pink-blush-transparent",
+      "title": "CPE HG100 \"Pink Blush Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-pink-blush-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "4962681225245",
+          "sku": "8595632830047",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "4962681258013",
+          "sku": "8595632831044",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "335765667869",
+      "handle": "cpe-hg100-iced-green-transparent",
+      "title": "CPE HG100 \"Iced Green Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-iced-green-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "4962681323549",
+          "sku": "8595632830061",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "4962681356317",
+          "sku": "8595632831068",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "441689669661",
+      "handle": "pla-extrafill-lilac",
+      "title": "PLA Extrafill \"Lilac\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-lilac",
+      "options": ["Diameter", "Weigth"],
+      "variants": [
+        {
+          "id": "5934875082781",
+          "sku": "8595632814467",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "441689997341",
+      "handle": "pla-extrafill-baby-blue",
+      "title": "PLA Extrafill \"Baby Blue\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-baby-blue",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "5934875574301",
+          "sku": "8595632814443",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "749990805602",
+      "handle": "cpe-hg100-neon-yellow-transparent",
+      "title": "CPE HG100 \"Neon Yellow Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-neon-yellow-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "8123929264226",
+          "sku": "8595632830078",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "8123929296994",
+          "sku": "8595632831075",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "749990969442",
+      "handle": "cpe-hg100-neon-orange-transparent",
+      "title": "CPE HG100 \"Neon Orange Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-neon-orange-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "8123936014434",
+          "sku": "8595632830085",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "8123936047202",
+          "sku": "8595632831082",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "749991067746",
+      "handle": "cpe-hg100-neon-pink-transparent",
+      "title": "CPE HG100 \"Neon Pink Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-neon-pink-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "8123939324002",
+          "sku": "8595632830092",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "8123939356770",
+          "sku": "8595632831099",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "1332920647778",
+      "handle": "asa-extrafill-white-aluminium",
+      "title": "ASA Extrafill \"White Aluminium\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-white-aluminium",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "12233847767138",
+          "sku": "8595632824091",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "12233847799906",
+          "sku": "8595632825098",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "1332920844386",
+      "handle": "asa-extrafill-grey-blue",
+      "title": "ASA Extrafill \"Grey Blue\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-grey-blue",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "12233848881250",
+          "sku": "8595632824084",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "12233848914018",
+          "sku": "8595632825081",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "1332920975458",
+      "handle": "asa-extrafill-anthracite-grey",
+      "title": "ASA Extrafill \"Anthracite Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-anthracite-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "12233849602146",
+          "sku": "8595632824107",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "12233849634914",
+          "sku": "8595632825104",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "1707602083938",
+      "handle": "flexfill-tpu-98a-vertigo-grey",
+      "title": "Flexfill TPU 98A \"Vertigo Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-vertigo-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "15740264251490",
+          "sku": "8595632826170",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "15740264284258",
+          "sku": "8595632827269",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "1707694915682",
+      "handle": "flexfill-tpu-98a-pistachio-green",
+      "title": "Flexfill TPU 98A \"Pistachio Green\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-pistachio-green",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "15741449338978",
+          "sku": "8595632826163",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "15741449404514",
+          "sku": "8595632827252",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2104342282338",
+      "handle": "vinyl-303-natural",
+      "title": "Vinyl 303 \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/vinyl-303-natural",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19629113213026",
+          "sku": "8595632832003",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19629113245794",
+          "sku": "8595632833000",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2104422891618",
+      "handle": "vinyl-303-black",
+      "title": "Vinyl 303 \"Black\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/vinyl-303-black",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19629319585890",
+          "sku": "8595632832010",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19629319618658",
+          "sku": "8595632833017",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164464812130",
+      "handle": "cpe-hg100-army-green",
+      "title": "CPE HG100 \"Army Green\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-army-green",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19871673548898",
+          "sku": "8595632830108",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19871673581666",
+          "sku": "8595632831105",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164492533858",
+      "handle": "cpe-hg100-caramel-brown-metallic",
+      "title": "CPE HG100 \"Caramel Brown Metallic\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-caramel-brown-metallic",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19872376356962",
+          "sku": "8595632830115",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19872376422498",
+          "sku": "8595632831112",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164507836514",
+      "handle": "cpe-hg100-flash-yellow-metallic",
+      "title": "CPE HG100 \"Flash Yellow Metallic\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-flash-yellow-metallic",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19872735199330",
+          "sku": "8595632830122",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19872735232098",
+          "sku": "8595632831129",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164534214754",
+      "handle": "cpe-hg100-flirty-plum",
+      "title": "CPE HG100 \"Flirty Plum\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-flirty-plum",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19873380597858",
+          "sku": "8595632830139",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19873380663394",
+          "sku": "8595632831136",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164552761442",
+      "handle": "cpe-hg100-grey-mouse-transparent",
+      "title": "CPE HG100 \"Grey Mouse Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-grey-mouse-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19873735475298",
+          "sku": "8595632830146",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19873735508066",
+          "sku": "8595632831143",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164561084514",
+      "handle": "cpe-hg100-jungle-green-metallic",
+      "title": "CPE HG100 \"Jungle Green Metallic\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-jungle-green-metallic",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19873855012962",
+          "sku": "8595632830153",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19873855045730",
+          "sku": "8595632831150",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164581564514",
+      "handle": "cpe-hg100-lagoon-transparent",
+      "title": "CPE HG100 \"Lagoon Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-lagoon-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19874230960226",
+          "sku": "8595632830160",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19874231025762",
+          "sku": "8595632831167",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164630880354",
+      "handle": "cpe-hg100-lemonade-translucent",
+      "title": "CPE HG100 \"Lemonade Translucent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-lemonade-translucent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19875600040034",
+          "sku": "8595632830177",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19875600072802",
+          "sku": "8595632831174",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164637073506",
+      "handle": "cpe-hg100-mistake-blue-metallic",
+      "title": "CPE HG100 \"Mistake Blue Metallic\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-mistake-blue-metallic",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19875755032674",
+          "sku": "8595632830184",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19875755065442",
+          "sku": "8595632831181",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164642807906",
+      "handle": "cpe-hg100-pistachio-green",
+      "title": "CPE HG100 \"Pistachio Green\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-pistachio-green",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19875877486690",
+          "sku": "8595632830191",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19875877519458",
+          "sku": "8595632831198",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "2164648509538",
+      "handle": "cpe-hg100-ufo-blue-metallic",
+      "title": "CPE HG100 \"UFO Blue Metallic\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-ufo-blue-metallic",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "19876037722210",
+          "sku": "8595632830207",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "19876037754978",
+          "sku": "8595632831204",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "3874150645858",
+      "handle": "cpe-hg100-ghost-white",
+      "title": "CPE HG100 \"Ghost White\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-hg100-ghost-white",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "29204421541986",
+          "sku": "8595632830221",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "29204421574754",
+          "sku": "8595632831228",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4159441993826",
+      "handle": "flexfill-tpe-90a-natural",
+      "title": "Flexfill TPE 90A \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpe-90a-natural",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "30255125495906",
+          "sku": "8595632817055",
+          "values": ["1.75 mm"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "4159445008482",
+      "handle": "polypropylene-pp-2320",
+      "title": "Polypropylene PP 2320",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/polypropylene-pp-2320",
+      "options": ["Diameter", "Color"],
+      "variants": [
+        {
+          "id": "30255182577762",
+          "sku": "8595632828112",
+          "values": ["1.75 mm", "Natural"]
+        },
+        {
+          "id": "50619288420678",
+          "sku": "8595632828129",
+          "values": ["1.75 mm", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "4338794528866",
+      "handle": "hips-extrafill-signal-red",
+      "title": "HIPS Extrafill \"Signal Red\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/hips-extrafill-signal-red",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31162099794018",
+          "sku": "8595632822011",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31162099859554",
+          "sku": "8595632823018",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4338795216994",
+      "handle": "hips-extrafill-sky-blue",
+      "title": "HIPS Extrafill \"Sky Blue\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/hips-extrafill-sky-blue",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31162106576994",
+          "sku": "8595632822028",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31162106609762",
+          "sku": "8595632823025",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4338795872354",
+      "handle": "hips-extrafill-metallic-grey",
+      "title": "HIPS Extrafill \"Metallic Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/hips-extrafill-metallic-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31162114211938",
+          "sku": "8595632822035",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31162114244706",
+          "sku": "8595632823032",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4338796724322",
+      "handle": "hips-extrafill-traffic-black",
+      "title": "HIPS Extrafill \"Traffic Black\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/hips-extrafill-traffic-black",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31162121650274",
+          "sku": "8595632822042",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31162121683042",
+          "sku": "8595632823049",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4341630173282",
+      "handle": "flexfill-tpe-90a-traffic-black",
+      "title": "Flexfill TPE 90A \"Traffic Black\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpe-90a-traffic-black",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31182732558434",
+          "sku": "8595632817093",
+          "values": ["1.75 mm"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "4350700552290",
+      "handle": "cpe-cf112-carbon",
+      "title": "CPE CF112 Carbon",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/cpe-cf112-carbon",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31235966009442",
+          "sku": "8595632828105",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31235966042210",
+          "sku": "8595632829041",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4361817587810",
+      "handle": "nylon-fx256-signal-red",
+      "title": "Nylon FX256 \"Signal Red\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-fx256-signal-red",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31289239896162",
+          "sku": "8595632828044",
+          "values": ["1.75 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4361817849954",
+      "handle": "nylon-fx256-sky-blue",
+      "title": "Nylon FX256 \"Sky Blue\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-fx256-sky-blue",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31289240748130",
+          "sku": "8595632828051",
+          "values": ["1.75 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4361817981026",
+      "handle": "nylon-fx256-metallic-grey",
+      "title": "Nylon FX256 \"Metallic Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-fx256-metallic-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31289240944738",
+          "sku": "8595632828068",
+          "values": ["1.75 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4361818079330",
+      "handle": "nylon-fx256-vertigo-grey",
+      "title": "Nylon FX256 \"Vertigo Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-fx256-vertigo-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31289241174114",
+          "sku": "8595632828082",
+          "values": ["1.75 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4361818374242",
+      "handle": "nylon-fx256-traffic-black",
+      "title": "Nylon FX256 \"Traffic Black\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-fx256-traffic-black",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31289242255458",
+          "sku": "8595632828075",
+          "values": ["1.75 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4393023930466",
+      "handle": "flexfill-tpu-98a-carrot-orange",
+      "title": "Flexfill TPU 98A \"Carrot Orange\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-carrot-orange",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31483109572706",
+          "sku": "8595632826231",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31483109605474",
+          "sku": "8595632827276",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4393027010658",
+      "handle": "flexfill-tpu-98a-blue-transparent",
+      "title": "Flexfill TPU 98A \"Blue Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/flexfill-tpu-98a-blue-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "31483121238114",
+          "sku": "8595632826248",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "31483121270882",
+          "sku": "8595632827283",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4422299287650",
+      "handle": "pla-extrafill-vertigo-cherry",
+      "title": "PLA Extrafill \"Vertigo Cherry\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-cherry",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "31618483257442",
+          "sku": "8595632814641",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "4422300958818",
+      "handle": "pla-extrafill-vertigo-jade",
+      "title": "PLA Extrafill \"Vertigo Jade\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-jade",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "31618487582818",
+          "sku": "8595632814665",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "4422302105698",
+      "handle": "pla-extrafill-vertigo-mystique",
+      "title": "PLA Extrafill \"Vertigo Mystique\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-mystique",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "31618493546594",
+          "sku": "8595632836001",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "31618493579362",
+          "sku": "8595632814672",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "4468282130530",
+      "handle": "pla-crystal-clear-kiwi-green",
+      "title": "PLA Crystal Clear \"Kiwi Green\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-crystal-clear-kiwi-green",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "31902946328674",
+          "sku": "8595632814627",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "4468286193762",
+      "handle": "pla-crystal-clear-tangerine-orange",
+      "title": "PLA Crystal Clear \"Tangerine Orange\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-crystal-clear-tangerine-orange",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "31902946263138",
+          "sku": "8595632814634",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "4468287307874",
+      "handle": "pla-crystal-clear-amethyst-purple",
+      "title": "PLA Crystal Clear \"Amethyst Purple\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-crystal-clear-amethyst-purple",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "31902946361442",
+          "sku": "8595632814610",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "4485931532386",
+      "handle": "nonoilen",
+      "title": "NonOilen®",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nonoilen",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "56612927635782",
+          "sku": "8595632836940",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "4502504800354",
+      "handle": "t-shirt-life-is-too-short-for-bad-filament",
+      "title": "T-shirt Life is too short for bad filament",
+      "type": "Merchandise",
+      "url": "https://shop.fillamentum.com/products/t-shirt-life-is-too-short-for-bad-filament",
+      "options": ["Gender", "Size"],
+      "variants": [
+        {
+          "id": "31951642919010",
+          "sku": "8595632820291",
+          "values": ["Women", "S"]
+        },
+        {
+          "id": "31951642951778",
+          "sku": "8595632820291",
+          "values": ["Men", "M"]
+        },
+        {
+          "id": "31951642984546",
+          "sku": "8595632820291",
+          "values": ["Men - Sorry, it was a limited edition", "L"]
+        },
+        {
+          "id": "31951643017314",
+          "sku": "8595632820291",
+          "values": ["Men - Sorry, it was a limited edition", "XL"]
+        },
+        {
+          "id": "31951643050082",
+          "sku": "8595632820291",
+          "values": ["Men - Sorry, it was a limited edition", "XXL"]
+        },
+        {
+          "id": "31951643082850",
+          "sku": "8595632820291",
+          "values": ["Women", "M"]
+        },
+        {
+          "id": "31951643115618",
+          "sku": "8595632820291",
+          "values": ["Women", "L"]
+        },
+        {
+          "id": "31951643148386",
+          "sku": "8595632820291",
+          "values": ["Women", "XXL"]
+        }
+      ]
+    },
+    {
+      "id": "4529089675362",
+      "handle": "nylon-af80-aramid-lockpad",
+      "title": "Nylon AF80 Aramid + LockPAd",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-af80-aramid-lockpad",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "32058670514274",
+          "sku": "0000000000001",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "32058670547042",
+          "sku": "0000000000002",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "4529091182690",
+      "handle": "nylon-fx256-lockpad",
+      "title": "Nylon FX256 + LockPAd",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-fx256-lockpad",
+      "options": ["Color"],
+      "variants": [
+        {
+          "id": "32058673758306",
+          "sku": "0000000000003",
+          "values": ["\"Natural\" 1.75 mm"]
+        },
+        {
+          "id": "32058673791074",
+          "sku": "0000000000004",
+          "values": ["\"Signal Red\" 1.75 mm"]
+        },
+        {
+          "id": "32058673823842",
+          "sku": "0000000000005",
+          "values": ["\"Sky Blue\" 1.75 mm"]
+        },
+        {
+          "id": "32058673856610",
+          "sku": "0000000000006",
+          "values": ["\"Metallic Grey\" 1.75 mm"]
+        },
+        {
+          "id": "32058673889378",
+          "sku": "0000000000007",
+          "values": ["\"Vertigo Grey\" 1.75 mm"]
+        },
+        {
+          "id": "32058673922146",
+          "sku": "0000000000008",
+          "values": ["\"Traffic Black\" 1.75 mm"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "4529091936354",
+      "handle": "nylon-cf15-carbon-lockpad",
+      "title": "Nylon CF15 Carbon + LockPAd",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nylon-cf15-carbon-lockpad",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "32058676445282",
+          "sku": "0000000000009",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "32058676478050",
+          "sku": "0000000000010",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6548921253986",
+      "handle": "asa-extrafill-dijon-mustard",
+      "title": "ASA Extrafill \"Dijon Mustard\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-dijon-mustard",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "39289060425826",
+          "sku": "8595632824220",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "39289060458594",
+          "sku": "8595632825142",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6548930199650",
+      "handle": "asa-extrafill-vivid-pink",
+      "title": "ASA Extrafill \"Vivid Pink\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-vivid-pink",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "39289137496162",
+          "sku": "8595632824237",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "39289137528930",
+          "sku": "8595632825159",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6548931641442",
+      "handle": "asa-extrafill-vertigo-grey",
+      "title": "ASA Extrafill \"Vertigo Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-vertigo-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "39289141854306",
+          "sku": "8595632824251",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "39289141887074",
+          "sku": "8595632825173",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6548935508066",
+      "handle": "asa-extrafill-snow-white",
+      "title": "ASA Extrafill \"Snow White\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa-extrafill-snow-white",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "39289150734434",
+          "sku": "8595632824244",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "39289150767202",
+          "sku": "8595632825166",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6602937630818",
+      "handle": "pla-extrafill-peppered-mustard",
+      "title": "PLA Extrafill \"Peppered Mustard\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-peppered-mustard",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "39441428119650",
+          "sku": "8595632814719",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "6602938220642",
+      "handle": "pla-extrafill-volcanic-dust",
+      "title": "PLA Extrafill \"Volcanic Dust\" | 2.85 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-volcanic-dust",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "39441430118498",
+          "sku": "8595632814702",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "6822030966882",
+      "handle": "timberfill-southern-pine",
+      "title": "Timberfill® \"Southern Pine\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/timberfill-southern-pine",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "40189128278114",
+          "sku": "8595632815051",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "40189128310882",
+          "sku": "8595632816058",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "6822031392866",
+      "handle": "timberfill-redheart",
+      "title": "Timberfill® \"Redheart\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/timberfill-redheart",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "40189131980898",
+          "sku": "8595632815075",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "40189132013666",
+          "sku": "8595632816072",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "6822032048226",
+      "handle": "charcoal",
+      "title": "Timberfill® \"Charcoal\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/charcoal",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "40189133619298",
+          "sku": "8595632815068",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "40189133652066",
+          "sku": "8595632816065",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "6822032408674",
+      "handle": "timberfill-terracotta",
+      "title": "Timberfill® \"Terracotta\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/timberfill-terracotta",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "40189134078050",
+          "sku": "8595632815044",
+          "values": ["1.75 mm", "750 g"]
+        },
+        {
+          "id": "40189134110818",
+          "sku": "8595632816041",
+          "values": ["2.85 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "6836769816674",
+      "handle": "petg-aloe-green",
+      "title": "PETG \"Aloe Green\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-aloe-green",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40234943447138",
+          "sku": "8595632837220",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40234945249378",
+          "sku": "8595632838241",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837593178210",
+      "handle": "petg-natural-1",
+      "title": "PETG \"Natural\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-natural-1",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238124531810",
+          "sku": "8595632837077",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238124564578",
+          "sku": "8595632838081",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837593440354",
+      "handle": "petg-ghost-white",
+      "title": "PETG \"Ghost White\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-ghost-white",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238126235746",
+          "sku": "8595632837183",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238126268514",
+          "sku": "8595632838203",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837594685538",
+      "handle": "petg-melon-yellow",
+      "title": "PETG \"Melon Yellow\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-melon-yellow",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238131216482",
+          "sku": "8595632837190",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238131249250",
+          "sku": "8595632838210",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837594751074",
+      "handle": "petg-calendula-orange",
+      "title": "PETG \"Calendula Orange\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-calendula-orange",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238131740770",
+          "sku": "8595632837206",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238131773538",
+          "sku": "8595632838227",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837609889890",
+      "handle": "petg-koala-grey",
+      "title": "PETG \"Koala Grey\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-koala-grey",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238200488034",
+          "sku": "8595632837237",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238200520802",
+          "sku": "8595632838258",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837610053730",
+      "handle": "petg-black-soul",
+      "title": "PETG \"Black Soul\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-black-soul",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238200750178",
+          "sku": "8595632837244",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238200782946",
+          "sku": "8595632838265",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837610774626",
+      "handle": "petg-gold-cloud",
+      "title": "PETG \"Gold Cloud\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-gold-cloud",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238201962594",
+          "sku": "8595632837336",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238201995362",
+          "sku": "8595632838296",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837611069538",
+      "handle": "petg-sea-wave",
+      "title": "PETG \"Sea Wave\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-sea-wave",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238202683490",
+          "sku": "8595632837282",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238202716258",
+          "sku": "8595632838302",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837611429986",
+      "handle": "petg-greedy-dragon",
+      "title": "PETG \"Greedy Dragon\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-greedy-dragon",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238204059746",
+          "sku": "8595632837299",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238204092514",
+          "sku": "8595632838319",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837611757666",
+      "handle": "petg-copper-with-me",
+      "title": "PETG \"Copper With Me\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-copper-with-me",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238205141090",
+          "sku": "8595632837305",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238205173858",
+          "sku": "8595632838326",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837612118114",
+      "handle": "petg-neon-yellow-transparent",
+      "title": "PETG \"Neon Yellow Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-neon-yellow-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238205665378",
+          "sku": "8595632837084",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238205698146",
+          "sku": "8595632838098",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837612281954",
+      "handle": "petg-lemon-yellow-transparent",
+      "title": "PETG \"Lemon Yellow Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-lemon-yellow-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238207533154",
+          "sku": "8595632837091",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238207565922",
+          "sku": "8595632838104",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837612511330",
+      "handle": "petg-neon-orange-transparent",
+      "title": "PETG \"Neon Orange Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-neon-orange-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238208286818",
+          "sku": "8595632837107",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238208319586",
+          "sku": "8595632838111",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837612773474",
+      "handle": "petg-red-hood-transparent",
+      "title": "PETG \"Red Hood Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-red-hood-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238209171554",
+          "sku": "8595632837114",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238209204322",
+          "sku": "8595632838128",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837612937314",
+      "handle": "petg-neon-pink-transparent",
+      "title": "PETG \"Neon Pink Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-neon-pink-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238209925218",
+          "sku": "8595632837121",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238209957986",
+          "sku": "8595632838135",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837613166690",
+      "handle": "petg-pink-lollipop-transparent",
+      "title": "PETG \"Pink Lollipop Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-pink-lollipop-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238210416738",
+          "sku": "8595632837138",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238210449506",
+          "sku": "8595632838142",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837613363298",
+      "handle": "petg-bunny-blue-transparent",
+      "title": "PETG \"Bunny Blue Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-bunny-blue-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238211104866",
+          "sku": "8595632837145",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238211137634",
+          "sku": "8595632838159",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837613461602",
+      "handle": "petg-deep-sea-transparent",
+      "title": "PETG \"Deep Sea Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-deep-sea-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238211399778",
+          "sku": "8595632837152",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238211432546",
+          "sku": "8595632838166",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837613592674",
+      "handle": "petg-iced-green-transparent",
+      "title": "PETG \"Iced Green Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-iced-green-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238211629154",
+          "sku": "8595632837169",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238211661922",
+          "sku": "8595632838180",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "6837613822050",
+      "handle": "petg-fresh-poison-transparent",
+      "title": "PETG \"Fresh Poison Transparent\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/petg-fresh-poison-transparent",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "40238211924066",
+          "sku": "8595632837176",
+          "values": ["1.75 mm"]
+        },
+        {
+          "id": "40238211956834",
+          "sku": "8595632838197",
+          "values": ["2.85 mm"]
+        }
+      ]
+    },
+    {
+      "id": "8626109350214",
+      "handle": "orca",
+      "title": "0rCA® | Nylon PA6 + CF10 | 600 g | 1.75",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/orca",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "48609124614470",
+          "sku": "8595632828198",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "14881336983878",
+      "handle": "asa_cf10",
+      "title": "ASA CF10 Carbon",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/asa_cf10",
+      "options": ["Diameter"],
+      "variants": [
+        {
+          "id": "54020209803590",
+          "sku": "8595632824367",
+          "values": ["1.75 mm"]
+        }
+      ]
+    },
+    {
+      "id": "14892586172742",
+      "handle": "pla-extrafill-traffic-white-1kg",
+      "title": "PLA Extrafill \"Traffic White\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-traffic-white-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54054583337286",
+          "sku": "8595632800033",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56948829651270",
+          "sku": "8595632800316",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14927107916102",
+      "handle": "pla-extrafill-light-ivory-1kg",
+      "title": "PLA Extrafill \"Light Ivory\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-light-ivory-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54184964489542",
+          "sku": "8595632800231",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56585804218694",
+          "sku": "8595632800248",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14931455803718",
+      "handle": "pla-extrafill-green-grass-1kg",
+      "title": "PLA Extrafill \"Green Grass\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-green-grass-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54201783255366",
+          "sku": "8595632800217",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949445427526",
+          "sku": "8595632800224",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14931469074758",
+      "handle": "pla-extrafill-melon-yellow-1kg",
+      "title": "PLA Extrafill \"Melon Yellow\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-melon-yellow-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54201856295238",
+          "sku": "8595632800255",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949306196294",
+          "sku": "8595632800262",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14931763790150",
+      "handle": "pla-extrafill-orange-orange-1kg",
+      "title": "PLA Extrafill \"Orange Orange\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-orange-orange-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54202467582278",
+          "sku": "8595632800002",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949448802630",
+          "sku": "8595632800279",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14931796132166",
+      "handle": "pla-extrafill-sky-blue-1kg",
+      "title": "PLA Extrafill \"Sky Blue\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-sky-blue-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54202517815622",
+          "sku": "8595632800286",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949375205702",
+          "sku": "8595632800293",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14931809206598",
+      "handle": "pla-extrafill-traffic-black-1kg",
+      "title": "PLA Extrafill \"Traffic Black\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-traffic-black-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54202639548742",
+          "sku": "8595632800026",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949119910214",
+          "sku": "8595632800309",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14931833848134",
+      "handle": "pla-extrafill-signal-red-1kg",
+      "title": "PLA Extrafill \"Signal Red\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-signal-red-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54202700267846",
+          "sku": "8595632800552",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14931845677382",
+      "handle": "pla-extrafill-traffic-red-1kg",
+      "title": "PLA Extrafill \"Traffic Red\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-traffic-red-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54202723696966",
+          "sku": "8595632800323",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949299708230",
+          "sku": "8595632800330",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14931858030918",
+      "handle": "pla-extrafill-turquoise-blue-1kg",
+      "title": "PLA Extrafill \"Turquoise Blue\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-turquoise-blue-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54202747126086",
+          "sku": "8595632800583",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56585705980230",
+          "sku": "8595632836797",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14933670658374",
+      "handle": "pla-extrafill-vertigo-starlight-1kg",
+      "title": "PLA Extrafill \"Vertigo Starlight\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-starlight-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54206100865350",
+          "sku": "8595632800019",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949390901574",
+          "sku": "8595632800385",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14954404839750",
+      "handle": "pla-extrafill-chocolate-brown-1kg",
+      "title": "PLA Extrafill \"Chocolate Brown\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-chocolate-brown-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54274601025862",
+          "sku": "8595632800422",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949414330694",
+          "sku": "8595632836919",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14959901278534",
+      "handle": "pla-extrafill-gold-happens-1kg",
+      "title": "PLA Extrafill \"Gold Happens\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-gold-happens-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54292189479238",
+          "sku": "8595632800415",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949309178182",
+          "sku": "8595632836803",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14963551109446",
+      "handle": "pla-extrafill-everybodys-magenta-1kg",
+      "title": "PLA Extrafill \"Everybody's Magenta\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-everybodys-magenta-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54301609099590",
+          "sku": "8595632800408",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949452177734",
+          "sku": "8595632836834",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966387409222",
+      "handle": "pla-extrafill-vertigo-jade-1kg",
+      "title": "PLA Extrafill \"Vertigo Jade\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-jade-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54309699912006",
+          "sku": "8595632800606",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966388392262",
+      "handle": "pla-extrafill-vertigo-cherry-1-kg-1-75-mm",
+      "title": "PLA Extrafill \"Vertigo Cherry\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-cherry-1-kg-1-75-mm",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54309705384262",
+          "sku": "8595632800590",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966843507014",
+      "handle": "pla-extrafill-mukha-1kg",
+      "title": "PLA Extrafill \"Mukha\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-mukha-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311600095558",
+          "sku": "8595632800484",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949382250822",
+          "sku": "8595632814993",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966844555590",
+      "handle": "pla-extrafill-baby-blue-1kg",
+      "title": "PLA Extrafill \"Baby Blue\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-baby-blue-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311611040070",
+          "sku": "8595632800118",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966852092230",
+      "handle": "pla-extrafill-lilac-1kg",
+      "title": "PLA Extrafill \"Lilac\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-lilac-1kg",
+      "options": ["Diameter", "Weigth"],
+      "variants": [
+        {
+          "id": "54311630373190",
+          "sku": "8595632800446",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966853861702",
+      "handle": "pla-extrafill-mint-1kg",
+      "title": "PLA Extrafill \"Mint\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-mint-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311633879366",
+          "sku": "8595632800477",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966859465030",
+      "handle": "pla-extrafill-electric-grey-1kg",
+      "title": "PLA Extrafill \"Electric Grey\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-electric-grey-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311641776454",
+          "sku": "8595632800392",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949140586822",
+          "sku": "8595632836735",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966865789254",
+      "handle": "pla-extrafill-vertigo-grey-1kg",
+      "title": "PLA Extrafill \"Vertigo Grey\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-grey-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311650492742",
+          "sku": "8595632800361",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949404238150",
+          "sku": "8595632800378",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966878503238",
+      "handle": "pla-crystal-clear-iceland-blue",
+      "title": "PLA Crystal Clear \"Iceland Blue\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-crystal-clear-iceland-blue",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311675068742",
+          "sku": "8595632800064",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56424783872326",
+          "sku": "8595632836254",
+          "values": ["1.75 mm", "2.5 Kg"]
+        },
+        {
+          "id": "56949130592582",
+          "sku": "8595632800071",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966911697222",
+      "handle": "pla-crystal-clear",
+      "title": "PLA Crystal Clear | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-crystal-clear",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311708983622",
+          "sku": "8595632800040",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "55527952187718",
+          "sku": "8595632836285",
+          "values": ["1.75 mm", "2.5 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966929293638",
+      "handle": "pla-crystal-clear-amethyst-purple-1kg",
+      "title": "PLA Crystal Clear \"Amethyst Purple\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-crystal-clear-amethyst-purple-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311782121798",
+          "sku": "8595632800170",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966935028038",
+      "handle": "pla-extrafill-vertigo-galaxy-1kg",
+      "title": "PLA Extrafill \"Vertigo Galaxy\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-galaxy-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311807975750",
+          "sku": "8595632800347",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949406269766",
+          "sku": "8595632800354",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966938206534",
+      "handle": "pla-extrafill-noble-blue-1kg",
+      "title": "PLA Extrafill \"Noble Blue\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-noble-blue-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311825703238",
+          "sku": "8595632800507",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949330510150",
+          "sku": "8595632836810",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966938992966",
+      "handle": "pla-extrafill-natural-1kg",
+      "title": "PLA Extrafill \"Natural\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-natural-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311828914502",
+          "sku": "8595632800491",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949423309126",
+          "sku": "8595632814733",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966941516102",
+      "handle": "pla-extrafill-metallic-grey-1kg",
+      "title": "PLA Extrafill \"Metallic Grey\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-metallic-grey-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311859650886",
+          "sku": "8595632800460",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949396832582",
+          "sku": "8595632836742",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966944072006",
+      "handle": "pla-extrafill-purple-red-1kg",
+      "title": "PLA Extrafill \"Purple Red\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-purple-red-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311865975110",
+          "sku": "8595632800538",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966945448262",
+      "handle": "pla-extrafill-traffic-yellow-1kg",
+      "title": "PLA Extrafill \"Traffic Yellow\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-traffic-yellow-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311872659782",
+          "sku": "8595632800576",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949363933510",
+          "sku": "8595632836841",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966947217734",
+      "handle": "pla-extrafill-pearl-night-blue-1kg",
+      "title": "PLA Extrafill \"Pearl Night Blue\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-pearl-night-blue-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311885406534",
+          "sku": "8595632800514",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949425307974",
+          "sku": "8595632836933",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966948725062",
+      "handle": "pla-extrafill-concrete-grey-1kg",
+      "title": "PLA Extrafill \"Concrete Grey\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-concrete-grey-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311890747718",
+          "sku": "8595632800156",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949418918214",
+          "sku": "8595632800163",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966949347654",
+      "handle": "pla-extrafill-cobalt-blue-1kg",
+      "title": "PLA Extrafill \"Cobalt Blue\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-cobalt-blue-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311893139782",
+          "sku": "8595632800132",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949446902086",
+          "sku": "8595632800149",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966949937478",
+      "handle": "pla-extrafill-luminous-green-1kg",
+      "title": "PLA Extrafill \"Luminous Green\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-luminous-green-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311907066182",
+          "sku": "8595632800453",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966951674182",
+      "handle": "pla-extrafill-pearl-ruby-red-1kg",
+      "title": "PLA Extrafill \"Pearl Ruby Red\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-pearl-ruby-red-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311925907782",
+          "sku": "8595632800521",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966952493382",
+      "handle": "pla-extrafill-rapunzel-silver-1kg",
+      "title": "PLA Extrafill \"Rapunzel Silver\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-rapunzel-silver-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311934329158",
+          "sku": "8595632800545",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "14966954918214",
+      "handle": "pla-extrafill-iron-grey-1kg",
+      "title": "PLA Extrafill \"Iron Grey\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-iron-grey-1kg",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "54311943799110",
+          "sku": "8595632800439",
+          "values": ["1.75 mm", "1 Kg"]
+        },
+        {
+          "id": "56949296759110",
+          "sku": "8595632836780",
+          "values": ["2.85 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15051386388806",
+      "handle": "pla-extrafill-2-5kg",
+      "title": "PLA Extrafill | 2.5 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-2-5kg",
+      "options": ["Diameter", "Weight", "Color"],
+      "variants": [
+        {
+          "id": "54668186845510",
+          "sku": "8595632813590",
+          "values": ["1.75 mm", "2.5 Kg", "Vertigo Grey"]
+        },
+        {
+          "id": "54712546492742",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Concrete Grey"]
+        },
+        {
+          "id": "54712546525510",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Sky Blue"]
+        },
+        {
+          "id": "54712546558278",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Metallic Grey"]
+        },
+        {
+          "id": "54712546591046",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Iron Grey"]
+        },
+        {
+          "id": "54712546623814",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Light Ivory"]
+        },
+        {
+          "id": "54712546656582",
+          "sku": "8595632836230",
+          "values": ["1.75 mm", "2.5 Kg", "Orange Orange"]
+        },
+        {
+          "id": "54712546689350",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Rapunzel Silver"]
+        },
+        {
+          "id": "54712546722118",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Traffic Black"]
+        },
+        {
+          "id": "54712546754886",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Traffic Red"]
+        },
+        {
+          "id": "54712546787654",
+          "sku": "",
+          "values": ["1.75 mm", "2.5 Kg", "Traffic White"]
+        },
+        {
+          "id": "54668186878278",
+          "sku": "8595632814528",
+          "values": ["2.85 mm", "2.5 Kg", "Vertigo Grey"]
+        },
+        {
+          "id": "54712546820422",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Concrete Grey"]
+        },
+        {
+          "id": "54712546853190",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Sky Blue"]
+        },
+        {
+          "id": "54712546885958",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Metallic Grey"]
+        },
+        {
+          "id": "54712546918726",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Iron Grey"]
+        },
+        {
+          "id": "54712546951494",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Light Ivory"]
+        },
+        {
+          "id": "54712546984262",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Orange Orange"]
+        },
+        {
+          "id": "54712547017030",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Rapunzel Silver"]
+        },
+        {
+          "id": "54712547049798",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Traffic Black"]
+        },
+        {
+          "id": "54712547082566",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Traffic Red"]
+        },
+        {
+          "id": "54712547115334",
+          "sku": "",
+          "values": ["2.85 mm", "2.5 Kg", "Traffic White"]
+        }
+      ]
+    },
+    {
+      "id": "15131921154374",
+      "handle": "pla-extrafill-turkey-egg-1-kg-1-75-mm",
+      "title": "PLA Extrafill \"Turkey Egg\" | 1 KG",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-turkey-egg-1-kg-1-75-mm",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55014991331654",
+          "sku": "8595632800620",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15271283491142",
+      "handle": "pla-extrafill-cairo-gold",
+      "title": "PLA Extrafill \"Cairo Gold\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-cairo-gold",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55520634896710",
+          "sku": "8595632836872",
+          "values": ["1.75 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "15271284244806",
+      "handle": "pla-extrafill-marrakesh-red",
+      "title": "PLA Extrafill \"Marrakesh Red\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/pla-extrafill-marrakesh-red",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55520641352006",
+          "sku": "8595632836889",
+          "values": ["1.75 mm", "750 g"]
+        }
+      ]
+    },
+    {
+      "id": "15382958244166",
+      "handle": "repetg-loopfill-traffic-black",
+      "title": "rePETG Loopfill \"Traffic Black\" | 1 KG | 1.75 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/repetg-loopfill-traffic-black",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55855226290502",
+          "sku": "8595632838371",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15391572197702",
+      "handle": "repetg-loopfill-traffic-white-1-kg-1-75-mm",
+      "title": "rePETG Loopfill \"Traffic White\" | 1 KG | 1.75 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/repetg-loopfill-traffic-white-1-kg-1-75-mm",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55877914427718",
+          "sku": "8595632838333",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15391574720838",
+      "handle": "repetg-loopfill-traffic-red-1-kg-1-75-mm",
+      "title": "rePETG Loopfill \"Traffic Red\" | 1 KG | 1.75 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/repetg-loopfill-traffic-red-1-kg-1-75-mm",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55877923569990",
+          "sku": "8595632838364",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15391576129862",
+      "handle": "repetg-loopfill-sky-blue-1-kg-1-75-mm",
+      "title": "rePETG Loopfill \"Sky Blue\" | 1 KG | 1.75 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/repetg-loopfill-sky-blue-1-kg-1-75-mm",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55877930451270",
+          "sku": "8595632838357",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15391582814534",
+      "handle": "repetg-loopfill-luminous-yellow-1-kg-1-75-mm",
+      "title": "rePETG Loopfill \"Luminous Yellow\" | 1 KG | 1.75 mm",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/repetg-loopfill-luminous-yellow-1-kg-1-75-mm",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55877964333382",
+          "sku": "8595632838340",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15394548187462",
+      "handle": "repetg-loopfill-custom-color",
+      "title": "rePETG Loopfill \"Custom Color\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/repetg-loopfill-custom-color",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "55885014761798",
+          "sku": "",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15570105532742",
+      "handle": "nonoilen-ginger-shot",
+      "title": "NonOilen® \"Ginger Shot\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nonoilen-ginger-shot",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "56647488209222",
+          "sku": "8595632836957",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15570106122566",
+      "handle": "nonoilen-red-sunset",
+      "title": "NonOilen® \"Red Sunset\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nonoilen-red-sunset",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "56647489749318",
+          "sku": "8595632836964",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15570107564358",
+      "handle": "nonoilen-dark-stone",
+      "title": "NonOilen® \"Dark Stone\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nonoilen-dark-stone",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "56647495483718",
+          "sku": "8595632836971",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15570108547398",
+      "handle": "nonoilen-arctic-blue",
+      "title": "NonOilen® \"Arctic Blue\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nonoilen-arctic-blue",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "56647498465606",
+          "sku": "8595632836988",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    },
+    {
+      "id": "15570109038918",
+      "handle": "nonoilen-whispering-grass",
+      "title": "NonOilen® \"Whispering Grass\"",
+      "type": "filament for 3D printing",
+      "url": "https://shop.fillamentum.com/products/nonoilen-whispering-grass",
+      "options": ["Diameter", "Weight"],
+      "variants": [
+        {
+          "id": "56647503675718",
+          "sku": "8595632836995",
+          "values": ["1.75 mm", "1 Kg"]
+        }
+      ]
+    }
+  ]
+}

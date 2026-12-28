@@ -438,22 +438,6 @@
       "description_diameters": [1.75]
     },
     {
-      "id": "2112884289",
-      "handle": "dark-cherry-red-abs-filament",
-      "title": "Dark Cherry Red ABS Filament AMS Compatible",
-      "type": "ABS Filament",
-      "url": "https://atomicfilament.com/products/dark-cherry-red-abs-filament",
-      "options": ["Size"],
-      "variants": [
-        {
-          "id": "6779140033",
-          "sku": "707568781463",
-          "values": ["1.75mm - 1KG"]
-        }
-      ],
-      "description_diameters": [1.75]
-    },
-    {
       "id": "2232630657",
       "handle": "bright-orange-translucent-pla",
       "title": "Translucent Bright Orange PLA Filament AMS Compatible",
@@ -2995,7 +2979,8 @@
           "sku": "707568781180",
           "values": ["2.85mm - 1KG Original Atomic Design"]
         }
-      ]
+      ],
+      "description_diameters": [2.85]
     },
     {
       "id": "7640282726461",
@@ -3010,7 +2995,8 @@
           "sku": "",
           "values": ["2.85mm - 3.5KG"]
         }
-      ]
+      ],
+      "description_diameters": [2.85]
     },
     {
       "id": "7640285577277",
@@ -3993,6 +3979,101 @@
           "values": ["1.75mm - 1KG"]
         }
       ]
+    },
+    {
+      "id": "8124566700093",
+      "handle": "navy-opaque-pctg-pro-filament-ams-compatible",
+      "title": "Navy Opaque PCTG PRO Filament AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/navy-opaque-pctg-pro-filament-ams-compatible",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44556231639101",
+          "sku": "742259873058",
+          "values": ["1.75mm - 1KG"]
+        }
+      ]
+    },
+    {
+      "id": "8189212852285",
+      "handle": "amethyst-violet-gemstone-translucent-pctg-pro-filament-ams-compatible-copy",
+      "title": "Amethyst Translucent PCTG PRO Filament - AMS Compatible",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/amethyst-violet-gemstone-translucent-pctg-pro-filament-ams-compatible-copy",
+      "options": ["Size"],
+      "variants": [
+        {
+          "id": "44887124934717",
+          "sku": "",
+          "values": ["1.75mm - 1KG"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8195414523965",
+      "handle": "tropical-sea-iridescent-translucent-pctg-pro-ams-compatible",
+      "title": "Tropical Sea Iridescent Translucent PCTG PRO",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/tropical-sea-iridescent-translucent-pctg-pro-ams-compatible",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44970753753149",
+          "sku": "742259873126",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8195422027837",
+      "handle": "golden-blood-diamond-translucent-pctg-pro-ams-compatible",
+      "title": "Golden Blood Diamond Translucent PCTG PRO",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/golden-blood-diamond-translucent-pctg-pro-ams-compatible",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44970785472573",
+          "sku": "742259872884",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8195431563325",
+      "handle": "aqua-translucent-pctg-pro-ams-compatible",
+      "title": "Aqua Translucent PCTG PRO",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/aqua-translucent-pctg-pro-ams-compatible",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44970808574013",
+          "sku": "742259873089",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8195433857085",
+      "handle": "starry-night-translucent-pctg-pro-ams-compatible",
+      "title": "Starry Night Translucent PCTG PRO Filament",
+      "type": "PCTG Filament",
+      "url": "https://atomicfilament.com/products/starry-night-translucent-pctg-pro-ams-compatible",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "44970818338877",
+          "sku": "742259873140",
+          "values": ["Default Title"]
+        }
+      ],
+      "description_diameters": [1.75]
     }
   ]
 }

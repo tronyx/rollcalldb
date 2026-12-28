@@ -1,0 +1,18 @@
+{
+  "brand": "Atomic Filament",
+  "material": "PCTG",
+  "product": "PCTG PRO",
+  "color": "Amethyst Violet Gemstone Translucent",
+  "color_hex": "#B94CA7",
+  "translucent": true,
+  "nozzle_temp_c": [255, 272],
+  "bed_temp_c": [70, 90],
+  "sizes": [
+    {
+      "weight_g": 1000,
+      "diameter_mm": 1.75
+    }
+  ],
+  "source_url": "https://atomicfilament.com/products/amethyst-violet-gemstone-translucent-pctg-pro-filament-ams-compatible-copy",
+  "submitted_by": "shop-watch"
+}
