@@ -1,0 +1,5376 @@
+{
+  "brand": "Polymaker",
+  "url": "https://us.polymaker.com",
+  "products": [
+    {
+      "id": "6616970756153",
+      "handle": "polycast",
+      "title": "PolyCast™",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polycast",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574341124153",
+          "sku": "PJ03001",
+          "values": ["Natural", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574340960313",
+          "sku": "PJ03003",
+          "values": ["Natural", "1.75mm", "3kg"]
+        },
+        {
+          "id": "39574341058617",
+          "sku": "PJ03002",
+          "values": ["Natural", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574340993081",
+          "sku": "PM70815",
+          "values": ["Natural", "2.85mm", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616970788921",
+      "handle": "polydissolve-s1",
+      "title": "PolyDissolve™ S1 (PVA)",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polydissolve-s1",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574341091385",
+          "sku": "PH01001",
+          "values": ["Natural", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341025849",
+          "sku": "PH01002",
+          "values": ["Natural", "2.85mm", "0.75kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616970821689",
+      "handle": "polyflex-tpu90",
+      "title": "PolyFlex™ TPU90",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polyflex-tpu90",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574341320761",
+          "sku": "PD02001",
+          "values": ["Black", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341353529",
+          "sku": "PD02006",
+          "values": ["Black", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574341287993",
+          "sku": "PD02002",
+          "values": ["White", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341582905",
+          "sku": "PD02007",
+          "values": ["White", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574341255225",
+          "sku": "PD02003",
+          "values": ["Grey", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341189689",
+          "sku": "PD02005",
+          "values": ["Polymaker Teal", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341517369",
+          "sku": "PD02010",
+          "values": ["Polymaker Teal", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574341222457",
+          "sku": "PD02004",
+          "values": ["Clear", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341419065",
+          "sku": "PD02009",
+          "values": ["Clear", "2.85mm", "0.75kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616970854457",
+      "handle": "polyflex-tpu95",
+      "title": "PolyFlex™ TPU95",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polyflex-tpu95",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574341681209",
+          "sku": "PD01001",
+          "values": ["Black", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341746745",
+          "sku": "PD01007",
+          "values": ["Black", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574341648441",
+          "sku": "PD01002",
+          "values": ["White", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341976121",
+          "sku": "PD01008",
+          "values": ["White", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574341484601",
+          "sku": "PD01005",
+          "values": ["Blue", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341812281",
+          "sku": "PD01011",
+          "values": ["Blue", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574341615673",
+          "sku": "PD01003",
+          "values": ["Red", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341910585",
+          "sku": "PD01009",
+          "values": ["Red", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574341550137",
+          "sku": "PD01004",
+          "values": ["Yellow", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574342041657",
+          "sku": "PD01010",
+          "values": ["Yellow", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574341386297",
+          "sku": "PD01006",
+          "values": ["Orange", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574341877817",
+          "sku": "PD01012",
+          "values": ["Orange", "2.85mm", "0.75kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616970887225",
+      "handle": "polyflex-tpu95-hf",
+      "title": "PolyFlex™ TPU95-HF",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polyflex-tpu95-hf",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574341779513",
+          "sku": "PD03001",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574341713977",
+          "sku": "PD03002",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574341845049",
+          "sku": "PD03003",
+          "values": ["Clear", "1.75mm", "1kg"]
+        },
+        {
+          "id": "45964669780025",
+          "sku": "PD03007",
+          "values": ["Translucent Red", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616970919993",
+      "handle": "polylite-abs",
+      "title": "PolyLite™ ABS",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-abs",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574342762553",
+          "sku": "PE01001",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40314305380409",
+          "sku": "PE01033",
+          "values": ["Black", "1.75mm", "3kg"]
+        },
+        {
+          "id": "42712697536569",
+          "sku": "PE01040",
+          "values": ["Black", "1.75mm", "5kg"]
+        },
+        {
+          "id": "39574342729785",
+          "sku": "PE01002",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "42713314361401",
+          "sku": "PE01045",
+          "values": ["White", "1.75mm", "3kg"]
+        },
+        {
+          "id": "42712697569337",
+          "sku": "PE01043",
+          "values": ["White", "1.75mm", "5kg"]
+        },
+        {
+          "id": "39574342697017",
+          "sku": "PE01003",
+          "values": ["Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "42713318850617",
+          "sku": "PE01024",
+          "values": ["Grey", "1.75mm", "3kg"]
+        },
+        {
+          "id": "42712697602105",
+          "sku": "PE01039",
+          "values": ["Grey", "1.75mm", "5kg"]
+        },
+        {
+          "id": "39574342565945",
+          "sku": "PE01007",
+          "values": ["Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574342664249",
+          "sku": "PE01004",
+          "values": ["Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574342631481",
+          "sku": "PE01005",
+          "values": ["Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574342598713",
+          "sku": "PE01006",
+          "values": ["Yellow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574342467641",
+          "sku": "PE01009",
+          "values": ["Orange", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574342434873",
+          "sku": "PE01010",
+          "values": ["Teal", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574342500409",
+          "sku": "PE01008",
+          "values": ["Purple", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40626872123449",
+          "sku": "PE01029",
+          "values": ["Pink", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40626872156217",
+          "sku": "PE01030",
+          "values": ["Lime", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40626872188985",
+          "sku": "PE01031",
+          "values": ["Light Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40626872221753",
+          "sku": "PE01028",
+          "values": ["Dark Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "41007750119481",
+          "sku": "PE01032",
+          "values": ["Gold", "1.75mm", "1kg"]
+        },
+        {
+          "id": "41590530146361",
+          "sku": "PE01054",
+          "values": ["Dark Purple", "1.75mm", "1kg"]
+        },
+        {
+          "id": "42919123976249",
+          "sku": "PE01056",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "48932473012281",
+          "sku": "PE01022",
+          "values": ["Lulzbot Green", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616970985529",
+      "handle": "polylite-lw-pla",
+      "title": "PolyLite™ LW-PLA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-lw-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574342893625",
+          "sku": "PA08001",
+          "values": ["Black", "0.8kg"]
+        },
+        {
+          "id": "39574342860857",
+          "sku": "PA08002",
+          "values": ["White", "0.8kg"]
+        },
+        {
+          "id": "39574342828089",
+          "sku": "PA08003",
+          "values": ["Grey", "0.8kg"]
+        },
+        {
+          "id": "39574342795321",
+          "sku": "PA08004",
+          "values": ["Wood", "0.8kg"]
+        },
+        {
+          "id": "40603758526521",
+          "sku": "PA08007",
+          "values": ["Bright Orange", "0.8kg"]
+        },
+        {
+          "id": "40603758559289",
+          "sku": "PA08009",
+          "values": ["Bright Yellow", "0.8kg"]
+        },
+        {
+          "id": "40620593905721",
+          "sku": "PA08008",
+          "values": ["Bright Green", "0.8kg"]
+        },
+        {
+          "id": "41590536994873",
+          "sku": "PA08010",
+          "values": ["Bright Red", "0.8kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971018297",
+      "handle": "asa",
+      "title": "Polymaker™ ASA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/asa",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574343254073",
+          "sku": "PF01001",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "39574343286841",
+          "sku": "PF01020",
+          "values": ["Black", "3kg"]
+        },
+        {
+          "id": "40314278019129",
+          "sku": "PM70991",
+          "values": ["Black", "5kg"]
+        },
+        {
+          "id": "41297658314809",
+          "sku": "PF01044",
+          "values": ["Jet Black", "1kg"]
+        },
+        {
+          "id": "39574343221305",
+          "sku": "PF01002",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "39574343352377",
+          "sku": "PF01021",
+          "values": ["White", "3kg"]
+        },
+        {
+          "id": "41214084153401",
+          "sku": "PF01038",
+          "values": ["White", "5kg"]
+        },
+        {
+          "id": "39574343188537",
+          "sku": "PF01003",
+          "values": ["Grey", "1kg"]
+        },
+        {
+          "id": "40314775830585",
+          "sku": "PF01023",
+          "values": ["Grey", "3kg"]
+        },
+        {
+          "id": "41214084251705",
+          "sku": "PF01039",
+          "values": ["Grey", "5kg"]
+        },
+        {
+          "id": "39574343123001",
+          "sku": "PF01005",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "40558450245689",
+          "sku": "PF01033",
+          "values": ["Blue", "3kg"]
+        },
+        {
+          "id": "39574343155769",
+          "sku": "PF01004",
+          "values": ["Red", "1kg"]
+        },
+        {
+          "id": "40294530875449",
+          "sku": "PF01030",
+          "values": ["Green", "1kg"]
+        },
+        {
+          "id": "39597309231161",
+          "sku": "PF01007",
+          "values": ["Orange", "1kg"]
+        },
+        {
+          "id": "40294530908217",
+          "sku": "PF01031",
+          "values": ["Yellow", "1kg"]
+        },
+        {
+          "id": "39597310148665",
+          "sku": "PF01008",
+          "values": ["Purple", "1kg"]
+        },
+        {
+          "id": "40294530940985",
+          "sku": "PF01029",
+          "values": ["Polymaker Teal", "1kg"]
+        },
+        {
+          "id": "39574343090233",
+          "sku": "PF01006",
+          "values": ["Natural", "1kg"]
+        },
+        {
+          "id": "39574343319609",
+          "sku": "PF01022",
+          "values": ["Natural", "3kg"]
+        },
+        {
+          "id": "39597309624377",
+          "sku": "PF01009",
+          "values": ["Army Green", "1kg"]
+        },
+        {
+          "id": "40627010109497",
+          "sku": "PF01032",
+          "values": ["Army Brown", "1kg"]
+        },
+        {
+          "id": "41170857918521",
+          "sku": "PF01037",
+          "values": ["Dark Grey", "1kg"]
+        },
+        {
+          "id": "41159525826617",
+          "sku": "PF01040",
+          "values": ["Pop Blue", "1kg"]
+        },
+        {
+          "id": "41159525859385",
+          "sku": "PF01041",
+          "values": ["Pop Pink", "1kg"]
+        },
+        {
+          "id": "41159525892153",
+          "sku": "PF01042",
+          "values": ["Pop Green", "1kg"]
+        },
+        {
+          "id": "41590534897721",
+          "sku": "PF01047",
+          "values": ["Dark Purple", "1kg"]
+        },
+        {
+          "id": "41590536634425",
+          "sku": "PF01046",
+          "values": ["Dark Gray Green", "1kg"]
+        },
+        {
+          "id": "41590536667193",
+          "sku": "PF01045",
+          "values": ["Olive Brown", "1kg"]
+        },
+        {
+          "id": "46477278117945",
+          "sku": "PF01049",
+          "values": ["Jet Black", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971051065",
+      "handle": "polylite-pc",
+      "title": "PolyLite™ PC",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-pc",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574343516217",
+          "sku": "PC01001",
+          "values": ["Transparent", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574343548985",
+          "sku": "PC01003",
+          "values": ["Transparent", "1.75mm", "3kg"]
+        },
+        {
+          "id": "39574343483449",
+          "sku": "PC01002",
+          "values": ["Transparent", "2.85mm", "1kg"]
+        },
+        {
+          "id": "39574343581753",
+          "sku": "PC01004",
+          "values": ["Transparent", "2.85mm", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971116601",
+      "handle": "petg",
+      "title": "Polymaker™ PETG",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/petg",
+      "options": ["Color", "Type", "Weight"],
+      "variants": [
+        {
+          "id": "45079221108793",
+          "sku": "PB05001",
+          "values": ["Black", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221338169",
+          "sku": "PB05008",
+          "values": ["Dark Grey", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221403705",
+          "sku": "PB05010",
+          "values": ["Silver", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221174329",
+          "sku": "PB05003",
+          "values": ["Grey", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221141561",
+          "sku": "PB05002",
+          "values": ["White", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221665849",
+          "sku": "PB05018",
+          "values": ["Pink", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221633081",
+          "sku": "PB05017",
+          "values": ["Magenta", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221207097",
+          "sku": "PB05004",
+          "values": ["Red", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221239865",
+          "sku": "PB05005",
+          "values": ["Orange", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221436473",
+          "sku": "PB05011",
+          "values": ["Green", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221305401",
+          "sku": "PB05007",
+          "values": ["Yellow", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221567545",
+          "sku": "PB05015",
+          "values": ["Lime", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221600313",
+          "sku": "PB05016",
+          "values": ["Dark Green", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221370937",
+          "sku": "PB05009",
+          "values": ["Teal", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221469241",
+          "sku": "PB05012",
+          "values": ["Electric Blue", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221272633",
+          "sku": "PB05006",
+          "values": ["Blue", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221534777",
+          "sku": "PB05014",
+          "values": ["Dark Blue", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221502009",
+          "sku": "PB05013",
+          "values": ["Purple", "New Formula", "1kg"]
+        },
+        {
+          "id": "45079221698617",
+          "sku": "PB05019",
+          "values": ["Dark Purple", "New Formula", "1kg"]
+        },
+        {
+          "id": "41266031132729",
+          "sku": "PB01044",
+          "values": ["Clear", "New Formula", "3kg"]
+        },
+        {
+          "id": "45588258095161",
+          "sku": "PB05020",
+          "values": ["Army Brown", "New Formula", "1kg"]
+        },
+        {
+          "id": "45588258553913",
+          "sku": "PB05021",
+          "values": ["Galaxy Black", "New Formula", "1kg"]
+        },
+        {
+          "id": "45588259078201",
+          "sku": "PB05022",
+          "values": ["Galaxy Dark Grey", "New Formula", "1kg"]
+        },
+        {
+          "id": "45588259176505",
+          "sku": "PB05023",
+          "values": ["Galaxy Blue", "New Formula", "1kg"]
+        },
+        {
+          "id": "45588259504185",
+          "sku": "PB05024",
+          "values": ["Galaxy Red", "New Formula", "1kg"]
+        },
+        {
+          "id": "46478226882617",
+          "sku": "PB01050",
+          "values": ["Grey", "Old Formula", "5kg"]
+        },
+        {
+          "id": "46478243037241",
+          "sku": "PB01051",
+          "values": ["Clear", "Old Formula", "5kg"]
+        },
+        {
+          "id": "46482657542201",
+          "sku": "PB01049",
+          "values": ["White", "Old Formula", "5kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971149369",
+      "handle": "cope-filament",
+      "title": "Panchroma™ CoPE",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/cope-filament",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43631571370041",
+          "sku": "CA14001",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "44214783213625",
+          "sku": "CA14018",
+          "values": ["Dark Grey", "1kg"]
+        },
+        {
+          "id": "43631571435577",
+          "sku": "CA14011",
+          "values": ["Steel Grey", "1kg"]
+        },
+        {
+          "id": "43631571468345",
+          "sku": "CA14003",
+          "values": ["Grey", "1kg"]
+        },
+        {
+          "id": "43631571566649",
+          "sku": "CA14012",
+          "values": ["Brown", "1kg"]
+        },
+        {
+          "id": "44154303610937",
+          "sku": "CA14027",
+          "values": ["Tan", "1kg"]
+        },
+        {
+          "id": "44152654135353",
+          "sku": "CA14015",
+          "values": ["Beige", "1kg"]
+        },
+        {
+          "id": "44152656101433",
+          "sku": "CA14017",
+          "values": ["Cream", "1kg"]
+        },
+        {
+          "id": "43631571402809",
+          "sku": "CA14002",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "44154310197305",
+          "sku": "CA14016",
+          "values": ["Cold White", "1kg"]
+        },
+        {
+          "id": "44154234994745",
+          "sku": "CA14025",
+          "values": ["Pink", "1kg"]
+        },
+        {
+          "id": "44154775404601",
+          "sku": "CA14022",
+          "values": ["Magenta", "1kg"]
+        },
+        {
+          "id": "43631571533881",
+          "sku": "CA14005",
+          "values": ["Red", "1kg"]
+        },
+        {
+          "id": "44154125484089",
+          "sku": "CA14028",
+          "values": ["Wine Red", "1kg"]
+        },
+        {
+          "id": "43631571599417",
+          "sku": "CA14007",
+          "values": ["Orange", "1kg"]
+        },
+        {
+          "id": "43631571632185",
+          "sku": "CA14006",
+          "values": ["Yellow", "1kg"]
+        },
+        {
+          "id": "44152627724345",
+          "sku": "CA14020",
+          "values": ["Lemon Yellow", "1kg"]
+        },
+        {
+          "id": "44152643289145",
+          "sku": "CA14021",
+          "values": ["Lime Green", "1kg"]
+        },
+        {
+          "id": "44152657674297",
+          "sku": "CA14024",
+          "values": ["Olive Green", "1kg"]
+        },
+        {
+          "id": "43631571664953",
+          "sku": "CA14008",
+          "values": ["Green", "1kg"]
+        },
+        {
+          "id": "44154291519545",
+          "sku": "CA14019",
+          "values": ["Jungle Green", "1kg"]
+        },
+        {
+          "id": "44207272263737",
+          "sku": "CA14023",
+          "values": ["Olive Drab Green", "1kg"]
+        },
+        {
+          "id": "43631571697721",
+          "sku": "CA14010",
+          "values": ["Polymaker Teal", "1kg"]
+        },
+        {
+          "id": "44152650039353",
+          "sku": "CA14013",
+          "values": ["Aqua Blue", "1kg"]
+        },
+        {
+          "id": "44152641617977",
+          "sku": "CA14026",
+          "values": ["Stone Blue", "1kg"]
+        },
+        {
+          "id": "43631571730489",
+          "sku": "CA14004",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "43631571501113",
+          "sku": "CA14009",
+          "values": ["Purple", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971182137",
+      "handle": "polymaker-pc-abs",
+      "title": "Polymaker PC-ABS",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymaker-pc-abs",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574346235961",
+          "sku": "PC04001",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346268729",
+          "sku": "PM70257",
+          "values": ["Black", "2.85mm", "1kg"]
+        },
+        {
+          "id": "39574346203193",
+          "sku": "PC04002",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346301497",
+          "sku": "PM70255",
+          "values": ["White", "2.85mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971214905",
+      "handle": "polylite-pla-pro",
+      "title": "PolyLite™ PLA Pro",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-pla-pro",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574346334265",
+          "sku": "PA07001",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40683186126905",
+          "sku": "PA07032",
+          "values": ["Black", "1.75mm", "3kg"]
+        },
+        {
+          "id": "40683208867897",
+          "sku": "PA07036",
+          "values": ["Black", "1.75mm", "5kg"]
+        },
+        {
+          "id": "39574346760249",
+          "sku": "PA07013",
+          "values": ["Black", "2.85mm", "1kg"]
+        },
+        {
+          "id": "39574346367033",
+          "sku": "PA07002",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43205989269561",
+          "sku": "PA07050",
+          "values": ["White", "1.75mm", "3kg"]
+        },
+        {
+          "id": "43205991170105",
+          "sku": "PA07048",
+          "values": ["White", "1.75mm", "5kg"]
+        },
+        {
+          "id": "39574346793017",
+          "sku": "PA07014",
+          "values": ["White", "2.85mm", "1kg"]
+        },
+        {
+          "id": "41232636903481",
+          "sku": "PA07053",
+          "values": ["Cold White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346661945",
+          "sku": "PA07010",
+          "values": ["Orange", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39669383757881",
+          "sku": "PA07027",
+          "values": ["Army Beige", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346629177",
+          "sku": "PA07009",
+          "values": ["Yellow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40294510362681",
+          "sku": "PA07030",
+          "values": ["Light Yellow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346530873",
+          "sku": "PA07006",
+          "values": ["Army Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40294510329913",
+          "sku": "PA07029",
+          "values": ["Light Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346596409",
+          "sku": "PA07008",
+          "values": ["Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346727481",
+          "sku": "PA07012",
+          "values": ["Polymaker Teal", "1.75mm", "1kg"]
+        },
+        {
+          "id": "41094261047353",
+          "sku": "PA07042",
+          "values": ["Blue-Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40294510297145",
+          "sku": "PA07028",
+          "values": ["Light Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346465337",
+          "sku": "PA07005",
+          "values": ["Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346399801",
+          "sku": "PA07003",
+          "values": ["Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43205757796409",
+          "sku": "PA07051",
+          "values": ["Grey", "1.75mm", "3kg"]
+        },
+        {
+          "id": "43205994840121",
+          "sku": "PA07049",
+          "values": ["Grey", "1.75mm", "5kg"]
+        },
+        {
+          "id": "39574346825785",
+          "sku": "PA07015",
+          "values": ["Grey", "2.85mm", "1kg"]
+        },
+        {
+          "id": "39574346694713",
+          "sku": "PA07011",
+          "values": ["Purple", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40603693285433",
+          "sku": "PA07031",
+          "values": ["Dark Purple", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40603693219897",
+          "sku": "PA07034",
+          "values": ["Magenta", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39669383725113",
+          "sku": "PA07026",
+          "values": ["Pink", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40603693187129",
+          "sku": "PA07035",
+          "values": ["Light Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "39574346432569",
+          "sku": "PA07004",
+          "values": ["Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "40603693252665",
+          "sku": "PA07033",
+          "values": ["Brown", "1.75mm", "1kg"]
+        },
+        {
+          "id": "41591027761209",
+          "sku": "PA07056",
+          "values": ["Dark Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "44933121114169",
+          "sku": "PA07043",
+          "values": ["3D Print General Flat Dark Earth", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971345977",
+      "handle": "polymax-pc",
+      "title": "PolyMax™ PC",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymax-pc",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574347776057",
+          "sku": "PC02001",
+          "values": ["Black", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574347808825",
+          "sku": "PC02007",
+          "values": ["Black", "1.75mm", "3kg"]
+        },
+        {
+          "id": "39574347907129",
+          "sku": "PC02003",
+          "values": ["Black", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574347874361",
+          "sku": "PC02009",
+          "values": ["Black", "2.85mm", "3kg"]
+        },
+        {
+          "id": "39574347743289",
+          "sku": "PC02002",
+          "values": ["White", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574347841593",
+          "sku": "PC02006",
+          "values": ["White", "1.75mm", "3kg"]
+        },
+        {
+          "id": "39574347972665",
+          "sku": "PC02004",
+          "values": ["White", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574347939897",
+          "sku": "PC02008",
+          "values": ["White", "2.85mm", "3kg"]
+        },
+        {
+          "id": "40314298269753",
+          "sku": "PC02005",
+          "values": ["Grey", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "40314298335289",
+          "sku": "PC02011",
+          "values": ["Blue", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "40314298368057",
+          "sku": "PC02010",
+          "values": ["Red", "1.75mm", "0.75kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971378745",
+      "handle": "polymax-pc-fr",
+      "title": "PolyMax™ PC-FR",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymax-pc-fr",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574348038201",
+          "sku": "PC03001",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "39574348005433",
+          "sku": "PC03002",
+          "values": ["White", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971411513",
+      "handle": "polymax-petg",
+      "title": "PolyMax™ PETG",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymax-petg",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574348169273",
+          "sku": "PB02001",
+          "values": ["Black", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "46484103757881",
+          "sku": "PB02002",
+          "values": ["White", "1.75mm", "0.75kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971477049",
+      "handle": "polymax-pla",
+      "title": "PolyMax™ PLA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymax-pla",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574348595257",
+          "sku": "PA06001",
+          "values": ["Black", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574348628025",
+          "sku": "PA06024",
+          "values": ["Black", "1.75mm", "3kg"]
+        },
+        {
+          "id": "39574348922937",
+          "sku": "PA06011",
+          "values": ["Black", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574348824633",
+          "sku": "PA06027",
+          "values": ["Black", "2.85mm", "3kg"]
+        },
+        {
+          "id": "39574348562489",
+          "sku": "PA06002",
+          "values": ["White", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574348726329",
+          "sku": "PA06023",
+          "values": ["White", "1.75mm", "3kg"]
+        },
+        {
+          "id": "39574349873209",
+          "sku": "PA06012",
+          "values": ["White", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574349774905",
+          "sku": "PA06026",
+          "values": ["White", "2.85mm", "3kg"]
+        },
+        {
+          "id": "39574348529721",
+          "sku": "PA06003",
+          "values": ["Grey", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574348660793",
+          "sku": "PA06025",
+          "values": ["Grey", "1.75mm", "3kg"]
+        },
+        {
+          "id": "39574349348921",
+          "sku": "PA06013",
+          "values": ["Grey", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574349250617",
+          "sku": "PA06028",
+          "values": ["Grey", "2.85mm", "3kg"]
+        },
+        {
+          "id": "39574348464185",
+          "sku": "PA06005",
+          "values": ["Blue", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574349054009",
+          "sku": "PA06015",
+          "values": ["Blue", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574348496953",
+          "sku": "PA06004",
+          "values": ["Red", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574349643833",
+          "sku": "PA06014",
+          "values": ["Red", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574348431417",
+          "sku": "PA06006",
+          "values": ["Green", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574349152313",
+          "sku": "PA06016",
+          "values": ["Green", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574348398649",
+          "sku": "PA06007",
+          "values": ["Yellow", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574349938745",
+          "sku": "PA06017",
+          "values": ["Yellow", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574348365881",
+          "sku": "PA06008",
+          "values": ["Orange", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574349479993",
+          "sku": "PA06018",
+          "values": ["Orange", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574348300345",
+          "sku": "PA06010",
+          "values": ["Polymaker Teal", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574349709369",
+          "sku": "PA06020",
+          "values": ["Polymaker Teal", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "39574348333113",
+          "sku": "PA06009",
+          "values": ["Purple", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39574349578297",
+          "sku": "PA06019",
+          "values": ["Purple", "2.85mm", "0.75kg"]
+        },
+        {
+          "id": "40558463680569",
+          "sku": "PA06030",
+          "values": ["FDE Beige", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "40572359311417",
+          "sku": "PA06029",
+          "values": ["Pink", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "46478188609593",
+          "sku": "PM70842",
+          "values": ["Black", "1.75mm", "5kg"]
+        },
+        {
+          "id": "46478192803897",
+          "sku": "PM70843",
+          "values": ["Grey", "1.75mm", "5kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971542585",
+      "handle": "polymide-copa",
+      "title": "PolyMide™ CoPA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymide-copa",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574349971513",
+          "sku": "PG05001",
+          "values": ["Black", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "44102597181497",
+          "sku": "PG05003",
+          "values": ["Natural", "1.75mm", "0.75kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971706425",
+      "handle": "polysmooth",
+      "title": "PolySmooth™",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polysmooth",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39597627015225",
+          "sku": "PJ01001",
+          "values": ["Black", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627080761",
+          "sku": "PJ01002",
+          "values": ["White", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627146297",
+          "sku": "PJ01003",
+          "values": ["Slate Grey", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627211833",
+          "sku": "PJ01005",
+          "values": ["Electric Blue", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627277369",
+          "sku": "PJ01004",
+          "values": ["Coral Red", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627342905",
+          "sku": "PJ01006",
+          "values": ["Green", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627408441",
+          "sku": "PJ01007",
+          "values": ["Yellow", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627473977",
+          "sku": "PJ01008",
+          "values": ["Orange", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627539513",
+          "sku": "PJ01010",
+          "values": ["Polymaker Teal", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627605049",
+          "sku": "PJ01009",
+          "values": ["Pink", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627670585",
+          "sku": "PJ01012",
+          "values": ["Beige", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "39597627736121",
+          "sku": "PJ01011",
+          "values": ["Transparent", "1.75mm", "0.75kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971771961",
+      "handle": "polysupport",
+      "title": "PolySupport™ for PA12",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polysupport",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "40698431897657",
+          "sku": "PW01001",
+          "values": ["GRASS GREEN", "0.5kg"]
+        }
+      ]
+    },
+    {
+      "id": "6616971903033",
+      "handle": "polymaker-wood-pla",
+      "title": "Polymaker Wood PLA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymaker-wood-pla",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "39574352560185",
+          "sku": "PA08005",
+          "values": ["Wood", "1.75mm", "0.6kg"]
+        },
+        {
+          "id": "39574352691257",
+          "sku": "PA08006",
+          "values": ["Wood", "2.85mm", "0.6kg"]
+        }
+      ]
+    },
+    {
+      "id": "6631683981369",
+      "handle": "polylite-pla-cf",
+      "title": "PolyLite™ PLA-CF",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-pla-cf",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "39637755134009",
+          "sku": "PA10001",
+          "values": ["Black", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "6953605595193",
+      "handle": "polylite-metallic-pla-pro",
+      "title": "PolyLite™ Metallic PLA Pro",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-metallic-pla-pro",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "41019989819449",
+          "sku": "PA07037",
+          "values": ["Gold", "1kg"]
+        },
+        {
+          "id": "41019989852217",
+          "sku": "PA07007",
+          "values": ["Silver", "1kg"]
+        },
+        {
+          "id": "41019989884985",
+          "sku": "PA07038",
+          "values": ["Bronze", "1kg"]
+        },
+        {
+          "id": "41019989917753",
+          "sku": "PA07039",
+          "values": ["Metallic Blue", "1kg"]
+        },
+        {
+          "id": "41159685832761",
+          "sku": "PA07047",
+          "values": ["Metallic Red", "1kg"]
+        },
+        {
+          "id": "41159685799993",
+          "sku": "PA07052",
+          "values": ["Metallic Magenta", "1kg"]
+        },
+        {
+          "id": "41829654691897",
+          "sku": "PA07057",
+          "values": ["Metallic Chrome", "1kg"]
+        },
+        {
+          "id": "41829654724665",
+          "sku": "PA07058",
+          "values": ["Metallic Black", "1kg"]
+        },
+        {
+          "id": "45255607418937",
+          "sku": "PA07044",
+          "values": ["LM Sparkle Green", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "6966760013881",
+      "handle": "polylite-cospla",
+      "title": "PolyLite™ CosPLA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-cospla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "41068178931769",
+          "sku": "PA05006",
+          "values": ["Version A - Durability with extra sand-ability", "1kg"]
+        },
+        {
+          "id": "41068179619897",
+          "sku": "PA05007",
+          "values": ["Version A - Durability with extra sand-ability", "5kg"]
+        },
+        {
+          "id": "41068178964537",
+          "sku": "PA07045",
+          "values": ["Version B - Sand-ability with extra durability", "1kg"]
+        },
+        {
+          "id": "41068304367673",
+          "sku": "PA07046",
+          "values": ["Version B - Sand-ability with extra durability", "5kg"]
+        }
+      ]
+    },
+    {
+      "id": "7012189536313",
+      "handle": "polymaker-galaxy-asa",
+      "title": "Polymaker™ Galaxy ASA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymaker-galaxy-asa",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "41590533488697",
+          "sku": "PF01048",
+          "values": ["Galaxy Black", "1kg"]
+        },
+        {
+          "id": "41212531081273",
+          "sku": "PF01034",
+          "values": ["Galaxy Blue", "1kg"]
+        },
+        {
+          "id": "41212531114041",
+          "sku": "PF01035",
+          "values": ["Galaxy Red", "1kg"]
+        },
+        {
+          "id": "41212531146809",
+          "sku": "PF01036",
+          "values": ["Galaxy Green", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7012189601849",
+      "handle": "polylite-galaxy-abs",
+      "title": "PolyLite™ Galaxy ABS",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-galaxy-abs",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "41590523592761",
+          "sku": "PE01055",
+          "values": ["Galaxy Black", "1kg"]
+        },
+        {
+          "id": "41212532129849",
+          "sku": "PE01037",
+          "values": ["Galaxy Dark Grey", "1kg"]
+        },
+        {
+          "id": "41212532162617",
+          "sku": "PE01036",
+          "values": ["Galaxy Purple", "1kg"]
+        },
+        {
+          "id": "41212532195385",
+          "sku": "PE01038",
+          "values": ["Galaxy Teal", "1kg"]
+        },
+        {
+          "id": "41212532228153",
+          "sku": "PE01035",
+          "values": ["Galaxy Orange", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7035112292409",
+      "handle": "matte-pla-for-production",
+      "title": "Matte PLA for Production",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/matte-pla-for-production",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "41268449542201",
+          "sku": "PA04034",
+          "values": ["White", "2.5kg"]
+        },
+        {
+          "id": "44187024457785",
+          "sku": "PA04046",
+          "values": ["Black", "2.5kg"]
+        }
+      ]
+    },
+    {
+      "id": "7061091024953",
+      "handle": "polylite-neon-abs",
+      "title": "PolyLite™ Neon ABS",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-neon-abs",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "41404997206073",
+          "sku": "PE01051",
+          "values": ["Neon Green", "1kg"]
+        },
+        {
+          "id": "41404997238841",
+          "sku": "PE01050",
+          "values": ["Neon Yellow", "1kg"]
+        },
+        {
+          "id": "41404997271609",
+          "sku": "PE01049",
+          "values": ["Neon Orange", "1kg"]
+        },
+        {
+          "id": "41404997304377",
+          "sku": "PE01048",
+          "values": ["Neon Magenta", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7074695249977",
+      "handle": "polysonic-pla",
+      "title": "PolySonic™ PLA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polysonic-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "41550073331769",
+          "sku": "PA12002",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "41550073364537",
+          "sku": "PA12001",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "41550073430073",
+          "sku": "PA12003",
+          "values": ["Grey", "1kg"]
+        },
+        {
+          "id": "41550073593913",
+          "sku": "PA12005",
+          "values": ["Red", "1kg"]
+        },
+        {
+          "id": "41550074150969",
+          "sku": "PA12004",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "42901487845433",
+          "sku": "PA12006",
+          "values": ["Yellow", "1kg"]
+        },
+        {
+          "id": "42901487878201",
+          "sku": "PA12010",
+          "values": ["Green", "1kg"]
+        },
+        {
+          "id": "42901487910969",
+          "sku": "PA12007",
+          "values": ["Orange", "1kg"]
+        },
+        {
+          "id": "42901488009273",
+          "sku": "PA12009",
+          "values": ["Polymaker Teal", "1kg"]
+        },
+        {
+          "id": "42901488074809",
+          "sku": "PA12008",
+          "values": ["Purple", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7075149152313",
+      "handle": "polymaker-pla-pro",
+      "title": "Polymaker™ PLA Pro",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymaker-pla-pro",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "41550910652473",
+          "sku": "PA13002",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "41550910685241",
+          "sku": "PA13001",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "42901840330809",
+          "sku": "PA13005",
+          "values": ["Red", "1kg"]
+        },
+        {
+          "id": "42901840363577",
+          "sku": "PA13004",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "42901840396345",
+          "sku": "PA13003",
+          "values": ["Grey", "1kg"]
+        },
+        {
+          "id": "42901840429113",
+          "sku": "PA13006",
+          "values": ["Yellow", "1kg"]
+        },
+        {
+          "id": "42901840461881",
+          "sku": "PA13007",
+          "values": ["Orange", "1kg"]
+        },
+        {
+          "id": "42901840494649",
+          "sku": "PA13008",
+          "values": ["Purple", "1kg"]
+        },
+        {
+          "id": "42901840527417",
+          "sku": "PA13009",
+          "values": ["Polymaker Teal", "1kg"]
+        },
+        {
+          "id": "42901840560185",
+          "sku": "PA13010",
+          "values": ["Green", "1kg"]
+        },
+        {
+          "id": "45411118219321",
+          "sku": "PA13011",
+          "values": ["Army Beige", "1kg"]
+        },
+        {
+          "id": "45411120971833",
+          "sku": "PA13012",
+          "values": ["Army Green", "1kg"]
+        },
+        {
+          "id": "45411121463353",
+          "sku": "PA13013",
+          "values": ["Blue-Green", "1kg"]
+        },
+        {
+          "id": "45411122413625",
+          "sku": "PA13014",
+          "values": ["Brown", "1kg"]
+        },
+        {
+          "id": "45411147776057",
+          "sku": "PA13015",
+          "values": ["Cold White", "1kg"]
+        },
+        {
+          "id": "45411147841593",
+          "sku": "PA13016",
+          "values": ["Dark Grey", "1kg"]
+        },
+        {
+          "id": "45411148005433",
+          "sku": "PA13017",
+          "values": ["Dark Purple", "1kg"]
+        },
+        {
+          "id": "45411148595257",
+          "sku": "PA13018",
+          "values": ["Light Blue", "1kg"]
+        },
+        {
+          "id": "45411148759097",
+          "sku": "PA13019",
+          "values": ["Light Green", "1kg"]
+        },
+        {
+          "id": "45411148791865",
+          "sku": "PA13020",
+          "values": ["Light Red", "1kg"]
+        },
+        {
+          "id": "45411148988473",
+          "sku": "PA13021",
+          "values": ["Light Yellow", "1kg"]
+        },
+        {
+          "id": "45411159048249",
+          "sku": "PA13022",
+          "values": ["Magenta", "1kg"]
+        },
+        {
+          "id": "45411159244857",
+          "sku": "PA13023",
+          "values": ["Pink", "1kg"]
+        },
+        {
+          "id": "45421116063801",
+          "sku": "PA13024",
+          "values": ["Metallic Bronze", "1kg"]
+        },
+        {
+          "id": "45421116391481",
+          "sku": "PA13025",
+          "values": ["Metallic Gold", "1kg"]
+        },
+        {
+          "id": "45421116817465",
+          "sku": "PA13026",
+          "values": ["Metallic Silver", "1kg"]
+        },
+        {
+          "id": "45421119635513",
+          "sku": "PA13027",
+          "values": ["Metallic Black", "1kg"]
+        },
+        {
+          "id": "45421122682937",
+          "sku": "PA13028",
+          "values": ["Metallic Blue", "1kg"]
+        },
+        {
+          "id": "45421125730361",
+          "sku": "PA13029",
+          "values": ["Metallic Chrome", "1kg"]
+        },
+        {
+          "id": "45421130842169",
+          "sku": "PA13030",
+          "values": ["Metallic Green", "1kg"]
+        },
+        {
+          "id": "45421131825209",
+          "sku": "PA13031",
+          "values": ["Metallic Plum", "1kg"]
+        },
+        {
+          "id": "45421131890745",
+          "sku": "PA13032",
+          "values": ["Metallic Dark Red", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7271425769529",
+      "handle": "polylite-abs-metallic",
+      "title": "PolyLite™ Metallic ABS",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-abs-metallic",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "42510087684153",
+          "sku": "PE01052",
+          "values": ["Metallic Blue", "1kg"]
+        },
+        {
+          "id": "42510087716921",
+          "sku": "PE01053",
+          "values": ["Metallic Green", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7467456626745",
+      "handle": "polysupport-for-pla",
+      "title": "PolySupport™ for PLA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polysupport-for-pla",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "43161669632057",
+          "sku": "PD04001",
+          "values": ["Pearl White", "1.75mm", "0.75kg"]
+        },
+        {
+          "id": "43594771497017",
+          "sku": "PD04002",
+          "values": ["Pearl White", "2.85mm", "0.75kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642652803129",
+      "handle": "matte-pla",
+      "title": "Panchroma™ Matte PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/matte-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43631458091065",
+          "sku": "CA04015",
+          "values": ["Matte Charcoal Black", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594420781113",
+          "sku": "PM70820",
+          "values": ["Matte Charcoal Black", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422386745",
+          "sku": "PA04007",
+          "values": ["Matte Charcoal Black", "Spool (Old Packaging)", "3kg"]
+        },
+        {
+          "id": "46266438975545",
+          "sku": "CA04068",
+          "values": ["Matte Charcoal Black", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458123833",
+          "sku": "CA04016",
+          "values": ["Matte Cotton White", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594420846649",
+          "sku": "PM70822",
+          "values": ["Matte Cotton White", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422419513",
+          "sku": "PA04008",
+          "values": ["Matte Cotton White", "Spool (Old Packaging)", "3kg"]
+        },
+        {
+          "id": "46266439041081",
+          "sku": "CA04069",
+          "values": ["Matte Cotton White", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458156601",
+          "sku": "CA04007",
+          "values": ["Matte Army Beige", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594420879417",
+          "sku": "PM70980",
+          "values": ["Matte Army Beige", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439434297",
+          "sku": "CA04084",
+          "values": ["Matte Army Beige", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458189369",
+          "sku": "CA04009",
+          "values": ["Matte Army Brown", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594420912185",
+          "sku": "PM70959",
+          "values": ["Matte Army Brown", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258770640953",
+          "sku": "PC1002003",
+          "values": ["Matte Army Brown", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458222137",
+          "sku": "CA04017",
+          "values": ["Matte Earth Brown", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594420944953",
+          "sku": "PM70907",
+          "values": ["Matte Earth Brown", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439499833",
+          "sku": "CA04074",
+          "values": ["Matte Earth Brown", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458254905",
+          "sku": "CA04028",
+          "values": ["Matte Muted White", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594420977721",
+          "sku": "PA04002",
+          "values": ["Matte Muted White", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258770706489",
+          "sku": "PC1002013",
+          "values": ["Matte Muted White", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458287673",
+          "sku": "CA04034",
+          "values": ["Matte Pastel Peanut", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421010489",
+          "sku": "PM70909",
+          "values": ["Matte Pastel Peanut", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439467065",
+          "sku": "CA04076",
+          "values": ["Matte Pastel Peanut", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458320441",
+          "sku": "CA04041",
+          "values": ["Matte Wood Brown", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421043257",
+          "sku": "PM70976",
+          "values": ["Matte Wood Brown", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439532601",
+          "sku": "CA04077",
+          "values": ["Matte Wood Brown", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458353209",
+          "sku": "CA04033",
+          "values": ["Matte Pastel Peach", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421076025",
+          "sku": "PM70863",
+          "values": ["Matte Pastel Peach", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258770804793",
+          "sku": "PC1002018",
+          "values": ["Matte Pastel Peach", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458385977",
+          "sku": "CA04040",
+          "values": ["Matte Sunrise Orange", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421141561",
+          "sku": "PM70848",
+          "values": ["Matte Sunrise Orange", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439172153",
+          "sku": "CA04080",
+          "values": ["Matte Sunrise Orange", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458418745",
+          "sku": "CA04029",
+          "values": ["Matte Pastel Banana", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421174329",
+          "sku": "PM70865",
+          "values": ["Matte Pastel Banana", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258770870329",
+          "sku": "PC1002014",
+          "values": ["Matte Pastel Banana", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458451513",
+          "sku": "CA04011",
+          "values": ["Matte Army Light Green", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421207097",
+          "sku": "PM70958",
+          "values": ["Matte Army Light Green", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258770903097",
+          "sku": "PC1002004",
+          "values": ["Matte Army Light Green", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458484281",
+          "sku": "CA04039",
+          "values": ["Matte Savannah Yellow", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421239865",
+          "sku": "PM70850",
+          "values": ["Matte Savannah Yellow", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439204921",
+          "sku": "CA04075",
+          "values": ["Matte Savannah Yellow", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458517049",
+          "sku": "CA04023",
+          "values": ["Matte Lime Green", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421272633",
+          "sku": "PA04027",
+          "values": ["Matte Lime Green", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258770968633",
+          "sku": "PC1002008",
+          "values": ["Matte Lime Green", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458549817",
+          "sku": "CA04010",
+          "values": ["Matte Army Dark Green", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421305401",
+          "sku": "PM70957",
+          "values": ["Matte Army Dark Green", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439270457",
+          "sku": "CA04071",
+          "values": ["Matte Army Dark Green", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458582585",
+          "sku": "CA04032",
+          "values": ["Matte Pastel Mint", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421338169",
+          "sku": "PM70869",
+          "values": ["Matte Pastel Mint", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771034169",
+          "sku": "PC1002017",
+          "values": ["Matte Pastel Mint", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458648121",
+          "sku": "CA04025",
+          "values": ["Matte Muted Green", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421370937",
+          "sku": "PA04003",
+          "values": ["Matte Muted Green", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771066937",
+          "sku": "PC1002010",
+          "values": ["Matte Muted Green", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458680889",
+          "sku": "CA04019",
+          "values": ["Matte Forest Green", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421403705",
+          "sku": "PM70846",
+          "values": ["Matte Forest Green", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439237689",
+          "sku": "CA04078",
+          "values": ["Matte Forest Green", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458713657",
+          "sku": "CA04006",
+          "values": ["Matte Arctic Teal", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421436473",
+          "sku": "PM70844",
+          "values": ["Matte Arctic Teal", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422452281",
+          "sku": "PA04012",
+          "values": ["Matte Arctic Teal", "Spool (Old Packaging)", "3kg"]
+        },
+        {
+          "id": "46266439303225",
+          "sku": "CA04079",
+          "values": ["Matte Arctic Teal", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458746425",
+          "sku": "CA04031",
+          "values": ["Matte Pastel Ice", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421534777",
+          "sku": "PM70910",
+          "values": ["Matte Pastel Ice", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771165241",
+          "sku": "PC1002016",
+          "values": ["Matte Pastel Ice", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458779193",
+          "sku": "CA04038",
+          "values": ["Matte Sapphire Blue", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421633081",
+          "sku": "PM70828",
+          "values": ["Matte Sapphire Blue", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422485049",
+          "sku": "PA04011",
+          "values": ["Matte Sapphire Blue", "Spool (Old Packaging)", "3kg"]
+        },
+        {
+          "id": "46266439368761",
+          "sku": "CA04072",
+          "values": ["Matte Sapphire Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458811961",
+          "sku": "CA04008",
+          "values": ["Matte Army Blue", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421764153",
+          "sku": "PM70956",
+          "values": ["Matte Army Blue", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439401529",
+          "sku": "CA04082",
+          "values": ["Matte Army Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458844729",
+          "sku": "CA04024",
+          "values": ["Matte Muted Blue", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421895225",
+          "sku": "PA04004",
+          "values": ["Matte Muted Blue", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771263545",
+          "sku": "PC1002009",
+          "values": ["Matte Muted Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458877497",
+          "sku": "CA04020",
+          "values": ["Matte Fossil Grey", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421960761",
+          "sku": "PM70824",
+          "values": ["Matte Fossil Grey", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422517817",
+          "sku": "PA04009",
+          "values": ["Matte Fossil Grey", "Spool (Old Packaging)", "3kg"]
+        },
+        {
+          "id": "46266439008313",
+          "sku": "CA04070",
+          "values": ["Matte Fossil Grey", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458910265",
+          "sku": "CA04022",
+          "values": ["Matte Lavender Purple", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594421993529",
+          "sku": "PM70852",
+          "values": ["Matte Lavender Purple", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439335993",
+          "sku": "CA04085",
+          "values": ["Matte Lavender Purple", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458943033",
+          "sku": "CA04026",
+          "values": ["Matte Muted Purple", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422026297",
+          "sku": "PA04005",
+          "values": ["Matte Muted Purple", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771361849",
+          "sku": "PC1002011",
+          "values": ["Matte Muted Purple", "Refill", "1kg"]
+        },
+        {
+          "id": "43631458975801",
+          "sku": "CA04030",
+          "values": ["Matte Pastel Candy", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422059065",
+          "sku": "PM70867",
+          "values": ["Matte Pastel Candy", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771394617",
+          "sku": "PC1002015",
+          "values": ["Matte Pastel Candy", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459008569",
+          "sku": "CA04037",
+          "values": ["Matte Sakura Pink", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422091833",
+          "sku": "PM70908",
+          "values": ["Matte Sakura Pink", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439073849",
+          "sku": "CA04081",
+          "values": ["Matte Sakura Pink", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459041337",
+          "sku": "CA04035",
+          "values": ["Matte Pastel Watermelon", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422124601",
+          "sku": "PM70943",
+          "values": ["Matte Pastel Watermelon", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771460153",
+          "sku": "PC1002019",
+          "values": ["Matte Pastel Watermelon", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459074105",
+          "sku": "CA04021",
+          "values": ["Matte Lava Red", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422157369",
+          "sku": "PM70826",
+          "values": ["Matte Lava Red", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422550585",
+          "sku": "PA04010",
+          "values": ["Matte Lava Red", "Spool (Old Packaging)", "3kg"]
+        },
+        {
+          "id": "46266439106617",
+          "sku": "CA04073",
+          "values": ["Matte Lava Red", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459106873",
+          "sku": "CA04013",
+          "values": ["Matte Army Red", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422190137",
+          "sku": "PM70955",
+          "values": ["Matte Army Red", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266439139385",
+          "sku": "CA04083",
+          "values": ["Matte Army Red", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459139641",
+          "sku": "CA04027",
+          "values": ["Matte Muted Red", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422222905",
+          "sku": "PA04006",
+          "values": ["Matte Muted Red", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771558457",
+          "sku": "PC1002012",
+          "values": ["Matte Muted Red", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459172409",
+          "sku": "CA04012",
+          "values": ["Matte Army Purple", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422255673",
+          "sku": "PA04032",
+          "values": ["Matte Army Purple", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771591225",
+          "sku": "PC1002005",
+          "values": ["Matte Army Purple", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459205177",
+          "sku": "CA04014",
+          "values": ["Matte Ash Grey", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422288441",
+          "sku": "PA04033",
+          "values": ["Matte Ash Grey", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771623993",
+          "sku": "PC1002006",
+          "values": ["Matte Ash Grey", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459237945",
+          "sku": "CA04018",
+          "values": ["Matte Electric Indigo", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422321209",
+          "sku": "PA04039",
+          "values": ["Matte Electric Indigo", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771656761",
+          "sku": "PC1002007",
+          "values": ["Matte Electric Indigo", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459270713",
+          "sku": "CA04036",
+          "values": ["Matte Pastel Periwinkle", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594422353977",
+          "sku": "PA04040",
+          "values": ["Matte Pastel Periwinkle", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771689529",
+          "sku": "PC1002020",
+          "values": ["Matte Pastel Periwinkle", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459303481",
+          "sku": "CA04002",
+          "values": ["Matte Lotus Pink", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771722297",
+          "sku": "PC1002002",
+          "values": ["Matte Lotus Pink", "Refill", "1kg"]
+        },
+        {
+          "id": "43631459336249",
+          "sku": "CA04001",
+          "values": ["Matte Sky Blue", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771755065",
+          "sku": "PC1002001",
+          "values": ["Matte Sky Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "45410788573241",
+          "sku": "CA04088",
+          "values": ["Matte Sunshine Yellow", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771787833",
+          "sku": "PC1002021",
+          "values": ["Matte Sunshine Yellow", "Refill", "1kg"]
+        },
+        {
+          "id": "45410789195833",
+          "sku": "CA04090",
+          "values": ["Matte Grass Green", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771820601",
+          "sku": "PC1002023",
+          "values": ["Matte Grass Green", "Refill", "1kg"]
+        },
+        {
+          "id": "45410790015033",
+          "sku": "CA04091",
+          "values": ["Matte Seafoam Green", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771853369",
+          "sku": "PC1002024",
+          "values": ["Matte Seafoam Green", "Refill", "1kg"]
+        },
+        {
+          "id": "45410790670393",
+          "sku": "CA04092",
+          "values": ["Matte Raspberry Blue", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771886137",
+          "sku": "PC1002025",
+          "values": ["Matte Raspberry Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "45410791030841",
+          "sku": "CA04093",
+          "values": ["Matte Wine Burgundy", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771918905",
+          "sku": "PC1002026",
+          "values": ["Matte Wine Burgundy", "Refill", "1kg"]
+        },
+        {
+          "id": "45410791653433",
+          "sku": "CA04094",
+          "values": ["Matte Emerald Green", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771951673",
+          "sku": "PC1002027",
+          "values": ["Matte Emerald Green", "Refill", "1kg"]
+        },
+        {
+          "id": "45410793914425",
+          "sku": "CA04095",
+          "values": ["Matte Muted Moss", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258771984441",
+          "sku": "PC1002028",
+          "values": ["Matte Muted Moss", "Refill", "1kg"]
+        },
+        {
+          "id": "45410795356217",
+          "sku": "CA04096",
+          "values": ["Matte Muted Teal", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258772017209",
+          "sku": "PC1002029",
+          "values": ["Matte Muted Teal", "Refill", "1kg"]
+        },
+        {
+          "id": "45410804432953",
+          "sku": "CA04097",
+          "values": ["Matte Muted Mauve", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258772049977",
+          "sku": "PC1002030",
+          "values": ["Matte Muted Mauve", "Refill", "1kg"]
+        },
+        {
+          "id": "45410816098361",
+          "sku": "CA04098",
+          "values": ["Matte Muted Terracotta", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258772082745",
+          "sku": "PC1002031",
+          "values": ["Matte Muted Terracotta", "Refill", "1kg"]
+        },
+        {
+          "id": "45410818031673",
+          "sku": "CA04099",
+          "values": ["Matte Pastel Coral", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258772115513",
+          "sku": "PC1002032",
+          "values": ["Matte Pastel Coral", "Refill", "1kg"]
+        },
+        {
+          "id": "45410820685881",
+          "sku": "CA04100",
+          "values": ["Matte Pastel Beige", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "46258772148281",
+          "sku": "PC1002033",
+          "values": ["Matte Pastel Beige", "Refill", "1kg"]
+        },
+        {
+          "id": "46262406283321",
+          "sku": "PC1002022",
+          "values": ["Matte Electric Magenta", "Refill", "1kg"]
+        },
+        {
+          "id": "46477330808889",
+          "sku": "CA04089",
+          "values": ["Matte Electric Magenta", "Spool (New Packaging)", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642653786169",
+      "handle": "satin-pla",
+      "title": "Panchroma™ Satin PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/satin-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43689639444537",
+          "sku": "CA05011",
+          "values": ["Satin Black", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425630777",
+          "sku": "PM70945",
+          "values": ["Satin Black", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594425991225",
+          "sku": "PA05005",
+          "values": ["Satin Black", "Old Packaging", "3kg"]
+        },
+        {
+          "id": "43689639477305",
+          "sku": "CA05009",
+          "values": ["Satin White", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425663545",
+          "sku": "PM70946",
+          "values": ["Satin White", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43689639510073",
+          "sku": "CA05004",
+          "values": ["Satin Grey", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425696313",
+          "sku": "PM70947",
+          "values": ["Satin Grey", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43689639542841",
+          "sku": "CA05005",
+          "values": ["Satin Orange", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425729081",
+          "sku": "PA05002",
+          "values": ["Satin Orange", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43689639575609",
+          "sku": "CA05010",
+          "values": ["Satin Yellow", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425794617",
+          "sku": "PA05001",
+          "values": ["Satin Yellow", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43689639608377",
+          "sku": "CA05003",
+          "values": ["Satin Green", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425827385",
+          "sku": "PM70950",
+          "values": ["Satin Green", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43689639641145",
+          "sku": "CA05006",
+          "values": ["Satin Polymaker Teal", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425860153",
+          "sku": "PA05004",
+          "values": ["Satin Polymaker Teal", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43689639673913",
+          "sku": "CA05002",
+          "values": ["Satin Blue", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425892921",
+          "sku": "PM70949",
+          "values": ["Satin Blue", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43689639706681",
+          "sku": "CA05007",
+          "values": ["Satin Purple", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425925689",
+          "sku": "PA05003",
+          "values": ["Satin Purple", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43689639739449",
+          "sku": "CA05008",
+          "values": ["Satin Red", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594425958457",
+          "sku": "PM70977",
+          "values": ["Satin Red", "Old Packaging", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642654670905",
+      "handle": "dual-matte-pla",
+      "title": "Panchroma™ Dual Matte PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/dual-matte-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43613087793209",
+          "sku": "CA04049",
+          "values": ["Dual Matte Shadow Black (White-Black)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613087825977",
+          "sku": "CA04051",
+          "values": ["Dual Matte Shadow Red (Black-Red)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613087858745",
+          "sku": "CA04050",
+          "values": ["Dual Matte Shadow Orange (Orange-Black)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613087891513",
+          "sku": "CA04045",
+          "values": ["Dual Matte Foggy Orange (Grey-Orange)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613087924281",
+          "sku": "CA04046",
+          "values": ["Dual Matte Foggy Purple (Grey-Purple)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613087957049",
+          "sku": "CA04047",
+          "values": ["Dual Matte Glacier Blue (Ice-Blue)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613087989817",
+          "sku": "CA04044",
+          "values": ["Dual Matte Flamingo (Pink-Red)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613088022585",
+          "sku": "CA04043",
+          "values": ["Dual Matte Chameleon (Teal-Yellow)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613088055353",
+          "sku": "CA04052",
+          "values": ["Dual Matte Sunrise (Red-Yellow)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613088088121",
+          "sku": "CA04042",
+          "values": ["Camouflage (Dark Green-Brown)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613088120889",
+          "sku": "CA04048",
+          "values": ["Dual Matte Mixed Berries (Red-Dark Blue)", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43594428186681",
+          "sku": "PA04020",
+          "values": ["Matte Shadow Black (White-Black)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428219449",
+          "sku": "PA04022",
+          "values": ["Matte Shadow Red (Black-Red)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428252217",
+          "sku": "PA04021",
+          "values": ["Matte Shadow Orange (Orange-Black)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428284985",
+          "sku": "PA04024",
+          "values": ["Matte Foggy Orange (Grey-Orange)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428317753",
+          "sku": "PA04023",
+          "values": ["Matte Foggy Purple (Grey-Purple)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428350521",
+          "sku": "PA04016",
+          "values": ["Matte Glacier Blue (Ice-Blue)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428383289",
+          "sku": "PA04017",
+          "values": ["Matte Flamingo (Pink-Red)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428416057",
+          "sku": "PA04018",
+          "values": ["Matte Chameleon (Teal-Yellow)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428448825",
+          "sku": "PA04019",
+          "values": ["Matte Sunrise (Red-Yellow)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428481593",
+          "sku": "PA04025",
+          "values": ["Matte Camouflage (Dark Green-Brown)", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43594428514361",
+          "sku": "PA04026",
+          "values": ["Matte Mixed Berries (Red-Dark Blue)", "Old Packaging", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642655293497",
+      "handle": "gradient-matte-pla",
+      "title": "Panchroma™ Gradient Matte PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-matte-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43616479117369",
+          "sku": "CA04055",
+          "values": ["Gradient Matte Pastel Rainbow", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594430218297",
+          "sku": "PA04029",
+          "values": ["Gradient Matte Pastel Rainbow", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266817445945",
+          "sku": "CA04086",
+          "values": ["Gradient Matte Pastel Rainbow", "Refill", "1kg"]
+        },
+        {
+          "id": "43616479150137",
+          "sku": "CA04059",
+          "values": ["Gradient Matte Cappuccino", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594430251065",
+          "sku": "PA04030",
+          "values": ["Gradient Matte Cappuccino", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43616479182905",
+          "sku": "CA04056",
+          "values": ["Gradient Matte Spring", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594430283833",
+          "sku": "PA04035",
+          "values": ["Gradient Matte Spring", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43616479215673",
+          "sku": "CA04057",
+          "values": ["Gradient Matte Summer", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594430316601",
+          "sku": "PA04036",
+          "values": ["Gradient Matte Summer", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43616479248441",
+          "sku": "CA04054",
+          "values": ["Gradient Matte Fall", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594430349369",
+          "sku": "PA04037",
+          "values": ["Gradient Matte Fall", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43616479313977",
+          "sku": "CA04058",
+          "values": ["Gradient Matte Winter", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43594430382137",
+          "sku": "PA04038",
+          "values": ["Gradient Matte Winter", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43616479445049",
+          "sku": "CA04053",
+          "values": ["Dual Gradient Matte Wood", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "45186213412921",
+          "sku": "CA04062",
+          "values": ["Gradient Matte Tropical Squeeze", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "45186219507769",
+          "sku": "CA04063",
+          "values": ["Gradient Matte Lavender Fizz", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "45186220916793",
+          "sku": "CA04064",
+          "values": ["Gradient Matte Mint Splash", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "45186222653497",
+          "sku": "CA04065",
+          "values": ["Gradient Matte Sky", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "45186228944953",
+          "sku": "CA04066",
+          "values": ["Gradient Matte Sandstorm", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "45186230550585",
+          "sku": "CA04067",
+          "values": ["Gradient Matte Tornado", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43616479576121",
+          "sku": "PA04031",
+          "values": ["Gradient Matte Gradient Wood", "Spool (Old Packaging)", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642656243769",
+      "handle": "fiberon-pa612-cf",
+      "title": "Fiberon™ PA612-CF15",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pa612-cf",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43594432282681",
+          "sku": "FG07001",
+          "values": ["Black", "0.5kg"]
+        },
+        {
+          "id": "45720018518073",
+          "sku": "FG07003",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "44225546453049",
+          "sku": "FG07002",
+          "values": ["Black", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642903281721",
+      "handle": "dual-silk-pla",
+      "title": "Panchroma™ Dual Silk PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/dual-silk-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43613143466041",
+          "sku": "CA03022",
+          "values": ["Dual Silk Aubergine (Lime-Magenta)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43613143498809",
+          "sku": "CA03024",
+          "values": ["Dual Silk Beluga (Silver-Blue)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43595080728633",
+          "sku": "PA03024",
+          "values": ["Dual Silk Beluga (Silver-Blue)", "Old Formula", "1kg"]
+        },
+        {
+          "id": "43613143531577",
+          "sku": "CA03026",
+          "values": ["Dual Silk Chameleon (Yellow-Blue)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43595080761401",
+          "sku": "PA03026",
+          "values": ["Dual Silk Chameleon (Yellow-Blue)", "Old Formula", "1kg"]
+        },
+        {
+          "id": "43613143564345",
+          "sku": "CA03025",
+          "values": ["Dual Silk Caribbean Sea (Blue-Green)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43595080794169",
+          "sku": "PA03025",
+          "values": ["Dual Silk Caribbean Sea (Blue-Green)", "Old Formula", "1kg"]
+        },
+        {
+          "id": "43613143597113",
+          "sku": "CA03027",
+          "values": ["Dual Silk Crown (Gold-Silver)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43595080826937",
+          "sku": "PA03027",
+          "values": ["Dual Silk Crown (Gold-Silver)", "Old Formula", "1kg"]
+        },
+        {
+          "id": "43613143629881",
+          "sku": "CA03029",
+          "values": ["Dual Silk Sovereign (Gold-Purple)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43595080859705",
+          "sku": "PA03029",
+          "values": ["Dual Silk Sovereign (Gold-Purple)", "Old Formula", "1kg"]
+        },
+        {
+          "id": "43613143662649",
+          "sku": "CA03023",
+          "values": ["Dual Silk Banquet (Gold-Magenta)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43613143695417",
+          "sku": "CA03028",
+          "values": ["Dual Silk Jadeite (Green-Chrome)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43595080925241",
+          "sku": "PA03028",
+          "values": ["Dual Silk Jadeite (Green-Chrome)", "Old Formula", "1kg"]
+        },
+        {
+          "id": "43613143728185",
+          "sku": "CA03030",
+          "values": ["Dual Silk Sunset (Gold-Red)", "New Formula", "1kg"]
+        },
+        {
+          "id": "43595080958009",
+          "sku": "PA03030",
+          "values": ["Dual Silk Sunset (Gold-Red)", "Old Formula", "1kg"]
+        },
+        {
+          "id": "43595080663097",
+          "sku": "PA03022",
+          "values": ["Dual Silk Aubergine Silk Lime-Magenta", "Old Formula", "1kg"]
+        },
+        {
+          "id": "43595080892473",
+          "sku": "PA03023",
+          "values": ["Dual Silk Banquet Silk Gold-Magenta", "Old Formula", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642903543865",
+      "handle": "galaxy-pla",
+      "title": "Panchroma™ Galaxy PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/galaxy-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43595081711673",
+          "sku": "CA02024",
+          "values": ["Galaxy Black", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613183475769",
+          "sku": "PA02013",
+          "values": ["Galaxy Black", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43595081744441",
+          "sku": "CA02025",
+          "values": ["Galaxy Dark Blue", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613183508537",
+          "sku": "PA02014",
+          "values": ["Galaxy Dark Blue", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43595081777209",
+          "sku": "CA02027",
+          "values": ["Galaxy Dark Red", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613183541305",
+          "sku": "PA02015",
+          "values": ["Galaxy Dark Red", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43595081809977",
+          "sku": "CA02026",
+          "values": ["Galaxy Dark Green", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613183574073",
+          "sku": "PA02097",
+          "values": ["Galaxy Dark Green", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43595081842745",
+          "sku": "CA02028",
+          "values": ["Galaxy Dark Grey", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43613183606841",
+          "sku": "PA02099",
+          "values": ["Galaxy Dark Grey", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "44933539987513",
+          "sku": "PA02106",
+          "values": ["Hedgehog Makes - Galaxy Red", "New Packaging", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642904002617",
+      "handle": "glow-pla",
+      "title": "Panchroma™ Glow PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/glow-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43613187833913",
+          "sku": "CA02030",
+          "values": ["Glow Green", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43595083350073",
+          "sku": "PA02012",
+          "values": ["Glow Green", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43613187866681",
+          "sku": "CA02029",
+          "values": ["Glow Blue", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43595083382841",
+          "sku": "PA02077",
+          "values": ["Glow Blue", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43595083415609",
+          "sku": "PA02078",
+          "values": ["Glow Orange", "Old Packaging", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642904363065",
+      "handle": "luminous-pla",
+      "title": "Panchroma™ Luminous PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/luminous-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43631365521465",
+          "sku": "CA02031",
+          "values": ["Luminous Blue", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43595084267577",
+          "sku": "PA02092",
+          "values": ["Luminous Blue", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43631365554233",
+          "sku": "CA02033",
+          "values": ["Luminous Orange", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43595084300345",
+          "sku": "PA02090",
+          "values": ["Luminous Orange", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43631365587001",
+          "sku": "CA02032",
+          "values": ["Luminous Green", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43595084333113",
+          "sku": "PA02091",
+          "values": ["Luminous Green", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43631365619769",
+          "sku": "CA02034",
+          "values": ["Luminous Pink", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43595084365881",
+          "sku": "PA02089",
+          "values": ["Luminous Pink", "Old Packaging", "1kg"]
+        },
+        {
+          "id": "43631365652537",
+          "sku": "CA02035",
+          "values": ["Luminous Yellow", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43595084398649",
+          "sku": "PA02093",
+          "values": ["Luminous Yellow", "Old Packaging", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642905608249",
+      "handle": "uv-shift-pla",
+      "title": "Panchroma™ UV Shift PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/uv-shift-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43631531393081",
+          "sku": "CA02023",
+          "values": ["UV Shift Natural/Orange", "New Packaging", "1kg"]
+        },
+        {
+          "id": "43595090395193",
+          "sku": "PA02072",
+          "values": ["UV Shift Natural/Orange", "Old Packaging", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642905968697",
+      "handle": "silk-pla",
+      "title": "Panchroma™ Silk PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/silk-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43637560868921",
+          "sku": "CA03001",
+          "values": ["Silk Black", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091017785",
+          "sku": "PA03017",
+          "values": ["Silk Black", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386581049",
+          "sku": "PC1001001",
+          "values": ["Silk Black", "Refill", "1kg"]
+        },
+        {
+          "id": "43637560901689",
+          "sku": "CA03014",
+          "values": ["Silk Purple", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091050553",
+          "sku": "PA03007",
+          "values": ["Silk Purple", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386613817",
+          "sku": "PC1001015",
+          "values": ["Silk Purple", "Refill", "1kg"]
+        },
+        {
+          "id": "43637560934457",
+          "sku": "CA03010",
+          "values": ["Silk Magenta", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091083321",
+          "sku": "PA03004",
+          "values": ["Silk Magenta", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386646585",
+          "sku": "PC1001010",
+          "values": ["Silk Magenta", "Refill", "1kg"]
+        },
+        {
+          "id": "43637560967225",
+          "sku": "CA03016",
+          "values": ["Silk Rose", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091116089",
+          "sku": "PA03012",
+          "values": ["Silk Rose", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386679353",
+          "sku": "PC1001017",
+          "values": ["Silk Rose", "Refill", "1kg"]
+        },
+        {
+          "id": "43637560999993",
+          "sku": "CA03015",
+          "values": ["Silk Red", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091148857",
+          "sku": "PA03019",
+          "values": ["Silk Red", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386712121",
+          "sku": "PC1001016",
+          "values": ["Silk Red", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561032761",
+          "sku": "CA03017",
+          "values": ["Silk Rose Gold", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091181625",
+          "sku": "PA03020",
+          "values": ["Silk Rose Gold", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386744889",
+          "sku": "PC1001018",
+          "values": ["Silk Rose Gold", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561065529",
+          "sku": "CA03013",
+          "values": ["Silk Quartz Pink", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "46259386777657",
+          "sku": "PC1001014",
+          "values": ["Silk Quartz Pink", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561098297",
+          "sku": "CA03004",
+          "values": ["Silk Bronze", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091279929",
+          "sku": "PA03003",
+          "values": ["Silk Bronze", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46266420428857",
+          "sku": "CA03041",
+          "values": ["Silk Bronze", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561131065",
+          "sku": "CA03011",
+          "values": ["Silk Orange", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091312697",
+          "sku": "PA03015",
+          "values": ["Silk Orange", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386843193",
+          "sku": "PC1001011",
+          "values": ["Silk Orange", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561163833",
+          "sku": "CA03020",
+          "values": ["Silk White", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091345465",
+          "sku": "PA03010",
+          "values": ["Silk White", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386875961",
+          "sku": "PC1001020",
+          "values": ["Silk White", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561196601",
+          "sku": "CA03006",
+          "values": ["Silk Gold", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091378233",
+          "sku": "PA03001",
+          "values": ["Silk Gold", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46266420363321",
+          "sku": "CA03039",
+          "values": ["Silk Gold", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561229369",
+          "sku": "CA03021",
+          "values": ["Silk Yellow", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091411001",
+          "sku": "PA03016",
+          "values": ["Silk Yellow", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386941497",
+          "sku": "PC1001021",
+          "values": ["Silk Yellow", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561262137",
+          "sku": "CA03009",
+          "values": ["Silk Lime", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091443769",
+          "sku": "PA03006",
+          "values": ["Silk Lime", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259386974265",
+          "sku": "PC1001009",
+          "values": ["Silk Lime", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561294905",
+          "sku": "CA03007",
+          "values": ["Silk Green", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091476537",
+          "sku": "PA03011",
+          "values": ["Silk Green", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387007033",
+          "sku": "PC1001006",
+          "values": ["Silk Green", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561327673",
+          "sku": "CA03019",
+          "values": ["Silk Teal", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091509305",
+          "sku": "PA03018",
+          "values": ["Silk Teal", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387039801",
+          "sku": "PC1001019",
+          "values": ["Silk Teal", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561360441",
+          "sku": "CA03008",
+          "values": ["Silk Light Blue", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091542073",
+          "sku": "PA03021",
+          "values": ["Silk Light Blue", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387072569",
+          "sku": "PC1001008",
+          "values": ["Silk Light Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561393209",
+          "sku": "CA03002",
+          "values": ["Silk Blue", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091574841",
+          "sku": "PA03005",
+          "values": ["Silk Blue", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387105337",
+          "sku": "PC1001002",
+          "values": ["Silk Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561425977",
+          "sku": "CA03005",
+          "values": ["Silk Chrome", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091607609",
+          "sku": "PA03009",
+          "values": ["Silk Chrome", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387138105",
+          "sku": "PC1001004",
+          "values": ["Silk Chrome", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561458745",
+          "sku": "CA03018",
+          "values": ["Silk Silver", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091640377",
+          "sku": "PA03002",
+          "values": ["Silk Silver", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46266420396089",
+          "sku": "CA03040",
+          "values": ["Silk Silver", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561491513",
+          "sku": "CA03003",
+          "values": ["Silk Brass", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091673145",
+          "sku": "PA03031",
+          "values": ["Silk Brass", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387203641",
+          "sku": "PC1001003",
+          "values": ["Silk Brass", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561524281",
+          "sku": "CA03012",
+          "values": ["Silk Peridot Green", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091705913",
+          "sku": "PA03032",
+          "values": ["Silk Peridot Green", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387236409",
+          "sku": "PC1001012",
+          "values": ["Silk Peridot Green", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561557049",
+          "sku": "CA03033",
+          "values": ["Silk Periwinkle", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091738681",
+          "sku": "PA03035",
+          "values": ["Silk Periwinkle", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387269177",
+          "sku": "PC1001013",
+          "values": ["Silk Periwinkle", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561589817",
+          "sku": "CA03031",
+          "values": ["Silk Dark Blue", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091771449",
+          "sku": "PA03034",
+          "values": ["Silk Dark Blue", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387301945",
+          "sku": "PC1001005",
+          "values": ["Silk Dark Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "43637561622585",
+          "sku": "CA03032",
+          "values": ["Silk Gunmetal Grey", "Spool (New Formula)", "1kg"]
+        },
+        {
+          "id": "43595091804217",
+          "sku": "PA03036",
+          "values": ["Silk Gunmetal Grey", "Spool (Old Formula)", "1kg"]
+        },
+        {
+          "id": "46259387334713",
+          "sku": "PC1001007",
+          "values": ["Silk Gunmetal Grey", "Refill", "1kg"]
+        },
+        {
+          "id": "43595091214393",
+          "sku": "PA03014",
+          "values": ["Silk Pink", "Spool (Old Formula)", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642906755129",
+      "handle": "starlight-pla",
+      "title": "Panchroma™ Starlight PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/starlight-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43631529132089",
+          "sku": "CA02021",
+          "values": ["Starlight Neptune", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43595094229049",
+          "sku": "PA02083",
+          "values": ["Starlight Neptune", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266811908153",
+          "sku": "CA02048",
+          "values": ["Starlight Neptune", "Refill", "1kg"]
+        },
+        {
+          "id": "43631529066553",
+          "sku": "CA02018",
+          "values": ["Starlight Mercury", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43595094163513",
+          "sku": "PA02081",
+          "values": ["Starlight Mercury", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43631529099321",
+          "sku": "CA02040",
+          "values": ["Starlight Jupiter", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43595094196281",
+          "sku": "PA02082",
+          "values": ["Starlight Jupiter", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43631529164857",
+          "sku": "CA02039",
+          "values": ["Starlight Comet", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43595094261817",
+          "sku": "PA02085",
+          "values": ["Starlight Comet", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266812006457",
+          "sku": "CA02051",
+          "values": ["Starlight Comet", "Refill", "1kg"]
+        },
+        {
+          "id": "43631529197625",
+          "sku": "CA02019",
+          "values": ["Starlight Meteor", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43595094294585",
+          "sku": "PA02086",
+          "values": ["Starlight Meteor", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43631529230393",
+          "sku": "CA02038",
+          "values": ["Starlight Aurora", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43595094327353",
+          "sku": "PA02087",
+          "values": ["Starlight Aurora", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43631529263161",
+          "sku": "CA02020",
+          "values": ["Starlight Nebula", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43595094360121",
+          "sku": "PA02084",
+          "values": ["Starlight Nebula", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266812104761",
+          "sku": "CA02050",
+          "values": ["Starlight Nebula", "Refill", "1kg"]
+        },
+        {
+          "id": "43631529295929",
+          "sku": "CA02022",
+          "values": ["Starlight Twilight", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43595094392889",
+          "sku": "PA02088",
+          "values": ["Starlight Twilight", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266812137529",
+          "sku": "CA02049",
+          "values": ["Starlight Twilight", "Refill", "1kg"]
+        },
+        {
+          "id": "43631529328697",
+          "sku": "CA02017",
+          "values": ["Starlight Mars", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "44835150364729",
+          "sku": "CA02042",
+          "values": ["Starlight Midnight", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "44835174842425",
+          "sku": "CA02043",
+          "values": ["Starlight Pulsar", "Spool (New Packaging)", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642907213881",
+      "handle": "neon-pla",
+      "title": "Panchroma™ Neon PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/neon-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43595095212089",
+          "sku": "CA02009",
+          "values": ["Neon Magenta", "1kg"]
+        },
+        {
+          "id": "43595095244857",
+          "sku": "CA02006",
+          "values": ["Neon Green", "1kg"]
+        },
+        {
+          "id": "43595095277625",
+          "sku": "CA02007",
+          "values": ["Neon Yellow", "1kg"]
+        },
+        {
+          "id": "43595095310393",
+          "sku": "CA02008",
+          "values": ["Neon Orange", "1kg"]
+        },
+        {
+          "id": "43595095343161",
+          "sku": "CA02005",
+          "values": ["Neon Pink", "1kg"]
+        },
+        {
+          "id": "43595095375929",
+          "sku": "CA02010",
+          "values": ["Neon Red", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642907607097",
+      "handle": "metallic-pla",
+      "title": "Panchroma™ Metallic PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/metallic-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43595097342009",
+          "sku": "CA02011",
+          "values": ["Metallic Gold", "1kg"]
+        },
+        {
+          "id": "43595097374777",
+          "sku": "CA02012",
+          "values": ["Metallic Silver", "1kg"]
+        },
+        {
+          "id": "43595097407545",
+          "sku": "CA02013",
+          "values": ["Metallic Bronze", "1kg"]
+        },
+        {
+          "id": "44228511727673",
+          "sku": "CA02036",
+          "values": ["Metallic Blue", "1kg"]
+        },
+        {
+          "id": "46478182842425",
+          "sku": "CA02041",
+          "values": ["Metallic Green", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7642908131385",
+      "handle": "celestial-pla",
+      "title": "Panchroma™ Celestial PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/celestial-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43595098619961",
+          "sku": "CA02014",
+          "values": ["Celestial Blue", "1kg"]
+        },
+        {
+          "id": "43595098718265",
+          "sku": "CA02015",
+          "values": ["Celestial Green", "1kg"]
+        },
+        {
+          "id": "43595098751033",
+          "sku": "CA02016",
+          "values": ["Celestial Purple", "1kg"]
+        },
+        {
+          "id": "44835191193657",
+          "sku": "CA02044",
+          "values": ["Celestial White", "1kg"]
+        },
+        {
+          "id": "44835191423033",
+          "sku": "CA02045",
+          "values": ["Celestial Light Yellow", "1kg"]
+        },
+        {
+          "id": "44835193094201",
+          "sku": "CA02046",
+          "values": ["Celestial Light Pink", "1kg"]
+        },
+        {
+          "id": "44835197976633",
+          "sku": "CA02047",
+          "values": ["Celestial Yellow", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7643166769209",
+      "handle": "fiberon-pa12-cf10",
+      "title": "Fiberon™ PA12-CF10",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pa12-cf10",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43596329156665",
+          "sku": "FG04001",
+          "values": ["Black", "New Packaging", "0.5kg"]
+        },
+        {
+          "id": "44225538359353",
+          "sku": "FG04002",
+          "values": ["Black", "New Packaging", "3kg"]
+        },
+        {
+          "id": "43612939649081",
+          "sku": "PG04001",
+          "values": ["Black", "Old Packaging", "0.5kg"]
+        }
+      ]
+    },
+    {
+      "id": "7643166801977",
+      "handle": "fiberon-pa6-cf20",
+      "title": "Fiberon™ PA6-CF20",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pa6-cf20",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43596329287737",
+          "sku": "FG03001",
+          "values": ["Black", "0.5kg"]
+        },
+        {
+          "id": "45720014880825",
+          "sku": "FG03003",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "44225501495353",
+          "sku": "FG03002",
+          "values": ["Black", "3kg"]
+        },
+        {
+          "id": "43612995780665",
+          "sku": "PG03003",
+          "values": ["Black", "2kg"]
+        }
+      ]
+    },
+    {
+      "id": "7643166834745",
+      "handle": "fiberon-pa6-gf25",
+      "title": "Fiberon™ PA6-GF25",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pa6-gf25",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43596329582649",
+          "sku": "FG02001",
+          "values": ["Grey", "0.5kg"]
+        },
+        {
+          "id": "44225518600249",
+          "sku": "FG02002",
+          "values": ["Grey", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "7643166867513",
+      "handle": "fiberon-petg-esd",
+      "title": "Fiberon™ PETG-ESD",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-petg-esd",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43596329812025",
+          "sku": "FB03001",
+          "values": ["Black", "0.5kg"]
+        },
+        {
+          "id": "45679991881785",
+          "sku": "FB03003",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "44225613856825",
+          "sku": "FB03002",
+          "values": ["Black", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "7643167752249",
+      "handle": "fiberon-pps-cf10",
+      "title": "Fiberon™ PPS-CF10",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pps-cf10",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43596332400697",
+          "sku": "FM01001",
+          "values": ["Black", "0.5kg"]
+        },
+        {
+          "id": "44225297088569",
+          "sku": "FM01002",
+          "values": ["Black", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "7643167883321",
+      "handle": "fiberon-petg-rcf08",
+      "title": "Fiberon™ PETG-rCF08",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-petg-rcf08",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43596333088825",
+          "sku": "FB04001",
+          "values": ["Black", "0.5kg"]
+        },
+        {
+          "id": "44225316978745",
+          "sku": "FB04002",
+          "values": ["Black", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "7643167948857",
+      "handle": "fiberon-pet-cf17",
+      "title": "Fiberon™ PET-CF17",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pet-cf17",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43596333219897",
+          "sku": "FL01001",
+          "values": ["Black", "0.5kg"]
+        },
+        {
+          "id": "45679990669369",
+          "sku": "FL01003",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "44225304231993",
+          "sku": "FL01002",
+          "values": ["Black", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "7644602826809",
+      "handle": "gradient-satin-pla",
+      "title": "Panchroma™ Gradient Satin PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-satin-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43598766014521",
+          "sku": "CA05001",
+          "values": ["Gradient Satin Rainbow", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7644606726201",
+      "handle": "gradient-translucent-pla",
+      "title": "Panchroma™ Gradient Translucent PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-translucent-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43598770667577",
+          "sku": "CA09001",
+          "values": ["Gradient Translucent Rainbow", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7644619636793",
+      "handle": "dual-special-pla",
+      "title": "Panchroma™ Dual Special PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/dual-special-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "43598791999545",
+          "sku": "CA09002",
+          "values": ["Dual Yin-Yang", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7649493909561",
+      "handle": "marble-pla",
+      "title": "Panchroma™ Marble PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/marble-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "43631398879289",
+          "sku": "CA04005",
+          "values": ["Marble White", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43612877848633",
+          "sku": "PM70941",
+          "values": ["Marble White", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "46266815119417",
+          "sku": "CA04087",
+          "values": ["Marble White", "Refill", "1kg"]
+        },
+        {
+          "id": "43631398912057",
+          "sku": "CA04004",
+          "values": ["Marble Slate Grey", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43612877881401",
+          "sku": "PM70942",
+          "values": ["Marble Slate Grey", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43631398944825",
+          "sku": "CA04061",
+          "values": ["Marble Brick", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43612877914169",
+          "sku": "PA04041",
+          "values": ["Marble Brick", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43631398977593",
+          "sku": "CA04060",
+          "values": ["Marble Limestone", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43612877946937",
+          "sku": "PA04043",
+          "values": ["Marble Limestone", "Spool (Old Packaging)", "1kg"]
+        },
+        {
+          "id": "43631399010361",
+          "sku": "CA04003",
+          "values": ["Marble Sandstone", "Spool (New Packaging)", "1kg"]
+        },
+        {
+          "id": "43612877979705",
+          "sku": "PA04042",
+          "values": ["Marble Sandstone", "Spool (Old Packaging)", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7706972651577",
+      "handle": "polylite-pla",
+      "title": "PolyLite™ PLA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polylite-pla",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "43818025812025",
+          "sku": "PA02001",
+          "values": ["Black", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026827833",
+          "sku": "PA02037",
+          "values": ["Black", "1.75mm", "3kg"]
+        },
+        {
+          "id": "43818026991673",
+          "sku": "PM70896",
+          "values": ["Black", "1.75mm", "5kg"]
+        },
+        {
+          "id": "43818027057209",
+          "sku": "PA02016",
+          "values": ["Black", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818027417657",
+          "sku": "PA02039",
+          "values": ["Black", "2.85mm", "3kg"]
+        },
+        {
+          "id": "43818025877561",
+          "sku": "PA02002",
+          "values": ["White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026860601",
+          "sku": "PA02036",
+          "values": ["White", "1.75mm", "3kg"]
+        },
+        {
+          "id": "43818027024441",
+          "sku": "PM70985",
+          "values": ["White", "1.75mm", "5kg"]
+        },
+        {
+          "id": "43818027089977",
+          "sku": "PA02017",
+          "values": ["White", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818027450425",
+          "sku": "PA02038",
+          "values": ["White", "2.85mm", "3kg"]
+        },
+        {
+          "id": "43818025943097",
+          "sku": "PA02065",
+          "values": ["Steel Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818025975865",
+          "sku": "PA02003",
+          "values": ["Grey", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026893369",
+          "sku": "PA02035",
+          "values": ["Grey", "1.75mm", "3kg"]
+        },
+        {
+          "id": "44327073022009",
+          "sku": "PA02080",
+          "values": ["Grey", "1.75mm", "5kg"]
+        },
+        {
+          "id": "43818027122745",
+          "sku": "PA02018",
+          "values": ["Grey", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818026008633",
+          "sku": "PA02009",
+          "values": ["Purple", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818027155513",
+          "sku": "PA02024",
+          "values": ["Purple", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818026139705",
+          "sku": "PA02004",
+          "values": ["Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026926137",
+          "sku": "PA02066",
+          "values": ["Red", "1.75mm", "3kg"]
+        },
+        {
+          "id": "43818027188281",
+          "sku": "PA02019",
+          "values": ["Red", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818026172473",
+          "sku": "PA02052",
+          "values": ["Brown", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026205241",
+          "sku": "PA02008",
+          "values": ["Orange", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818027221049",
+          "sku": "PA02023",
+          "values": ["Orange", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818026303545",
+          "sku": "PA02007",
+          "values": ["Yellow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818027253817",
+          "sku": "PA02022",
+          "values": ["Yellow", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818026500153",
+          "sku": "PA02006",
+          "values": ["Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818027319353",
+          "sku": "PA02021",
+          "values": ["Green", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818026532921",
+          "sku": "PA02010",
+          "values": ["Polymaker Teal", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818027352121",
+          "sku": "PA02025",
+          "values": ["Polymaker Teal", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818026663993",
+          "sku": "PA02005",
+          "values": ["Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026958905",
+          "sku": "PA02067",
+          "values": ["Blue", "1.75mm", "3kg"]
+        },
+        {
+          "id": "43818027384889",
+          "sku": "PA02020",
+          "values": ["Blue", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818025910329",
+          "sku": "PA02096",
+          "values": ["Cold White", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026041401",
+          "sku": "PA02054",
+          "values": ["Magenta", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026074169",
+          "sku": "PA02053",
+          "values": ["Pink", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026106937",
+          "sku": "PA02057",
+          "values": ["Wine Red", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026238009",
+          "sku": "PA02056",
+          "values": ["Cream", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026270777",
+          "sku": "PA02055",
+          "values": ["Beige", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026336313",
+          "sku": "PA02061",
+          "values": ["Lemon Yellow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026369081",
+          "sku": "PA02011",
+          "values": ["Natural", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818027286585",
+          "sku": "PA02026",
+          "values": ["Natural", "2.85mm", "1kg"]
+        },
+        {
+          "id": "43818026401849",
+          "sku": "PA02058",
+          "values": ["Olive Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026434617",
+          "sku": "PA02060",
+          "values": ["Lime Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026467385",
+          "sku": "PA02059",
+          "values": ["Jungle Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026565689",
+          "sku": "PA02063",
+          "values": ["Aqua Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026598457",
+          "sku": "PA02062",
+          "values": ["Stone Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026631225",
+          "sku": "PA02064",
+          "values": ["Azure Blue", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026729529",
+          "sku": "PA02094",
+          "values": ["Olive Brown", "1.75mm", "1kg"]
+        },
+        {
+          "id": "43818026762297",
+          "sku": "PA02095",
+          "values": ["Dark Gray Green", "1.75mm", "1kg"]
+        },
+        {
+          "id": "44327067451449",
+          "sku": "PA02098",
+          "values": ["Dark Grey", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7859097960505",
+      "handle": "fiberon-pa612-esd",
+      "title": "Fiberon™ PA612-ESD",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pa612-esd",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "44327042023481",
+          "sku": "FG08001",
+          "values": ["Black", "0.5kg"]
+        },
+        {
+          "id": "44327042056249",
+          "sku": "FG08002",
+          "values": ["Black", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "7903269912633",
+      "handle": "polymaker-ht-pla",
+      "title": "Polymaker™ HT-PLA",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymaker-ht-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "44457611657273",
+          "sku": "PA17001",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "44457611690041",
+          "sku": "PA17002",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "44457611722809",
+          "sku": "PA17003",
+          "values": ["Grey", "1kg"]
+        },
+        {
+          "id": "44457611755577",
+          "sku": "PA17004",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "44457611788345",
+          "sku": "PA17005",
+          "values": ["Red", "1kg"]
+        },
+        {
+          "id": "44457611821113",
+          "sku": "PA17006",
+          "values": ["Green", "1kg"]
+        },
+        {
+          "id": "44457611853881",
+          "sku": "PA17008",
+          "values": ["Yellow", "1kg"]
+        },
+        {
+          "id": "44457611886649",
+          "sku": "PA17009",
+          "values": ["Orange", "1kg"]
+        },
+        {
+          "id": "44457611919417",
+          "sku": "PA17010",
+          "values": ["Brown", "1kg"]
+        },
+        {
+          "id": "44457611952185",
+          "sku": "PA17007",
+          "values": ["Teal", "1kg"]
+        },
+        {
+          "id": "44457611984953",
+          "sku": "PA17011",
+          "values": ["Gradient Rainbow", "1kg"]
+        },
+        {
+          "id": "44457612017721",
+          "sku": "PA17012",
+          "values": ["Gradient Tropical", "1kg"]
+        },
+        {
+          "id": "44457612050489",
+          "sku": "PA17013",
+          "values": ["Gradient Ice", "1kg"]
+        },
+        {
+          "id": "44457612083257",
+          "sku": "PA17014",
+          "values": ["Gradient Fire", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7907048063033",
+      "handle": "polymaker-ht-pla-gf",
+      "title": "Polymaker™ HT-PLA-GF",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymaker-ht-pla-gf",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "44469752889401",
+          "sku": "PA18007",
+          "values": ["Power Tool Red", "1kg"]
+        },
+        {
+          "id": "44469752692793",
+          "sku": "PA18001",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "44469752725561",
+          "sku": "PA18002",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "44469752758329",
+          "sku": "PA18003",
+          "values": ["Grey", "1kg"]
+        },
+        {
+          "id": "44469752791097",
+          "sku": "PA18004",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "44469752823865",
+          "sku": "PA18005",
+          "values": ["Army Green", "1kg"]
+        },
+        {
+          "id": "44469752856633",
+          "sku": "PA18006",
+          "values": ["Power Tool Yellow", "1kg"]
+        },
+        {
+          "id": "44469752922169",
+          "sku": "PA18008",
+          "values": ["Power Tool Green", "1kg"]
+        },
+        {
+          "id": "44469752954937",
+          "sku": "PA18009",
+          "values": ["Power Tool Teal", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "7968526073913",
+      "handle": "fiberon-pps-gf20",
+      "title": "Fiberon™ PPS-GF20",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pps-gf20",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "44705061961785",
+          "sku": "FM02001",
+          "values": ["Grey", "0.5kg"]
+        },
+        {
+          "id": "44705061994553",
+          "sku": "FM02002",
+          "values": ["Grey", "3kg"]
+        }
+      ]
+    },
+    {
+      "id": "7997905633337",
+      "handle": "fiberon-asa-cf08",
+      "title": "Fiberon™ ASA-CF08",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-asa-cf08",
+      "options": ["Color", "Weight"],
+      "variants": [
+        {
+          "id": "44810310484025",
+          "sku": "FF02001",
+          "values": ["Black", "0.5kg"]
+        },
+        {
+          "id": "44810377658425",
+          "sku": "FF02002",
+          "values": ["Black", "3kg"]
+        },
+        {
+          "id": "44810332471353",
+          "sku": "FF02005",
+          "values": ["Dark Grey", "0.5kg"]
+        },
+        {
+          "id": "44810316611641",
+          "sku": "FF02004",
+          "values": ["Light Grey", "0.5kg"]
+        },
+        {
+          "id": "44810312155193",
+          "sku": "FF02003",
+          "values": ["Navy Blue", "0.5kg"]
+        },
+        {
+          "id": "44810371792953",
+          "sku": "FF02007",
+          "values": ["Dark Red", "0.5kg"]
+        },
+        {
+          "id": "44810336206905",
+          "sku": "FF02006",
+          "values": ["Desert Sand", "0.5kg"]
+        }
+      ]
+    },
+    {
+      "id": "8007025459257",
+      "handle": "gradient-silk-pla",
+      "title": "Panchroma™ Gradient Silk",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-silk-pla",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "44843904041017",
+          "sku": "CA03034",
+          "values": ["Gradient Silk Rainbow", "1.75mm", "1kg"]
+        },
+        {
+          "id": "44843904073785",
+          "sku": "CA03035",
+          "values": ["Gradient Silk Fire", "1.75mm", "1kg"]
+        },
+        {
+          "id": "44843904106553",
+          "sku": "CA03036",
+          "values": ["Gradient Silk Water", "1.75mm", "1kg"]
+        },
+        {
+          "id": "44843904139321",
+          "sku": "CA03037",
+          "values": ["Gradient Silk Air", "1.75mm", "1kg"]
+        },
+        {
+          "id": "44843904172089",
+          "sku": "CA03038",
+          "values": ["Gradient Silk Earth", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8014849441849",
+      "handle": "panchroma-pla",
+      "title": "Panchroma™ Basic PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/panchroma-pla",
+      "options": ["Color", "Type", "Net Weight"],
+      "variants": [
+        {
+          "id": "44863271731257",
+          "sku": "CA19006",
+          "values": ["Black", "Spool", "1kg"]
+        },
+        {
+          "id": "46266310852665",
+          "sku": "CA19029",
+          "values": ["Black", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271895097",
+          "sku": "CA19001",
+          "values": ["White", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321076281",
+          "sku": "CA19030",
+          "values": ["White", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271043129",
+          "sku": "CA19027",
+          "values": ["Cold White", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321403961",
+          "sku": "CA19040",
+          "values": ["Cold White", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271796793",
+          "sku": "CA19004",
+          "values": ["Red", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321141817",
+          "sku": "CA19032",
+          "values": ["Red", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271665721",
+          "sku": "CA19008",
+          "values": ["Orange", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321240121",
+          "sku": "CA19035",
+          "values": ["Orange", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271174201",
+          "sku": "CA19023",
+          "values": ["Magenta", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744066105",
+          "sku": "PC1001033",
+          "values": ["Magenta", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271632953",
+          "sku": "CA19009",
+          "values": ["Pink", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744098873",
+          "sku": "PC1001022",
+          "values": ["Pink", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271534649",
+          "sku": "CA19012",
+          "values": ["Wine Red", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744131641",
+          "sku": "PC1001024",
+          "values": ["Wine Red", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271305273",
+          "sku": "CA19019",
+          "values": ["Lemon Yellow", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744164409",
+          "sku": "PC1001030",
+          "values": ["Lemon Yellow", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271567417",
+          "sku": "CA19011",
+          "values": ["Yellow", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321272889",
+          "sku": "CA19036",
+          "values": ["Yellow", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271239737",
+          "sku": "CA19021",
+          "values": ["Cream", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744229945",
+          "sku": "PC1001031",
+          "values": ["Cream", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271436345",
+          "sku": "CA19015",
+          "values": ["Beige", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744262713",
+          "sku": "PC1001027",
+          "values": ["Beige", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271108665",
+          "sku": "CA19025",
+          "values": ["Tan", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744295481",
+          "sku": "PC1001035",
+          "values": ["Tan", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271338041",
+          "sku": "CA19018",
+          "values": ["Brown", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321338425",
+          "sku": "CA19038",
+          "values": ["Brown", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271698489",
+          "sku": "CA19007",
+          "values": ["Green", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321207353",
+          "sku": "CA19034",
+          "values": ["Green", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271206969",
+          "sku": "CA19022",
+          "values": ["Lime Green", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744393785",
+          "sku": "PC1001032",
+          "values": ["Lime Green", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271501881",
+          "sku": "CA19013",
+          "values": ["Jungle Green", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744426553",
+          "sku": "PC1001025",
+          "values": ["Jungle Green", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271469113",
+          "sku": "CA19014",
+          "values": ["Olive Green", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744459321",
+          "sku": "PC1001026",
+          "values": ["Olive Green", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271075897",
+          "sku": "CA19026",
+          "values": ["Dark Olive Drab", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744492089",
+          "sku": "PC1001036",
+          "values": ["Dark Olive Drab", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271141433",
+          "sku": "CA19024",
+          "values": ["Azure Blue", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744524857",
+          "sku": "PC1001034",
+          "values": ["Azure Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271764025",
+          "sku": "CA19005",
+          "values": ["Blue", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321174585",
+          "sku": "CA19033",
+          "values": ["Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271403577",
+          "sku": "CA19016",
+          "values": ["Aqua Blue", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744590393",
+          "sku": "PC1001028",
+          "values": ["Aqua Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271370809",
+          "sku": "CA19017",
+          "values": ["Stone Blue", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744623161",
+          "sku": "PC1001029",
+          "values": ["Stone Blue", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271272505",
+          "sku": "CA19020",
+          "values": ["Polymaker Teal", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321371193",
+          "sku": "CA19039",
+          "values": ["Polymaker Teal", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271829561",
+          "sku": "CA19003",
+          "values": ["Steel Grey", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321305657",
+          "sku": "CA19037",
+          "values": ["Steel Grey", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271862329",
+          "sku": "CA19002",
+          "values": ["Grey", "Spool", "1kg"]
+        },
+        {
+          "id": "46266321109049",
+          "sku": "CA19031",
+          "values": ["Grey", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271010361",
+          "sku": "CA19028",
+          "values": ["Dark Grey", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744754233",
+          "sku": "PC1001037",
+          "values": ["Dark Grey", "Refill", "1kg"]
+        },
+        {
+          "id": "44863271600185",
+          "sku": "CA19010",
+          "values": ["Purple", "Spool", "1kg"]
+        },
+        {
+          "id": "46258744787001",
+          "sku": "PC1001023",
+          "values": ["Purple", "Refill", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8042004971577",
+      "handle": "fiberon-pet-gf15",
+      "title": "Fiberon™ PET-GF15",
+      "type": "Fiberon Filament",
+      "url": "https://us.polymaker.com/products/fiberon-pet-gf15",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "44963510419513",
+          "sku": "FL02001",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "44963510616121",
+          "sku": "FL02002",
+          "values": ["Black", "3kg"]
+        },
+        {
+          "id": "44963510517817",
+          "sku": "FL02005",
+          "values": ["Dark Grey", "1kg"]
+        },
+        {
+          "id": "44963510550585",
+          "sku": "FL02004",
+          "values": ["Light Grey", "1kg"]
+        },
+        {
+          "id": "44963510452281",
+          "sku": "FL02003",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "44963510485049",
+          "sku": "FL02006",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "44963510583353",
+          "sku": "FL02007",
+          "values": ["Red", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8095497879609",
+      "handle": "gradient-galaxy-pla",
+      "title": "Panchroma™ Gradient Galaxy",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-galaxy-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "45185791426617",
+          "sku": "CA09006",
+          "values": ["Gradient Galaxy Black-Grey", "1kg"]
+        },
+        {
+          "id": "45185791459385",
+          "sku": "CA09005",
+          "values": ["Gradient Galaxy Blue-Green", "1kg"]
+        },
+        {
+          "id": "45185791492153",
+          "sku": "CA09004",
+          "values": ["Gradient Galaxy Black-Blue", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8095502762041",
+      "handle": "gradient-celestial-pla",
+      "title": "Panchroma™ Gradient Celestial",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-celestial-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "45185846771769",
+          "sku": "CA09007",
+          "values": ["Gradient Celestial Rainbow", "1kg"]
+        },
+        {
+          "id": "45185846804537",
+          "sku": "CA09008",
+          "values": ["Gradient Celestial Blue-Purple", "1kg"]
+        },
+        {
+          "id": "45185846837305",
+          "sku": "CA09009",
+          "values": ["Gradient Celestial Purple-Pink", "1kg"]
+        },
+        {
+          "id": "45185846870073",
+          "sku": "CA09010",
+          "values": ["Gradient Celestial Blue-White", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8095507906617",
+      "handle": "gradient-crystal-pla",
+      "title": "Panchroma™ Gradient Crystal",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-crystal-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "45185871249465",
+          "sku": "CA09011",
+          "values": ["Gradient Crystal Tourmaline", "1kg"]
+        },
+        {
+          "id": "45185871282233",
+          "sku": "CA09012",
+          "values": ["Gradient Crystal Rose Quartz", "1kg"]
+        },
+        {
+          "id": "45185871315001",
+          "sku": "CA09013",
+          "values": ["Gradient Crystal Aquamarine", "1kg"]
+        },
+        {
+          "id": "45185871347769",
+          "sku": "CA09014",
+          "values": ["Gradient Crystal Citrine", "1kg"]
+        },
+        {
+          "id": "45185871380537",
+          "sku": "CA09015",
+          "values": ["Gradient Crystal Carnelian", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8095509741625",
+      "handle": "gradient-starlight-pla",
+      "title": "Panchroma™ Gradient Starlight",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-starlight-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "45185879834681",
+          "sku": "CA09016",
+          "values": ["Gradient Starlight Rainbow", "1kg"]
+        },
+        {
+          "id": "45185879867449",
+          "sku": "CA09017",
+          "values": ["Gradient Starlight Purple", "1kg"]
+        },
+        {
+          "id": "45185879900217",
+          "sku": "CA09018",
+          "values": ["Gradient Starlight Blue-Green", "1kg"]
+        },
+        {
+          "id": "45185879932985",
+          "sku": "CA09019",
+          "values": ["Gradient Starlight Purple-Red", "1kg"]
+        },
+        {
+          "id": "45185879965753",
+          "sku": "CA09020",
+          "values": ["Gradient Starlight Blue-Purple", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8095518654521",
+      "handle": "gradient-neon-pla",
+      "title": "Panchroma™ Gradient Neon",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-neon-pla",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "45185936785465",
+          "sku": "CA09021",
+          "values": ["Gradient Halloween Neon", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8101790285881",
+      "handle": "gradient-luminous-rainbow-pla",
+      "title": "Panchroma™ Gradient Luminous Rainbow PLA",
+      "type": "Panchroma Filament",
+      "url": "https://us.polymaker.com/products/gradient-luminous-rainbow-pla",
+      "options": ["Color", "Diameter", "Net Weight"],
+      "variants": [
+        {
+          "id": "45203291603001",
+          "sku": "CA09003",
+          "values": ["Gradient Luminous Rainbow", "1.75mm", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8196678844473",
+      "handle": "polymaker-abs-max",
+      "title": "Polymaker™ ABS Max",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymaker-abs-max",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "45547979997241",
+          "sku": "PM1020006",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "45547980030009",
+          "sku": "PM1020005",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "45547980062777",
+          "sku": "PM1020004",
+          "values": ["Grey", "1kg"]
+        },
+        {
+          "id": "45547980095545",
+          "sku": "PM1020003",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "45547980128313",
+          "sku": "PM1020002",
+          "values": ["Red", "1kg"]
+        },
+        {
+          "id": "45547980161081",
+          "sku": "PM1020001",
+          "values": ["Green", "1kg"]
+        }
+      ]
+    },
+    {
+      "id": "8261222465593",
+      "handle": "polymaker-ht-pla-pro",
+      "title": "Polymaker™ HT-PLA Pro",
+      "type": "Polymaker Filament",
+      "url": "https://us.polymaker.com/products/polymaker-ht-pla-pro",
+      "options": ["Color", "Net Weight"],
+      "variants": [
+        {
+          "id": "45811969327161",
+          "sku": "PA20001",
+          "values": ["Black", "1kg"]
+        },
+        {
+          "id": "45811969359929",
+          "sku": "PA20002",
+          "values": ["White", "1kg"]
+        },
+        {
+          "id": "45811969392697",
+          "sku": "PA20003",
+          "values": ["Grey", "1kg"]
+        },
+        {
+          "id": "45811969458233",
+          "sku": "PA20004",
+          "values": ["Red", "1kg"]
+        },
+        {
+          "id": "45811969425465",
+          "sku": "PA20005",
+          "values": ["Blue", "1kg"]
+        },
+        {
+          "id": "45811969556537",
+          "sku": "PA20006",
+          "values": ["Orange", "1kg"]
+        },
+        {
+          "id": "45811969622073",
+          "sku": "PA20007",
+          "values": ["Polymaker Teal", "1kg"]
+        },
+        {
+          "id": "45811969491001",
+          "sku": "PA20008",
+          "values": ["Green", "1kg"]
+        },
+        {
+          "id": "45811969523769",
+          "sku": "PA20009",
+          "values": ["Yellow", "1kg"]
+        },
+        {
+          "id": "45811969589305",
+          "sku": "PA20010",
+          "values": ["Brown", "1kg"]
+        },
+        {
+          "id": "45811969654841",
+          "sku": "PA20011",
+          "values": ["Dark Grey", "1kg"]
+        },
+        {
+          "id": "45817848561721",
+          "sku": "PA20012",
+          "values": ["Purple", "1kg"]
+        },
+        {
+          "id": "45811969687609",
+          "sku": "PA20013",
+          "values": ["Pink", "1kg"]
+        },
+        {
+          "id": "45811969720377",
+          "sku": "PA20014",
+          "values": ["Magenta", "1kg"]
+        },
+        {
+          "id": "45811969753145",
+          "sku": "PA20015",
+          "values": ["Burnt Orange", "1kg"]
+        },
+        {
+          "id": "45811974897721",
+          "sku": "PA20016",
+          "values": ["Army Beige", "1kg"]
+        },
+        {
+          "id": "45811975061561",
+          "sku": "PA20017",
+          "values": ["Army Green", "1kg"]
+        },
+        {
+          "id": "45811975323705",
+          "sku": "PA20018",
+          "values": ["3D Print General Flat Dark Earth", "1kg"]
+        }
+      ]
+    }
+  ]
+}

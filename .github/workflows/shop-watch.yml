@@ -1,0 +1,164 @@
+name: Shop watch
+
+# Mondays, reads the filament shops in watch/shops.json (their public product
+# JSON only) and compares each with its listing in watch/seen/. For each new
+# filament that neither the Open Filament Database, SpoolmanDB nor this
+# repository has, it writes a draft addition with only the values the shop
+# states. The drafts and the new listings go to the branch shop-watch-<date>,
+# in a draft pull request into develop. Most drafts have no color_hex, so Check
+# data fails until a person finishes or deletes each one.
+#
+# Run it by hand with "backlog" set to a brand to draft every filament that
+# brand's shop lists and no catalog has yet.
+#
+# A pull request opened with the built-in token starts no workflows, so this
+# starts Validate on the branch (as issue-to-pr does). GitHub only runs the
+# schedule on the default branch, develop, from its copy of this file, and
+# pauses it after 60 days without repository activity. The repository setting
+# Actions > General > "Allow GitHub Actions to create and approve pull
+# requests" must be on, or the pull request can't be opened.
+on:
+  schedule:
+    - cron: '0 10 * * 1'
+  workflow_dispatch:
+    inputs:
+      backlog:
+        description: A brand from watch/shops.json to catch up (leave empty for the weekly run)
+        required: false
+        type: string
+
+permissions:
+  contents: write # push the branch
+  pull-requests: write
+  actions: write # start Validate on the branch
+
+concurrency:
+  group: shop-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    name: Watch the shops
+    if: github.repository == 'tronyx/rollcalldb'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BASE: develop
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: develop
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      # A watch pull request that is still open is the one to deal with: its
+      # listings are not on develop yet, so another run would draft the same
+      # filaments again.
+      # A backlog run's branch starts with shop-watch- too, so an open backlog
+      # pull request holds the weekly run back, and the other way round.
+      - name: Look for an open watch pull request
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          open=$(gh pr list --base "$BASE" --state open --json number,headRefName \
+            --jq '[.[] | select(.headRefName | startswith("shop-watch-")) | "#\(.number)"] | join(", ")')
+          if [ -n "$open" ]; then
+            echo "A watch pull request is still open ($open). Nothing to do until it is merged or closed."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Read the shops and write the drafts
+        id: watch
+        if: steps.open.outputs.skip != 'true'
+        env:
+          BACKLOG: ${{ inputs.backlog }}
+        run: |
+          args=(--body "$RUNNER_TEMP/body.md")
+          if [ -n "$BACKLOG" ]; then args+=(--backlog "$BACKLOG"); fi
+          node scripts/shop-watch.mjs "${args[@]}" > "$RUNNER_TEMP/full.md"
+          cat "$RUNNER_TEMP/full.md" >> "$GITHUB_STEP_SUMMARY"
+
+      # The branch name: the date, and the brand for a backlog run.
+      - name: Name the branch
+        id: branch
+        if: steps.watch.outputs.changed == 'true'
+        env:
+          BACKLOG: ${{ inputs.backlog }}
+        run: |
+          name="shop-watch-$(date -u +%F)"
+          if [ -n "$BACKLOG" ]; then
+            slug=$(printf '%s' "$BACKLOG" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9]+/-/g; s/^-+|-+$//g')
+            name="$name-$slug"
+          fi
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      # A run on the same day that already pushed the branch, or has its pull
+      # request open, is left alone rather than failing on the push.
+      - name: Look for an earlier branch or pull request
+        id: existing
+        if: steps.watch.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BRANCH: ${{ steps.branch.outputs.name }}
+        run: |
+          pr=$(gh pr list --head "$BRANCH" --base "$BASE" --state open --json number --jq '.[0].number // empty')
+          # With --exit-code, ls-remote exits 0 when the branch exists and 2 when
+          # it does not. Any other code (128 on a network failure) fails the step
+          # rather than counting as "no branch", which would go on to push.
+          found=false
+          status=0
+          git ls-remote --exit-code --heads "https://github.com/$GH_REPO.git" "$BRANCH" > /dev/null || status=$?
+          case "$status" in
+            0) found=true ;;
+            2) ;;
+            *)
+              echo "::error::git ls-remote failed with exit code $status, so it is not known whether $BRANCH exists."
+              exit 1
+              ;;
+          esac
+          if [ -n "$pr" ] || [ "$found" = true ]; then
+            echo "The branch $BRANCH or a pull request for it exists already (${pr:-no pull request}). Nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Push the branch
+        id: push
+        if: steps.watch.outputs.changed == 'true' && steps.existing.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BRANCH: ${{ steps.branch.outputs.name }}
+          TITLE: ${{ steps.watch.outputs.title }}
+        run: |
+          git switch --create "$BRANCH"
+          git add -- watch/seen data/additions
+          if git diff --cached --quiet; then
+            echo "Nothing changed after all. No branch pushed."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "$TITLE"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" \
+            push "https://github.com/$GH_REPO.git" "$BRANCH"
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Open the pull request and start Validate
+        if: steps.push.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BRANCH: ${{ steps.branch.outputs.name }}
+          TITLE: ${{ steps.watch.outputs.title }}
+        run: |
+          gh pr create --draft --base "$BASE" --head "$BRANCH" --title "$TITLE" --body-file "$RUNNER_TEMP/body.md"
+          gh workflow run validate.yml --ref "$BASE" -f ref="$BRANCH"

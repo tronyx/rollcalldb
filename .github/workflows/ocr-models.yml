@@ -78,7 +78,21 @@ jobs:
         run: |
           branch="ocr-models-$FOLDER"
           pr=$(gh pr list --head "$branch" --base "$BASE" --state open --json number --jq '.[0].number // empty')
-          if [ -n "$pr" ] || git ls-remote --exit-code --heads "https://github.com/$GH_REPO.git" "$branch" > /dev/null; then
+          # With --exit-code, ls-remote exits 0 when the branch exists and 2 when
+          # it does not. Any other code (128 on a network failure) fails the step
+          # rather than counting as "no branch", which would go on to push.
+          found=false
+          status=0
+          git ls-remote --exit-code --heads "https://github.com/$GH_REPO.git" "$branch" > /dev/null || status=$?
+          case "$status" in
+            0) found=true ;;
+            2) ;;
+            *)
+              echo "::error::git ls-remote failed with exit code $status, so it is not known whether $branch exists."
+              exit 1
+              ;;
+          esac
+          if [ -n "$pr" ] || [ "$found" = true ]; then
             echo "The branch $branch or a pull request for it exists already (${pr:-no pull request}). Nothing to do."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi

@@ -1,0 +1,436 @@
+{
+  "brand": "Numakers",
+  "url": "https://numakers.com",
+  "products": [
+    {
+      "id": "8493463994676",
+      "handle": "asa-filament",
+      "title": "ASA Filament",
+      "type": "3D Printer Accessories",
+      "url": "https://numakers.com/products/asa-filament",
+      "options": ["Diameter", "Net Weight", "Color"],
+      "variants": [
+        {
+          "id": "46158921957684",
+          "sku": "SKU:ASNA11KSAE",
+          "values": ["1.75 mm", "1 kg", "Pitch Black"]
+        },
+        {
+          "id": "46158921662772",
+          "sku": "SKU:ASNA11KASJ",
+          "values": ["1.75 mm", "1 kg", "Pure White"]
+        },
+        {
+          "id": "46158921695540",
+          "sku": "SKU:ASNA11KSAD",
+          "values": ["1.75 mm", "1 kg", "Lemon Yellow"]
+        },
+        {
+          "id": "46158921761076",
+          "sku": "ASNA11KSAC",
+          "values": ["1.75 mm", "1 kg", "Apple Red"]
+        },
+        {
+          "id": "46158921793844",
+          "sku": "SKU:ASNA11KSAB",
+          "values": ["1.75 mm", "1 kg", "Burnt Orange"]
+        },
+        {
+          "id": "46158921826612",
+          "sku": "SKU:ASNA11KSAD",
+          "values": ["1.75 mm", "1 kg", "Royal Blue"]
+        },
+        {
+          "id": "46158921859380",
+          "sku": "SKU:ASNA11KSAF",
+          "values": ["1.75 mm", "1 kg", "Light Gray"]
+        },
+        {
+          "id": "46158921892148",
+          "sku": "SKU:ASNA11KSAD",
+          "values": ["1.75 mm", "1 kg", "Grass Green"]
+        }
+      ]
+    },
+    {
+      "id": "8503417798964",
+      "handle": "pla-filament",
+      "title": "PLA+ Filament",
+      "type": "3D Printer Accessories",
+      "url": "https://numakers.com/products/pla-filament",
+      "options": ["Diameter", "Net Weight", "Color"],
+      "variants": [
+        {
+          "id": "46209336246580",
+          "sku": "PPNA11KPAL",
+          "values": ["1.75 mm", "1 kg", "Pure White"]
+        },
+        {
+          "id": "48008280277300",
+          "sku": "PPNA11KPBH",
+          "values": ["1.75 mm", "1 kg", "Cool (Lithophane) White"]
+        },
+        {
+          "id": "49075989512500",
+          "sku": "PPNA11KPCG",
+          "values": ["1.75 mm", "1 kg", "Bone White"]
+        },
+        {
+          "id": "46209398243636",
+          "sku": "PPNA11KPAP",
+          "values": ["1.75 mm", "1 kg", "Ivory White"]
+        },
+        {
+          "id": "46209336508724",
+          "sku": "PPNA11KZZZ",
+          "values": ["1.75 mm", "1 kg", "Transparent"]
+        },
+        {
+          "id": "49139597377844",
+          "sku": "PPNA11KPDE",
+          "values": ["1.75 mm", "1 kg", "Light Beige"]
+        },
+        {
+          "id": "46209398309172",
+          "sku": "PPNA11KPAQ",
+          "values": ["1.75 mm", "1 kg", "Apricot"]
+        },
+        {
+          "id": "46209336279348",
+          "sku": "PPNA11KPAI",
+          "values": ["1.75 mm", "1 kg", "Lemon Yellow"]
+        },
+        {
+          "id": "47844590289204",
+          "sku": "PPNA11KPAO",
+          "values": ["1.75 mm", "1 kg", "Fluorescent Yellow"]
+        },
+        {
+          "id": "47846168396084",
+          "sku": "PPNA11KPBG",
+          "values": ["1.75 mm", "1 kg", "Bahama Yellow"]
+        },
+        {
+          "id": "46313789161780",
+          "sku": "PPNA11KPAN",
+          "values": ["1.75 mm", "1 kg", "Fluorescent Orange"]
+        },
+        {
+          "id": "46209336377652",
+          "sku": "PPNA11KPAT",
+          "values": ["1.75 mm", "1 kg", "Outrageous Orange"]
+        },
+        {
+          "id": "49075989545268",
+          "sku": "PPNA11KPDR",
+          "values": ["1.75 mm", "1 kg", "Terracotta Orange"]
+        },
+        {
+          "id": "46209398276404",
+          "sku": "PPNA11KPAW",
+          "values": ["1.75 mm", "1 kg", "Rust Copper"]
+        },
+        {
+          "id": "46209336344884",
+          "sku": "PPNA11KPAD",
+          "values": ["1.75 mm", "1 kg", "Nuclear Red"]
+        },
+        {
+          "id": "48504970838324",
+          "sku": "PPNA11KPBS",
+          "values": ["1.75 mm", "1 kg", "Imperial Red"]
+        },
+        {
+          "id": "49283691905332",
+          "sku": "",
+          "values": ["1.75 mm", "1 kg", "Cotton Candy Pink"]
+        },
+        {
+          "id": "46209398047028",
+          "sku": "PPNA11KPAH",
+          "values": ["1.75 mm", "1 kg", "Atomic Pink"]
+        },
+        {
+          "id": "47846152274228",
+          "sku": "PPNA11KPBE",
+          "values": ["1.75 mm", "1 kg", "Fuchsia/Magenta"]
+        },
+        {
+          "id": "46209336312116",
+          "sku": "PPNA11KPAS",
+          "values": ["1.75 mm", "1 kg", "Mauve Purple"]
+        },
+        {
+          "id": "47583304810804",
+          "sku": "PPNA11KPBF",
+          "values": ["1.75 mm", "1 kg", "Lavender Violet"]
+        },
+        {
+          "id": "48304849617204",
+          "sku": "PPNA11KPBK",
+          "values": ["1.75 mm", "1 kg", "Thanos Purple"]
+        },
+        {
+          "id": "49283691938100",
+          "sku": "",
+          "values": ["1.75 mm", "1 kg", "Cobalt Blue"]
+        },
+        {
+          "id": "46209336410420",
+          "sku": "PPNA11KPAR",
+          "values": ["1.75 mm", "1 kg", "Royal Blue"]
+        },
+        {
+          "id": "46209398079796",
+          "sku": "PPNA11KPAV",
+          "values": ["1.75 mm", "1 kg", "Light Blue"]
+        },
+        {
+          "id": "49139597410612",
+          "sku": "PPNA11KPBT",
+          "values": ["1.75 mm", "1 kg", "Water Blue"]
+        },
+        {
+          "id": "46209398341940",
+          "sku": "PPNA11KPAU",
+          "values": ["1.75 mm", "1 kg", "Lagoon Blue"]
+        },
+        {
+          "id": "46209398145332",
+          "sku": "PPNA11KPAJ",
+          "values": ["1.75 mm", "1 kg", "Teal Blue"]
+        },
+        {
+          "id": "46209398440244",
+          "sku": "PPNA11KPAM",
+          "values": ["1.75 mm", "1 kg", "Fluorescent Green"]
+        },
+        {
+          "id": "47583304843572",
+          "sku": "PPNA11KPAX",
+          "values": ["1.75 mm", "1 kg", "Ryobix Green"]
+        },
+        {
+          "id": "46209336475956",
+          "sku": "PPNA11KPAF",
+          "values": ["1.75 mm", "1 kg", "Grass Green"]
+        },
+        {
+          "id": "46209398374708",
+          "sku": "PPNA11KPAG",
+          "values": ["1.75 mm", "1 kg", "Forest Green"]
+        },
+        {
+          "id": "46209398178100",
+          "sku": "PPNA11KPAE",
+          "values": ["1.75 mm", "1 kg", "Army Green"]
+        },
+        {
+          "id": "48488462549300",
+          "sku": "PPNA11KPBI",
+          "values": ["1.75 mm", "1 kg", "Military Khaki"]
+        },
+        {
+          "id": "46209398112564",
+          "sku": "PPNA11KPAK",
+          "values": ["1.75 mm", "1 kg", "Beige Brown"]
+        },
+        {
+          "id": "47846146212148",
+          "sku": "PPNA11KPAZ",
+          "values": ["1.75 mm", "1 kg", "Chocolate Brown"]
+        },
+        {
+          "id": "48191754043700",
+          "sku": "PPNA11KPBL",
+          "values": ["1.75 mm", "1 kg", "Simply Silver"]
+        },
+        {
+          "id": "46209336443188",
+          "sku": "PPNA11KPAB",
+          "values": ["1.75 mm", "1 kg", "Light Gray"]
+        },
+        {
+          "id": "46209398210868",
+          "sku": "PPNA11KPAC",
+          "values": ["1.75 mm", "1 kg", "Dark Gray"]
+        },
+        {
+          "id": "48191754076468",
+          "sku": "PPNA11KPBJ",
+          "values": ["1.75 mm", "1 kg", "Midnight Gray"]
+        },
+        {
+          "id": "46209336213812",
+          "sku": "PPNA11KPAA",
+          "values": ["1.75 mm", "1 kg", "Pitch Black"]
+        },
+        {
+          "id": "47078003900724",
+          "sku": "PPNA13KPAL",
+          "values": ["1.75 mm", "3 kg", "Pure White"]
+        },
+        {
+          "id": "47078003933492",
+          "sku": "PPNA13KPAB",
+          "values": ["1.75 mm", "3 kg", "Light Gray"]
+        },
+        {
+          "id": "47078003867956",
+          "sku": "PPNA13KPAA",
+          "values": ["1.75 mm", "3 kg", "Pitch Black"]
+        }
+      ]
+    },
+    {
+      "id": "8716672106804",
+      "handle": "abs-filament",
+      "title": "ABS Filament",
+      "type": "3D Printer Accessories",
+      "url": "https://numakers.com/products/abs-filament",
+      "options": ["Diameter", "Net Weight", "Color"],
+      "variants": [
+        {
+          "id": "46944297320756",
+          "sku": "ABNA11KSAE",
+          "values": ["1.75 mm", "1 kg", "Pitch Black"]
+        },
+        {
+          "id": "48380370223412",
+          "sku": "ABNA11KASJ",
+          "values": ["1.75 mm", "1 kg", "Pure White"]
+        },
+        {
+          "id": "46944297386292",
+          "sku": "ABNA11KSAA",
+          "values": ["1.75 mm", "1 kg", "Lemon Yellow"]
+        },
+        {
+          "id": "46944297419060",
+          "sku": "ABNA11KSAC",
+          "values": ["1.75 mm", "1 kg", "Apple Red"]
+        },
+        {
+          "id": "46944297451828",
+          "sku": "ABNA11KSAB",
+          "values": ["1.75 mm", "1 kg", "Burnt Orange"]
+        },
+        {
+          "id": "46944297484596",
+          "sku": "ABNA11KSAD",
+          "values": ["1.75 mm", "1 kg", "Royal Blue"]
+        },
+        {
+          "id": "46944297517364",
+          "sku": "SKU:ABNA11KSAF",
+          "values": ["1.75 mm", "1 kg", "Light Gray"]
+        },
+        {
+          "id": "46944297550132",
+          "sku": "SKU:ABNA11KSAG",
+          "values": ["1.75 mm", "1 kg", "Grass Green"]
+        }
+      ]
+    },
+    {
+      "id": "9138612633908",
+      "handle": "petg-hs-filament",
+      "title": "PETG-HS Filament",
+      "type": "3D Printer Accessories",
+      "url": "https://numakers.com/products/petg-hs-filament",
+      "options": ["Diameter", "Net Weight", "Color"],
+      "variants": [
+        {
+          "id": "48182324920628",
+          "sku": "PTHSNA11KTAE",
+          "values": ["1.75 mm", "1 kg", "Pitch Black"]
+        },
+        {
+          "id": "48182324953396",
+          "sku": "PTHSNA11KTAH",
+          "values": ["1.75 mm", "1 kg", "Pure White"]
+        },
+        {
+          "id": "48182325215540",
+          "sku": "PTHSNA11KZZZ",
+          "values": ["1.75 mm", "1 kg", "Transparent"]
+        },
+        {
+          "id": "48921144754484",
+          "sku": "PTHSNA11KTAJ",
+          "values": ["1.75 mm", "1 kg", "Atomic Pink"]
+        },
+        {
+          "id": "48182324986164",
+          "sku": "PTHSNA11KTAA",
+          "values": ["1.75 mm", "1 kg", "Lemon Yellow"]
+        },
+        {
+          "id": "48182325018932",
+          "sku": "PTHSNA11KTAI",
+          "values": ["1.75 mm", "1 kg", "Mauve Purple"]
+        },
+        {
+          "id": "48873556214068",
+          "sku": "PTHSNA11KTAL",
+          "values": ["1.75 mm", "1 kg", "Thanos Purple"]
+        },
+        {
+          "id": "48182325051700",
+          "sku": "PTHSNA11KTAC",
+          "values": ["1.75 mm", "1 kg", "Nuclear Red"]
+        },
+        {
+          "id": "48182325182772",
+          "sku": "PTHSNA11KTAG",
+          "values": ["1.75 mm", "1 kg", "Grass Green"]
+        },
+        {
+          "id": "48921144787252",
+          "sku": "PTHSNA11KTAP",
+          "values": ["1.75 mm", "1 kg", "Forest Green"]
+        },
+        {
+          "id": "48182325084468",
+          "sku": "PTHSNA11KTAB",
+          "values": ["1.75 mm", "1 kg", "Outrageous Orange"]
+        },
+        {
+          "id": "48182325117236",
+          "sku": "PTHSNA11KTAD",
+          "values": ["1.75 mm", "1 kg", "Royal Blue"]
+        },
+        {
+          "id": "48921144820020",
+          "sku": "PTHSNA11KTAK",
+          "values": ["1.75 mm", "1 kg", "Light Blue"]
+        },
+        {
+          "id": "48182325150004",
+          "sku": "PTHSNA11KTAF",
+          "values": ["1.75 mm", "1 kg", "Light Gray"]
+        },
+        {
+          "id": "48921144885556",
+          "sku": "PTHSNA11KTAM",
+          "values": ["1.75 mm", "1 kg", "Simply Silver"]
+        },
+        {
+          "id": "48921144852788",
+          "sku": "PTHSNA11KTAO",
+          "values": ["1.75 mm", "1 kg", "Midnight Gray"]
+        },
+        {
+          "id": "48182325248308",
+          "sku": "PTHSNA13KTAE",
+          "values": ["1.75 mm", "3 kg", "Pitch Black"]
+        },
+        {
+          "id": "49134401061172",
+          "sku": "PTHSNA13KTAH",
+          "values": ["1.75 mm", "3 kg", "Pure White"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1232 @@
+{
+  "brand": "QIDI Tech",
+  "url": "https://qidi3d.com",
+  "products": [
+    {
+      "id": "7004433252492",
+      "handle": "filament-runout-sensor-for-x-max-x-plus",
+      "title": "X-Max/X-Plus/I-Mates Filament Runout Sensor",
+      "type": "Accessories",
+      "url": "https://qidi3d.com/products/filament-runout-sensor-for-x-max-x-plus",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "40533941780620",
+          "sku": "MAX1543",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "7278857060492",
+      "handle": "qidi-tech-s-white-support-filament",
+      "title": "S-White Support Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-s-white-support-filament",
+      "options": ["Weight", "Ship From"],
+      "variants": [
+        {
+          "id": "41972311851148",
+          "sku": "SGREEN001",
+          "values": ["1kg", "CHINA"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7278857617548",
+      "handle": "qidi-nylon-filament-ultrapa",
+      "title": "UltraPA Nylon Filament (PPA)",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-nylon-filament-ultrapa",
+      "options": ["SHIP FROM"],
+      "variants": [
+        {
+          "id": "42409805807756",
+          "sku": "NYLON001",
+          "values": ["CHINA"]
+        }
+      ]
+    },
+    {
+      "id": "7278857683084",
+      "handle": "qidi-carbon-fiber-filament-pa12-cf",
+      "title": "PA12-CF Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-carbon-fiber-filament-pa12-cf",
+      "options": ["Ship From"],
+      "variants": [
+        {
+          "id": "41888469778572",
+          "sku": "PA12-CF001",
+          "values": ["CHINA"]
+        }
+      ]
+    },
+    {
+      "id": "7286493741196",
+      "handle": "qidi-tech-pla-filament",
+      "title": "PLA Rapido Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-pla-filament",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "41890929508492",
+          "sku": "PLA001",
+          "values": ["1kg", "CHINA", "Black HEX Code #212322"]
+        },
+        {
+          "id": "41890929541260",
+          "sku": "PLA010",
+          "values": ["1kg", "CHINA", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "41890929574028",
+          "sku": "PLA008",
+          "values": ["1kg", "CHINA", "Red HEX Code #C1101D"]
+        },
+        {
+          "id": "41890929606796",
+          "sku": "PLA011",
+          "values": ["1kg", "CHINA", "Yellow HEX Code #FCE300"]
+        },
+        {
+          "id": "41890929639564",
+          "sku": "PLA007",
+          "values": ["1kg", "CHINA", "Orange HEX Code #FF6A13"]
+        },
+        {
+          "id": "41890929672332",
+          "sku": "PLA002",
+          "values": ["1kg", "CHINA", "Blue HEX Code #00358E"]
+        },
+        {
+          "id": "41890929705100",
+          "sku": "PLA005",
+          "values": ["1kg", "CHINA", "Green HEX Code #009F4D"]
+        },
+        {
+          "id": "41890929737868",
+          "sku": "PLA009",
+          "values": ["1kg", "CHINA", "Silver HEX Code #AFAFAF"]
+        },
+        {
+          "id": "41890929770636",
+          "sku": "PLA006",
+          "values": ["1kg", "CHINA", "Gray HEX Code #A3A3A0"]
+        },
+        {
+          "id": "42267968307340",
+          "sku": "PLA012",
+          "values": ["1kg", "CHINA", "Pink HEX Code #FF5869"]
+        },
+        {
+          "id": "42267968372876",
+          "sku": "PLA014",
+          "values": ["1kg", "CHINA", "Purple HEX Code #AD3DA0"]
+        }
+      ]
+    },
+    {
+      "id": "7286501572748",
+      "handle": "qidi-tech-pla-matte-filament",
+      "title": "PLA Matte Rapido Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-pla-matte-filament",
+      "options": ["Type", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "41890940911756",
+          "sku": "PLAMHS",
+          "values": ["PLA Matte (1kg)", "CHINA", "Black HEX Code #212322"]
+        },
+        {
+          "id": "41890940944524",
+          "sku": "PLAMBS",
+          "values": ["PLA Matte (1kg)", "CHINA", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "41890940977292",
+          "sku": "PLAMKGR",
+          "values": ["PLA Matte (1kg)", "CHINA", "Tech Gray HEX Code #C1C1C1"]
+        },
+        {
+          "id": "41890941010060",
+          "sku": "PLAMYGR",
+          "values": ["PLA Matte (1kg)", "CHINA", "Ash Gray  HEX Code #313335"]
+        },
+        {
+          "id": "41890941042828",
+          "sku": "PLAMNGR",
+          "values": ["PLA Matte (1kg)", "CHINA", "Warm Gray HEX Code #B7ADA5"]
+        },
+        {
+          "id": "41890941075596",
+          "sku": "PLAMGLV",
+          "values": ["PLA Matte (1kg)", "CHINA", "Olive Green HEX Code #555B43"]
+        },
+        {
+          "id": "41890941108364",
+          "sku": "PLAMHBL",
+          "values": ["PLA Matte (1kg)", "CHINA", "Navy Blue HEX Code #353E47"]
+        },
+        {
+          "id": "41890941141132",
+          "sku": "PLAMMY",
+          "values": ["PLA Matte (1kg)", "CHINA", "Malt Clay HEX Code #876E59"]
+        },
+        {
+          "id": "41890941173900",
+          "sku": "PLAMNP",
+          "values": ["PLA Matte (1kg)", "CHINA", "Kraft HEX Code #C6AA76"]
+        }
+      ]
+    },
+    {
+      "id": "7286503506060",
+      "handle": "qidi-tech-abs-filament",
+      "title": "ABS Rapido Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-abs-filament",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "41890918105228",
+          "sku": "ABS001",
+          "values": ["1 kg", "CHINA", "Black HEX Code #000000"]
+        },
+        {
+          "id": "41890918137996",
+          "sku": "ABS010",
+          "values": ["1 kg", "CHINA", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "41890918170764",
+          "sku": "ABS008",
+          "values": ["1 kg", "CHINA", "Red HEX Code #8E0422"]
+        },
+        {
+          "id": "41890918203532",
+          "sku": "ABS011",
+          "values": ["1 kg", "CHINA", "Yellow HEX Code #FCE300"]
+        },
+        {
+          "id": "41890918236300",
+          "sku": "ABS006",
+          "values": ["1 kg", "CHINA", "Gray HEX Code #A0A0A0"]
+        },
+        {
+          "id": "41890918269068",
+          "sku": "ABS002",
+          "values": ["1 kg", "CHINA", "Blue HEX Code  #00358E"]
+        },
+        {
+          "id": "41890918301836",
+          "sku": "ABS005",
+          "values": ["1 kg", "CHINA", "Green HEX Code #098C3E"]
+        }
+      ]
+    },
+    {
+      "id": "7286504620172",
+      "handle": "qidi-tech-petg-tough-filament",
+      "title": "PETG-Tough Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-petg-tough-filament",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "41890870919308",
+          "sku": "PETG-BLACK",
+          "values": ["1kg", "CHINA", "Black HEX Code #000000"]
+        },
+        {
+          "id": "41890870952076",
+          "sku": "PETG-WHITE",
+          "values": ["1kg", "CHINA", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "41890870984844",
+          "sku": "PETG-RED",
+          "values": ["1kg", "CHINA", "Red HEX Code #AF0009"]
+        },
+        {
+          "id": "41890871017612",
+          "sku": "PETG-ORANGE",
+          "values": ["1kg", "CHINA", "Orange HEX Code #FF6427"]
+        },
+        {
+          "id": "41890871050380",
+          "sku": "PETG-YELLOW",
+          "values": ["1kg", "CHINA", "Yellow HEX Code #FCE300"]
+        },
+        {
+          "id": "41890871083148",
+          "sku": "PETG-BLUE",
+          "values": ["1kg", "CHINA", "Blue HEX Code #00187F"]
+        },
+        {
+          "id": "41890871115916",
+          "sku": "PETG-GREEN",
+          "values": ["1kg", "CHINA", "Green HEX Code #009639"]
+        }
+      ]
+    },
+    {
+      "id": "7286505308300",
+      "handle": "qidi-tech-abs-gf25-filament",
+      "title": "ABS-GF25 Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-abs-gf25-filament",
+      "options": ["Weight", "Ship From", "COLOR"],
+      "variants": [
+        {
+          "id": "41888050249868",
+          "sku": "ABS-GF25",
+          "values": ["1 kg", "CHINA", "ABS-GF25 Black HEX Code #000000"]
+        },
+        {
+          "id": "42267487436940",
+          "sku": "ABS-GF25RD",
+          "values": ["1 kg", "CHINA", "ABS-GF25 Red HEX Code #c03023"]
+        },
+        {
+          "id": "42267516174476",
+          "sku": "ABS-GF25LV",
+          "values": ["1 kg", "CHINA", "ABS-GF25 Green HEX Code #00a247"]
+        },
+        {
+          "id": "42267516207244",
+          "sku": "ABS-GF25ZS",
+          "values": ["1 kg", "CHINA", "ABS-GF25 Purple HEX Code #7f347c"]
+        }
+      ]
+    },
+    {
+      "id": "7341035487372",
+      "handle": "i-fast-3d-printer-filament-run-out-sensor",
+      "title": "I-Fast 3D Printer Filament Run Out Sensor",
+      "type": "Accessories",
+      "url": "https://qidi3d.com/products/i-fast-3d-printer-filament-run-out-sensor",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "41640423981196",
+          "sku": "FAST1602",
+          "values": ["Default Title"]
+        }
+      ]
+    },
+    {
+      "id": "7346528092300",
+      "handle": "qidi-paht-cf-carbon-fiber-filament",
+      "title": "PAHT-CF (PPA-CF) Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-paht-cf-carbon-fiber-filament",
+      "options": ["Ship From"],
+      "variants": [
+        {
+          "id": "41888482033804",
+          "sku": "PAHT-CF001",
+          "values": ["CHINA"]
+        }
+      ]
+    },
+    {
+      "id": "7369197224076",
+      "handle": "qidi-asa-filament",
+      "title": "ASA Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-asa-filament",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "41735930183820",
+          "sku": "ASAHS",
+          "values": ["1 kg", "CHINA", "Black HEX Code #000000"]
+        },
+        {
+          "id": "41735930216588",
+          "sku": "ASABS",
+          "values": ["1 kg", "CHINA", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "41735930249356",
+          "sku": "ASARD",
+          "values": ["1 kg", "CHINA", "Red HEX Code #C51223"]
+        },
+        {
+          "id": "41735930314892",
+          "sku": "ASABL",
+          "values": ["1 kg", "CHINA", "Blue HEX Code #0F55C6"]
+        },
+        {
+          "id": "41735930347660",
+          "sku": "ASALV",
+          "values": ["1 kg", "CHINA", "Green HEX Code #7FC61B"]
+        },
+        {
+          "id": "41735930380428",
+          "sku": "ASAYL",
+          "values": ["1 kg", "CHINA", "Yellow HEX Code #F4DB67"]
+        },
+        {
+          "id": "41735930413196",
+          "sku": "ASABR",
+          "values": ["1 kg", "CHINA", "Brown HEX Code #593729"]
+        },
+        {
+          "id": "41735930282124",
+          "sku": "ASAGR",
+          "values": ["1 kg", "CHINA", "Gray HEX Code #BEBFC2"]
+        }
+      ]
+    },
+    {
+      "id": "7370512629900",
+      "handle": "qidi-tpu95a-hf-filament",
+      "title": "TPU95A-HF Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tpu95a-hf-filament",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "41807056011404",
+          "sku": "TPUHS",
+          "values": ["1 kg", "CHINA", "Black HEX Code #000000"]
+        },
+        {
+          "id": "41807056044172",
+          "sku": "TPUBS",
+          "values": ["1 kg", "CHINA", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "41807056076940",
+          "sku": "TPUTM",
+          "values": ["1 kg", "CHINA", "Transparent"]
+        }
+      ]
+    },
+    {
+      "id": "7427514695820",
+      "handle": "qidi-tech-abs-gf25-0-5kg-filament",
+      "title": "ABS-GF25 Filament 0.5kg",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-abs-gf25-0-5kg-filament",
+      "options": ["Weight", "Ship From"],
+      "variants": [
+        {
+          "id": "41878424551564",
+          "sku": "ABS-GF25-01",
+          "values": ["0.5kg", "China"]
+        }
+      ]
+    },
+    {
+      "id": "7435639783564",
+      "handle": "qidi-tech-odorless-abs-rapido-filament",
+      "title": "Odorless-ABS Rapido Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-odorless-abs-rapido-filament",
+      "options": ["Ship From", "COLOR"],
+      "variants": [
+        {
+          "id": "41919795298444",
+          "sku": "OLABSHS",
+          "values": ["CHINA", "Black HEX Code #000000"]
+        },
+        {
+          "id": "41919795331212",
+          "sku": "OLABSBS",
+          "values": ["CHINA", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "41919795363980",
+          "sku": "OLABSRD",
+          "values": ["CHINA", "Red HEX Code #e92828"]
+        },
+        {
+          "id": "41919795396748",
+          "sku": "OLABSZS",
+          "values": ["CHINA", "Purple HEX Code #663197"]
+        },
+        {
+          "id": "41919795429516",
+          "sku": "OLABSGR",
+          "values": ["CHINA", "Gray HEX Code #b6b6b6"]
+        },
+        {
+          "id": "41919795462284",
+          "sku": "OLABSBL",
+          "values": ["CHINA", "Blue HEX Code #3140b3"]
+        },
+        {
+          "id": "41919795495052",
+          "sku": "OLABSLV",
+          "values": ["CHINA", "Green HEX Code #6ac72f"]
+        },
+        {
+          "id": "41919795527820",
+          "sku": "OLABSYS",
+          "values": ["CHINA", "Silver HEX Code #b9bcc1"]
+        },
+        {
+          "id": "43686671614092",
+          "sku": "OLABSYL",
+          "values": ["CHINA", "Yellow HEX Code #FFEC2D"]
+        }
+      ]
+    },
+    {
+      "id": "7453226238092",
+      "handle": "qidi-tech-asa-areo-filament",
+      "title": "ASA-Aero Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-asa-areo-filament",
+      "options": ["COLOR", "Ship From"],
+      "variants": [
+        {
+          "id": "41965456883852",
+          "sku": "ASA-AREOHS",
+          "values": ["Black HEX Code #000000", "CHINA"]
+        },
+        {
+          "id": "41965456949388",
+          "sku": "ASA-AREONAT",
+          "values": ["Natural HEX Code #e5e9e3", "CHINA"]
+        }
+      ]
+    },
+    {
+      "id": "7453227057292",
+      "handle": "qidi-tech-pc-abs-fr-filament",
+      "title": "PC/ABS-FR Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/qidi-tech-pc-abs-fr-filament",
+      "options": ["Ship From"],
+      "variants": [
+        {
+          "id": "41965448265868",
+          "sku": "PC-ABSNAT",
+          "values": ["CHINA"]
+        }
+      ]
+    },
+    {
+      "id": "7521018249356",
+      "handle": "pla-cf",
+      "title": "PLA-CF Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pla-cf",
+      "options": ["Type", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "42167571021964",
+          "sku": "PLA-CFRD",
+          "values": ["PLA-CF (1kg)", "CHINA", "Dark Red HEX Code #9A5C6B"]
+        },
+        {
+          "id": "42167570989196",
+          "sku": "PLA-CFGLV",
+          "values": ["PLA-CF (1kg)", "CHINA", "Olive Green HEX Code #67785A"]
+        },
+        {
+          "id": "42281434677388",
+          "sku": "PLA-CFSZS",
+          "values": ["PLA-CF (1kg)", "CHINA", "Lavender Purple HEX Code #660066"]
+        },
+        {
+          "id": "42281439821964",
+          "sku": "PLA-CFMBL",
+          "values": ["PLA-CF (1kg)", "CHINA", "Midnight Blue HEX Code #566B8F"]
+        }
+      ]
+    },
+    {
+      "id": "7599203483788",
+      "handle": "pet-cf-filament",
+      "title": "PET-CF Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pet-cf-filament",
+      "options": ["Weight", "Ship From"],
+      "variants": [
+        {
+          "id": "42420938014860",
+          "sku": "PET-CF",
+          "values": ["1 kg", "CHINA"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7788501958796",
+      "handle": "silk-pla-rapido-filament",
+      "title": "PLA Silk Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/silk-pla-rapido-filament",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "47828185120908",
+          "sku": "PLASILKSL-1-1000",
+          "values": ["1kg", "CHINA", "Sliver HEX Code #D8D7D1"]
+        },
+        {
+          "id": "47828185153676",
+          "sku": "PLASILKGD-1-1000",
+          "values": ["1kg", "CHINA", "Gold HEX Code #DCA520"]
+        },
+        {
+          "id": "57618039210124",
+          "sku": "PLASILKBU-1-1000",
+          "values": ["1kg", "CHINA", "Blue HEX Code #1D4F91"]
+        },
+        {
+          "id": "57618039242892",
+          "sku": "PLASILKGR-1-1000",
+          "values": ["1kg", "CHINA", "Green HEX Code #6BA539"]
+        },
+        {
+          "id": "57618039275660",
+          "sku": "PLASILKPK-1-1000",
+          "values": ["1kg", "CHINA", "Pink HEX Code #FFA3B5"]
+        },
+        {
+          "id": "42928911286412",
+          "sku": "SILKPLAMGJ",
+          "values": ["1kg", "CHINA", "Rose Red HEX Code #D6A2A1"]
+        },
+        {
+          "id": "42928911450252",
+          "sku": "SILKPLALV",
+          "values": ["1kg", "CHINA", "Green HEX Code #BDF2E0"]
+        },
+        {
+          "id": "42928911483020",
+          "sku": "SILKPLAQT",
+          "values": ["1kg", "CHINA", "Bronze HEX Code #BEB09E"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7838420992140",
+      "handle": "pps-cf-filament",
+      "title": "PPS-CF Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pps-cf-filament",
+      "options": ["Ship From", "Weight"],
+      "variants": [
+        {
+          "id": "43057298931852",
+          "sku": "PPS-CFBLK",
+          "values": ["CHINA", "750g"]
+        }
+      ]
+    },
+    {
+      "id": "7840555958412",
+      "handle": "pla-rapido-metal-filament",
+      "title": "PLA Rapido Metal Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pla-rapido-metal-filament",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "43066954678412",
+          "sku": "MTLPLACOFE",
+          "values": ["1kg", "CHINA", "Coffee Gold HEX Code #876249"]
+        },
+        {
+          "id": "43066954743948",
+          "sku": "MTLPLAMLV",
+          "values": ["1kg", "CHINA", "Midnight Green HEX Code #46756A"]
+        },
+        {
+          "id": "43066954776716",
+          "sku": "MTLPLAJSL",
+          "values": ["1kg", "CHINA", "Blue HEX Code #4A6992"]
+        },
+        {
+          "id": "43066954711180",
+          "sku": "MTLPLAJSY",
+          "values": ["1kg", "CHINA", "Silver HEX Code #DDDDDD"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7840557662348",
+      "handle": "abs-rapido-metal-filament",
+      "title": "ABS Rapido Metal Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/abs-rapido-metal-filament",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "43066970505356",
+          "sku": "MTLABSXBJ",
+          "values": ["1kg", "CHINA", "Champagne Gold HEX Code #C9C6A5"]
+        },
+        {
+          "id": "43066970538124",
+          "sku": "MTLABSYS",
+          "values": ["1kg", "CHINA", "Silver HEX Code #ADADAD"]
+        },
+        {
+          "id": "43066970570892",
+          "sku": "MTLABSMLV",
+          "values": ["1kg", "CHINA", "Midnight Green HEX Code #40746D"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7921576673420",
+      "handle": "q1-pro-filament-tangle-sensor",
+      "title": "Q1 Pro Filament Tangle Sensor",
+      "type": "Accessories",
+      "url": "https://qidi3d.com/products/q1-pro-filament-tangle-sensor",
+      "options": ["SHIP FROM"],
+      "variants": [
+        {
+          "id": "43255898898572",
+          "sku": "Q1PRO037",
+          "values": ["CHINA"]
+        }
+      ]
+    },
+    {
+      "id": "7955770441868",
+      "handle": "plus4-filament-runout-sensor",
+      "title": "Plus4 Filament Runout Sensor",
+      "type": "Accessories",
+      "url": "https://qidi3d.com/products/plus4-filament-runout-sensor",
+      "options": ["Ship from"],
+      "variants": [
+        {
+          "id": "43377925587084",
+          "sku": "PLUS4100",
+          "values": ["China"]
+        }
+      ]
+    },
+    {
+      "id": "7955770507404",
+      "handle": "plus4-filament-tangle-sensor",
+      "title": "Plus4 Filament Tangle Sensor",
+      "type": "Accessories",
+      "url": "https://qidi3d.com/products/plus4-filament-tangle-sensor",
+      "options": ["Ship from"],
+      "variants": [
+        {
+          "id": "43377926865036",
+          "sku": "PLUS4036",
+          "values": ["China"]
+        }
+      ]
+    },
+    {
+      "id": "7977151529100",
+      "handle": "paht-gf-filament",
+      "title": "PAHT-GF (PPA-GF) Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/paht-gf-filament",
+      "options": ["Weight", "Ship from", "Color"],
+      "variants": [
+        {
+          "id": "43445172076684",
+          "sku": "PAHT-GFGRAY",
+          "values": ["1 kg", "CHINA", "GRAY HEX Code #A2AAAD"]
+        },
+        {
+          "id": "43445172338828",
+          "sku": "PAHT-GFBLUE",
+          "values": ["1 kg", "CHINA", "BLUE HEX Code #7CA6DE"]
+        }
+      ]
+    },
+    {
+      "id": "7977156640908",
+      "handle": "pet-gf-filament",
+      "title": "PET-GF Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pet-gf-filament",
+      "options": ["Weight", "Ship from", "Color"],
+      "variants": [
+        {
+          "id": "44070649757836",
+          "sku": "PET-GFBLK",
+          "values": ["1 kg", "CHINA", "BLACK HEX Code #212322"]
+        },
+        {
+          "id": "43445370683532",
+          "sku": "PET-GFBRO",
+          "values": ["1 kg", "CHINA", "BROWN HEX Code #946037"]
+        }
+      ]
+    },
+    {
+      "id": "8013108543628",
+      "handle": "pla-wood-filament",
+      "title": "PLA Wood Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pla-wood-filament",
+      "options": ["Color", "Ship From"],
+      "variants": [
+        {
+          "id": "43586710831244",
+          "sku": "WODPLAHM",
+          "values": ["Yellow HEX Code #B7916C", "CHINA"]
+        },
+        {
+          "id": "43586711027852",
+          "sku": "WODPLACDBRN",
+          "values": ["Cedar Brown HEX Code #A67F6B", "CHINA"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8036522852492",
+      "handle": "ultrapa-cf25-filament",
+      "title": "UltraPA-CF25(PPA-CF25) Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/ultrapa-cf25-filament",
+      "options": ["Ship From", "Weight"],
+      "variants": [
+        {
+          "id": "43663781068940",
+          "sku": "NEXPACF25",
+          "values": ["CHINA", "1000g"]
+        }
+      ]
+    },
+    {
+      "id": "8058781728908",
+      "handle": "q1-pro-filament-runout-sensor",
+      "title": "Q1 Pro Filament Runout Sensor",
+      "type": "Accessories",
+      "url": "https://qidi3d.com/products/q1-pro-filament-runout-sensor",
+      "options": ["Ship From"],
+      "variants": [
+        {
+          "id": "43757200277644",
+          "sku": "Q1PRO021",
+          "values": ["CHINA"]
+        }
+      ]
+    },
+    {
+      "id": "8183621976204",
+      "handle": "tpu-aero",
+      "title": "TPU-Aero Filament",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/tpu-aero",
+      "options": ["Color", "Ship from"],
+      "variants": [
+        {
+          "id": "44188008284300",
+          "sku": "TPU-AeroHS",
+          "values": ["Black HEX Code #000000", "China"]
+        },
+        {
+          "id": "44188010152076",
+          "sku": "TPU-AeroBS",
+          "values": ["White HEX Code #FFFFFF", "China"]
+        }
+      ]
+    },
+    {
+      "id": "8254340169868",
+      "handle": "q2-filament-runout-sensor",
+      "title": "Q2 Filament Runout Sensor",
+      "type": "Accessories",
+      "url": "https://qidi3d.com/products/q2-filament-runout-sensor",
+      "options": ["Compatibility"],
+      "variants": [
+        {
+          "id": "46265880313996",
+          "sku": "Q2083",
+          "values": ["Q2/Q2C"]
+        }
+      ]
+    },
+    {
+      "id": "8257432060044",
+      "handle": "pla-basic",
+      "title": "PLA Basic",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pla-basic",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "44473206603916",
+          "sku": "007BK-1-1000",
+          "values": ["1 kg", "China", "Black HEX Code #000000"]
+        },
+        {
+          "id": "44473206636684",
+          "sku": "007WH-1-1000",
+          "values": ["1 kg", "China", "White HEX Code #F2F0EB"]
+        },
+        {
+          "id": "44473206669452",
+          "sku": "007GY-1-1000",
+          "values": ["1 kg", "China", "Gray HEX Code #888B8D"]
+        },
+        {
+          "id": "44473206702220",
+          "sku": "007ST-1-1000",
+          "values": ["1 kg", "China", "Skin HEX Code #E3BC9A"]
+        },
+        {
+          "id": "44473206734988",
+          "sku": "007SB-1-1000",
+          "values": ["1 kg", "China", "Sky Blue HEX Code #9BCBEB"]
+        },
+        {
+          "id": "44473206767756",
+          "sku": "007YE-1-1000",
+          "values": ["1 kg", "China", "Yellow HEX Code #F8C711"]
+        },
+        {
+          "id": "44473206800524",
+          "sku": "007BU-1-1000",
+          "values": ["1 kg", "China", "Blue HEX Code #0074BC"]
+        },
+        {
+          "id": "44473206833292",
+          "sku": "007BN-1-1000",
+          "values": ["1 kg", "China", "Brown HEX Code #6D3F2B"]
+        },
+        {
+          "id": "44473206866060",
+          "sku": "007RD-1-1000",
+          "values": ["1 kg", "China", "Red HEX Code #D3100C"]
+        },
+        {
+          "id": "44473206898828",
+          "sku": "007DG-1-1000",
+          "values": ["1 kg", "China", "Dark Green HEX Code #1F4E3A"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8261251203212",
+      "handle": "petg-basic",
+      "title": "PETG Basic",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/petg-basic",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "44482284650636",
+          "sku": "039KB-1-1000",
+          "values": ["1 kg", "China", "Klein Blue HEX Code #0065BD"]
+        },
+        {
+          "id": "44482284454028",
+          "sku": "039BK-1-1000",
+          "values": ["1 kg", "China", "Black HEX Code #000000"]
+        },
+        {
+          "id": "44482284486796",
+          "sku": "039WH-1-1000",
+          "values": ["1 kg", "China", "White HEX Code #F2F0EB"]
+        },
+        {
+          "id": "44482284617868",
+          "sku": "039C-1-1000",
+          "values": ["1 kg", "China", "Cyan HEX Code #00AEEF"]
+        },
+        {
+          "id": "44482284585100",
+          "sku": "039YE-1-1000",
+          "values": ["1 kg", "China", "Yellow HEX Code #F6D155"]
+        },
+        {
+          "id": "44482284748940",
+          "sku": "039GN-1-1000",
+          "values": ["1 kg", "China", "Green HEX Code #1F4E3A"]
+        },
+        {
+          "id": "44482284716172",
+          "sku": "039LG-1-1000",
+          "values": ["1 kg", "China", "Light Gray HEX Code #D1D3D4"]
+        },
+        {
+          "id": "44482284552332",
+          "sku": "039RD-1-1000",
+          "values": ["1 kg", "China", "Red HEX Code #D3100C"]
+        },
+        {
+          "id": "44482284683404",
+          "sku": "039ST-1-1000",
+          "values": ["1 kg", "China", "Skin HEX Code #E3BC9A"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8261283676300",
+      "handle": "pla-matte-basic",
+      "title": "PLA Matte Basic",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pla-matte-basic",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "44486972932236",
+          "sku": "008LB-1-1000",
+          "values": ["1 kg", "China", "Latte Brown HEX Code #8C6952"]
+        },
+        {
+          "id": "44486972801164",
+          "sku": "008SB-1-1000",
+          "values": ["1 kg", "China", "Sesame Black HEX Code #000000"]
+        },
+        {
+          "id": "44486972866700",
+          "sku": "008CW-1-1000",
+          "values": ["1 kg", "China", "Coconut White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "44486972735628",
+          "sku": "008MB-1-1000",
+          "values": ["1 kg", "China", "Mint Blue HEX Code #9CD4EB"]
+        },
+        {
+          "id": "44486972833932",
+          "sku": "008MG-1-1000",
+          "values": ["1 kg", "China", "Malt Green HEX Code #9AD24B"]
+        },
+        {
+          "id": "44486972899468",
+          "sku": "008PP-1-1000",
+          "values": ["1 kg", "China", "Peach Pink HEX Code #F5D3D6"]
+        },
+        {
+          "id": "44486972965004",
+          "sku": "008WR-1-1000",
+          "values": ["1 kg", "China", "Watermelon Red HEX Code #F45D6D"]
+        },
+        {
+          "id": "44486972768396",
+          "sku": "008MKG-1-1000",
+          "values": ["1 kg", "China", "Milky green HEX Code #D8E9DB"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8262107005068",
+      "handle": "petg-translucent",
+      "title": "PETG Translucent",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/petg-translucent",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "44487044694156",
+          "sku": "045CR-1-1000",
+          "values": ["1 kg", "China", "Clear HEX Code #E0E0E0"]
+        },
+        {
+          "id": "44487044661388",
+          "sku": "045BK-1-1000",
+          "values": ["1 kg", "China", "Black HEX Code #333333"]
+        },
+        {
+          "id": "44487044726924",
+          "sku": "045BU-1-1000",
+          "values": ["1 kg", "China", "Blue HEX Code #3399FF"]
+        },
+        {
+          "id": "44487044759692",
+          "sku": "045RD-1-1000",
+          "values": ["1 kg", "China", "Red HEX Code #FF4D4D"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8291319447692",
+      "handle": "petg-gf",
+      "title": "PETG-GF",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/petg-gf",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "44673157759116",
+          "sku": "043WHT-1-1000",
+          "values": ["1 Kg", "China", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "44673157791884",
+          "sku": "043BLK-1-1000",
+          "values": ["1 Kg", "China", "Black HEX Code #000000"]
+        },
+        {
+          "id": "44673157824652",
+          "sku": "043SKL-1-1000",
+          "values": ["1 Kg", "China", "Skylight Blue HEX Code #C8E0E0"]
+        },
+        {
+          "id": "44673157857420",
+          "sku": "043MCH-1-1000",
+          "values": ["1 Kg", "China", "Macchiato Brown HEX Code #AC8266"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8291319480460",
+      "handle": "petg-cf",
+      "title": "PETG-CF",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/petg-cf",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "44673157890188",
+          "sku": "042BLK--1-1000",
+          "values": ["1 Kg", "China", "Black HEX Code #000000"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8291319513228",
+      "handle": "petg-rapido",
+      "title": "PETG Rapido",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/petg-rapido",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "44673157922956",
+          "sku": "041BLK-1-1000",
+          "values": ["1 Kg", "China", "Blcak HEX Code #0E0E0F"]
+        },
+        {
+          "id": "44673157955724",
+          "sku": "041WHT-1-1000",
+          "values": ["1 Kg", "China", "White HEX Code #FFFFFF"]
+        },
+        {
+          "id": "44673158021260",
+          "sku": "041BLU-1-1000",
+          "values": ["1 Kg", "China", "Blue HEX Code #00187F"]
+        },
+        {
+          "id": "44673158054028",
+          "sku": "041COP-1-1000",
+          "values": ["1 Kg", "China", "Copper HEX Code #604629"]
+        },
+        {
+          "id": "44673158086796",
+          "sku": "041GSGN-1-1000",
+          "values": ["1 Kg", "China", "Grass green HEX Code #7CCE51"]
+        },
+        {
+          "id": "44673158119564",
+          "sku": "041YLW--1-1000",
+          "values": ["1 Kg", "China", "Yellow HEX Code #FCE300"]
+        },
+        {
+          "id": "44673158152332",
+          "sku": "041GRY-1-1000",
+          "values": ["1 Kg", "China", "Gray HEX Code #A0A0A0"]
+        },
+        {
+          "id": "44673158185100",
+          "sku": "041RED-1-1000",
+          "values": ["1 Kg", "China", "Red HEX Code #AF0009"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8327688749196",
+      "handle": "pps-gf20",
+      "title": "PPS-GF20",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/pps-gf20",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "45169928929420",
+          "sku": "046GRY-1-750",
+          "values": ["750g", "China", "Gray HEX Code #75787b"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "8699238908044",
+      "handle": "peba-95a",
+      "title": "PEBA 95A",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/peba-95a",
+      "options": ["Weigh", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "45953995276428",
+          "sku": "036BLK-1-800",
+          "values": ["800g", "China", "Black HEX Code #070809"]
+        }
+      ]
+    },
+    {
+      "id": "9169555849356",
+      "handle": "asa-cf20-core",
+      "title": "ASA-CF20 Core",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/asa-cf20-core",
+      "options": ["Weight", "Color", "Ship From"],
+      "variants": [
+        {
+          "id": "47762062475404",
+          "sku": "ASA-CF20-BLK",
+          "values": ["1 Kg", "Black HEX Code #3E4342", "China"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "9171845382284",
+      "handle": "tpu-gf",
+      "title": "TPU-GF",
+      "type": "Filament",
+      "url": "https://qidi3d.com/products/tpu-gf",
+      "options": ["Weight", "Ship From", "Color"],
+      "variants": [
+        {
+          "id": "47784241889420",
+          "sku": "TPU-GF15-BLK",
+          "values": ["1 Kg", "China", "Black HEX Code #30312F"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "10943845040268",
+      "handle": "smart5-filament-runout-sensor",
+      "title": "Smart5 Filament Runout Sensor",
+      "type": "Accessories",
+      "url": "https://qidi3d.com/products/smart5-filament-runout-sensor",
+      "options": ["Title"],
+      "variants": [
+        {
+          "id": "63786743627916",
+          "sku": "SMART5018",
+          "values": ["Default Title"]
+        }
+      ]
+    }
+  ]
+}

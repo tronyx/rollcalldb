@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { cpSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -101,7 +101,7 @@ test('an empty data folder builds empty lists', () => {
 	assert.deepEqual(built.corrections, []);
 });
 
-test('build copies the OCR model folders into dist', () => {
+test('build copies every dated OCR model folder into dist, with its files', () => {
 	const dir = tempDir();
 	const dist = join(dir, 'dist');
 	const result = build({
@@ -111,18 +111,27 @@ test('build copies the OCR model folders into dist', () => {
 		commitsToday: 1
 	});
 	assert.deepEqual(result.problems, []);
-	const folder = join(dist, 'ocr', '2026-12-15');
-	const sums = readFileSync(join(folder, 'SHA256SUMS'), 'utf8')
-		.split('\n')
-		.filter(Boolean)
-		.map((line) => line.split(/\s+\*?/));
-	assert.deepEqual(sums.map(([, name]) => name).sort(), [
-		'text-detection.onnx',
-		'text-recognition.onnx'
-	]);
-	for (const [hash, name] of sums) {
-		const file = join(folder, name);
-		assert.ok(existsSync(file), `${name} was not copied`);
-		assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'), hash);
+	const ocrDir = join(root, 'ocr');
+	const folders = readdirSync(ocrDir, { withFileTypes: true })
+		.filter((entry) => entry.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(entry.name))
+		.map((entry) => entry.name);
+	assert.ok(folders.length > 0, 'no dated folder under ocr/');
+	for (const name of folders) {
+		const source = join(ocrDir, name);
+		const copy = join(dist, 'ocr', name);
+		const files = readdirSync(source).sort();
+		assert.ok(files.includes('SHA256SUMS'), `${name} has no SHA256SUMS`);
+		assert.deepEqual(readdirSync(copy).sort(), files, `${name} was not copied whole`);
+		for (const file of files) {
+			assert.deepEqual(readFileSync(join(copy, file)), readFileSync(join(source, file)));
+		}
+		const sums = readFileSync(join(copy, 'SHA256SUMS'), 'utf8')
+			.split('\n')
+			.filter(Boolean)
+			.map((line) => line.split(/\s+\*?/));
+		for (const [hash, file] of sums) {
+			const bytes = readFileSync(join(copy, file));
+			assert.equal(createHash('sha256').update(bytes).digest('hex'), hash);
+		}
 	}
 });

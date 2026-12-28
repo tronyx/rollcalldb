@@ -1,0 +1,773 @@
+{
+  "brand": "Siraya Tech",
+  "url": "https://siraya.tech",
+  "products": [
+    {
+      "id": "7173288296557",
+      "handle": "flex-tpu-85a-filament",
+      "title": "Flex TPU 85A Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/flex-tpu-85a-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "40944210444397",
+          "sku": "ST3001",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "40944210477165",
+          "sku": "ST3002",
+          "values": ["US", "1KG", "White"]
+        },
+        {
+          "id": "41478850904173",
+          "sku": "ST3008",
+          "values": ["US", "1KG", "Clear"]
+        },
+        {
+          "id": "43868358115437",
+          "sku": "ST3034",
+          "values": ["US", "1KG", "Green"]
+        },
+        {
+          "id": "41511490748525",
+          "sku": "ST3001EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "41511490781293",
+          "sku": "ST3002EU",
+          "values": ["EU", "1KG", "White"]
+        },
+        {
+          "id": "42092446974061",
+          "sku": "ST3001AU",
+          "values": ["AU", "1KG", "Black"]
+        },
+        {
+          "id": "42092447006829",
+          "sku": "ST3002AU",
+          "values": ["AU", "1KG", "White"]
+        },
+        {
+          "id": "42092447039597",
+          "sku": "ST3008AU",
+          "values": ["AU", "1KG", "Clear"]
+        }
+      ]
+    },
+    {
+      "id": "7222368108653",
+      "handle": "fibreheart-abs-gf-filament",
+      "title": "Siraya Tech Fibreheart ABS-GF Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/fibreheart-abs-gf-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41117034184813",
+          "sku": "ST3005",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "41117034217581",
+          "sku": "ST3006",
+          "values": ["US", "1KG", "Grey"]
+        },
+        {
+          "id": "41739127160941",
+          "sku": "ST3009",
+          "values": ["US", "1KG", "White"]
+        },
+        {
+          "id": "42705069375597",
+          "sku": "ST3005EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "42092497502317",
+          "sku": "ST3009AU",
+          "values": ["AU", "1KG", "White"]
+        },
+        {
+          "id": "45148683337837",
+          "sku": "ST3005AU",
+          "values": ["AU", "1KG", "Black"]
+        },
+        {
+          "id": "67744348897389",
+          "sku": "ST3006EU",
+          "values": ["EU", "1KG", "Grey"]
+        }
+      ]
+    },
+    {
+      "id": "7384337023085",
+      "handle": "siraya-tech-flex-tpu-95a-filament",
+      "title": "Flex TPU 95A Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-flex-tpu-95a-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41478760628333",
+          "sku": "ST3007",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "41757813637229",
+          "sku": "ST3007EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "42092494848109",
+          "sku": "ST3007AU",
+          "values": ["AU", "1KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7384380899437",
+      "handle": "siraya-tech-fibreheart-pet-cf-filament",
+      "title": "Siraya Tech Fibreheart PET-CF Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-fibreheart-pet-cf-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41478880755821",
+          "sku": "ST3003",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "42331903787117",
+          "sku": "ST3003EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "42092497207405",
+          "sku": "ST3003AU",
+          "values": ["AU", "1KG", "Black"]
+        },
+        {
+          "id": "42648920686701",
+          "sku": "ST3203",
+          "values": ["US", "2.5KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7422352130157",
+      "handle": "siraya-tech-fibreheart-paht-cf-colors-1-75mm-ppacf-filament-fdmprinting",
+      "title": "Fibreheart™ PPA-CF Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-fibreheart-paht-cf-colors-1-75mm-ppacf-filament-fdmprinting",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41560127602797",
+          "sku": "ST3017",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "43842933293165",
+          "sku": "ST3217",
+          "values": ["US", "2.5KG", "Black"]
+        },
+        {
+          "id": "42331902509165",
+          "sku": "ST3017EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "45148710699117",
+          "sku": "ST3017AU",
+          "values": ["AU", "1KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7435313741933",
+      "handle": "siraya-tech-fibreheart-asa-gf-filament",
+      "title": "Siraya Tech Fibreheart ASA-GF Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-fibreheart-asa-gf-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41591697539181",
+          "sku": "ST3010",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "41842187927661",
+          "sku": "ST3011",
+          "values": ["US", "1KG", "White"]
+        },
+        {
+          "id": "42705082450029",
+          "sku": "ST3010EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "42705082482797",
+          "sku": "ST3011EU",
+          "values": ["EU", "1KG", "White"]
+        },
+        {
+          "id": "45148699721837",
+          "sku": "ST3010AU",
+          "values": ["AU", "1KG", "Black"]
+        },
+        {
+          "id": "45148699754605",
+          "sku": "ST3011AU",
+          "values": ["AU", "1KG", "White"]
+        }
+      ]
+    },
+    {
+      "id": "7560747286637",
+      "handle": "siraya-tech-fibreheart-ppa-3d-printing-filament",
+      "title": "Siraya Tech Fibreheart PPA Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-fibreheart-ppa-3d-printing-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41892618764397",
+          "sku": "ST3012",
+          "values": ["US", "1kg", "Black"]
+        },
+        {
+          "id": "42705109090413",
+          "sku": "ST3012EU",
+          "values": ["EU", "1kg", "Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "7562418749549",
+      "handle": "siraya-tech-fibreheart-abs-cf-3d-printing-filament",
+      "title": "Siraya Tech Fibreheart ABS-CF 3D Printing Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-fibreheart-abs-cf-3d-printing-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41896894169197",
+          "sku": "ST3013",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "42705121542253",
+          "sku": "ST3013EU",
+          "values": ["EU", "1KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7564237930605",
+      "handle": "siraya-tech-fibreheart-ppa-nylon-based-paht-cf-core-3d-printing-filament",
+      "title": "Siraya Tech Fibreheart PPA-CF Core Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-fibreheart-ppa-nylon-based-paht-cf-core-3d-printing-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41904008953965",
+          "sku": "ST3014",
+          "values": ["US", "1 KG", "Black"]
+        },
+        {
+          "id": "42331905065069",
+          "sku": "ST3014EU",
+          "values": ["EU", "1 KG", "Black"]
+        },
+        {
+          "id": "44038460702829",
+          "sku": "ST3014AU",
+          "values": ["AU", "1 KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7565259767917",
+      "handle": "siraya-tech-fibreheart-abs-cf-core-3d-filament-fdm-printing",
+      "title": "Siraya Tech Fibreheart ABS-CF Core Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-fibreheart-abs-cf-core-3d-filament-fdm-printing",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41903995355245",
+          "sku": "ST3015",
+          "values": ["US", "1 KG", "Black"]
+        },
+        {
+          "id": "42705144512621",
+          "sku": "ST3015EU",
+          "values": ["EU", "1 KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7586764652653",
+      "handle": "siraya-tech-fibreheart-pet-gf-3dprintingfilament",
+      "title": "Siraya Tech Fibreheart PET-GF Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-fibreheart-pet-gf-3dprintingfilament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "41975417438317",
+          "sku": "ST3016",
+          "values": ["US", "1KG", "Flat Dark Earth"]
+        },
+        {
+          "id": "43289555173485",
+          "sku": "ST3022",
+          "values": ["US", "1KG", "Olive Green"]
+        },
+        {
+          "id": "43289575620717",
+          "sku": "ST3027",
+          "values": ["US", "1KG", "White"]
+        },
+        {
+          "id": "43821291372653",
+          "sku": "ST3033",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "42705164009581",
+          "sku": "ST3016EU",
+          "values": ["EU", "1KG", "Flat Dark Earth"]
+        },
+        {
+          "id": "43289555206253",
+          "sku": "ST3022EU",
+          "values": ["EU", "1KG", "Olive Green"]
+        },
+        {
+          "id": "45456839737453",
+          "sku": "ST3033AU",
+          "values": ["AU", "1KG", "Black"]
+        },
+        {
+          "id": "68453324587117",
+          "sku": "ST3033EU",
+          "values": ["EU", "1KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7648536068205",
+      "handle": "flex-tpu-64d-filament",
+      "title": "Flex TPU 64D Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/flex-tpu-64d-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "42380208210029",
+          "sku": "ST3019",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "43470532509805",
+          "sku": "ST3023",
+          "values": ["US", "1KG", "White"]
+        },
+        {
+          "id": "42705184850029",
+          "sku": "ST3019EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "45456704307309",
+          "sku": "ST3019AU",
+          "values": ["AU", "1KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7650036973677",
+      "handle": "flex-tpu-air-65a-82a-foaming-flexible-filament",
+      "title": "Flex TPU Air 85A Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/flex-tpu-air-65a-82a-foaming-flexible-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "42384627630189",
+          "sku": "ST3020",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "42692714627181",
+          "sku": "ST3021",
+          "values": ["US", "1KG", "White"]
+        },
+        {
+          "id": "43656274444397",
+          "sku": "ST3028",
+          "values": ["US", "1KG", "Green"]
+        },
+        {
+          "id": "45609876160621",
+          "sku": "ST3039",
+          "values": ["US", "1KG", "Icy Blue"]
+        },
+        {
+          "id": "45609876193389",
+          "sku": "ST3040",
+          "values": ["US", "1KG", "Blush"]
+        },
+        {
+          "id": "45808939368557",
+          "sku": "ST3041",
+          "values": ["US", "1KG", "Papaya"]
+        },
+        {
+          "id": "45827334111341",
+          "sku": "ST3042",
+          "values": ["US", "1KG", "Lilac"]
+        },
+        {
+          "id": "42705194319981",
+          "sku": "ST3020EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "42705194352749",
+          "sku": "ST3021EU",
+          "values": ["EU", "1KG", "White"]
+        },
+        {
+          "id": "43656274477165",
+          "sku": "ST3028EU",
+          "values": ["EU", "1KG", "Green"]
+        },
+        {
+          "id": "45456714596461",
+          "sku": "ST3020AU",
+          "values": ["AU", "1KG", "Black"]
+        },
+        {
+          "id": "45456714629229",
+          "sku": "ST3021AU",
+          "values": ["AU", "1KG", "White"]
+        },
+        {
+          "id": "45456726360173",
+          "sku": "ST3028AU",
+          "values": ["AU", "1KG", "Green"]
+        }
+      ]
+    },
+    {
+      "id": "7677701881965",
+      "handle": "fibreheart-rebound-peba-95a-black-elastic-filament",
+      "title": "Rebound PEBA 95A - Elastic filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/fibreheart-rebound-peba-95a-black-elastic-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "42641147494509",
+          "sku": "ST3025",
+          "values": ["US", "0.8 KG", "Black"]
+        },
+        {
+          "id": "43253481275501",
+          "sku": "ST3025EU",
+          "values": ["EU", "0.8 KG", "Black"]
+        },
+        {
+          "id": "45456754212973",
+          "sku": "ST3025AU",
+          "values": ["AU", "0.8 KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7724034326637",
+      "handle": "siraya-tech-rebound-peba-air-70a-95a-foamed-elastic-filament",
+      "title": "Rebound PEBA Air 95A - Foamed Elastic Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/siraya-tech-rebound-peba-air-70a-95a-foamed-elastic-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "43136333774957",
+          "sku": "ST3029",
+          "values": ["US", "800g", "Black"]
+        },
+        {
+          "id": "43767392075885",
+          "sku": "ST3029EU",
+          "values": ["EU", "800g", "Black"]
+        },
+        {
+          "id": "45456816439405",
+          "sku": "ST3029AU",
+          "values": ["AU", "800g", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7802099105901",
+      "handle": "fibreheart-abs-high-temp-high-flow-filament",
+      "title": "Fibreheart ABS HT HF - High Temp, High Flow Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/fibreheart-abs-high-temp-high-flow-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "43262722900077",
+          "sku": "ST3024",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "43817699475565",
+          "sku": "ST3035",
+          "values": ["US", "1KG", "White"]
+        },
+        {
+          "id": "68455495532653",
+          "sku": "ST3024EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "45456748183661",
+          "sku": "ST3024AU",
+          "values": ["AU", "1KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7818225287277",
+      "handle": "fibreheart-ppa-gf-filament",
+      "title": "Fibreheart PPA-GF Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/fibreheart-ppa-gf-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "43330874081389",
+          "sku": "ST3026",
+          "values": ["US", "1KG", "Black"]
+        },
+        {
+          "id": "45151559647341",
+          "sku": "ST3036",
+          "values": ["US", "1KG", "White"]
+        },
+        {
+          "id": "44428957745261",
+          "sku": "ST3026EU",
+          "values": ["EU", "1KG", "Black"]
+        },
+        {
+          "id": "45456761290861",
+          "sku": "ST3026AU",
+          "values": ["AU", "1KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7892338442349",
+      "handle": "fibreheart-rebound-peba-85a-black-elastic-flexible-filament",
+      "title": "Rebound PEBA 85A - Elastic Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/fibreheart-rebound-peba-85a-black-elastic-flexible-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "43679742230637",
+          "sku": "ST3030",
+          "values": ["US", "800g", "Black"]
+        },
+        {
+          "id": "45123594584173",
+          "sku": "ST3030EU",
+          "values": ["EU", "800g", "Black"]
+        },
+        {
+          "id": "45456831905901",
+          "sku": "ST3030AU",
+          "values": ["AU", "800g", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "7916829212781",
+      "handle": "fibreheart-petg-cf-pro-hf-high-speed-carbon-fiber-petg",
+      "title": "Fibreheart™ PETG-CF Pro Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/fibreheart-petg-cf-pro-hf-high-speed-carbon-fiber-petg",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "43764047085677",
+          "sku": "ST3031",
+          "values": ["US", "1KG", "High Flow Black"]
+        },
+        {
+          "id": "68455527710829",
+          "sku": "ST3031EU",
+          "values": ["EU", "1KG", "High Flow Black"]
+        },
+        {
+          "id": "45456838099053",
+          "sku": "ST3031AU",
+          "values": ["AU", "1KG", "High Flow Black"]
+        }
+      ]
+    },
+    {
+      "id": "7935895830637",
+      "handle": "roamr-tpu-air-hr-85a-filament",
+      "title": "Roamr TPU Air HR 85A Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/roamr-tpu-air-hr-85a-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "43863119790189",
+          "sku": "ST5003",
+          "values": ["US", "0.8KG", "Noir"]
+        },
+        {
+          "id": "67815561592941",
+          "sku": "ST5003EU",
+          "values": ["EU", "0.8KG", "Noir"]
+        }
+      ]
+    },
+    {
+      "id": "7938530738285",
+      "handle": "fibreheart-tpu-gf-15-glass-fiber-filament",
+      "title": "Fibreheart™ TPU-GF Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/fibreheart-tpu-gf-15-glass-fiber-filament",
+      "options": ["Ship to", "Color", "Size"],
+      "variants": [
+        {
+          "id": "43835765129325",
+          "sku": "ST3032",
+          "values": ["US", "Black", "1KG"]
+        },
+        {
+          "id": "45186165637229",
+          "sku": "ST3032EU",
+          "values": ["EU", "Black", "1KG"]
+        }
+      ]
+    },
+    {
+      "id": "7951421997165",
+      "handle": "roamr-tpu-air-hr-80a-filament",
+      "title": "Roamr TPU Air HR 80A Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/roamr-tpu-air-hr-80a-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "43877191090285",
+          "sku": "ST5001",
+          "values": ["US", "0.8KG", "Noir"]
+        },
+        {
+          "id": "43877193482349",
+          "sku": "ST5002",
+          "values": ["US", "0.8KG", "Beige"]
+        },
+        {
+          "id": "45430098755693",
+          "sku": "ST5004",
+          "values": ["US", "0.8KG", "Lilac"]
+        },
+        {
+          "id": "67815548944493",
+          "sku": "ST5001EU",
+          "values": ["EU", "0.8KG", "Noir"]
+        },
+        {
+          "id": "67815548977261",
+          "sku": "ST5002EU",
+          "values": ["EU", "0.8KG", "Beige"]
+        },
+        {
+          "id": "67815549010029",
+          "sku": "ST5004EU",
+          "values": ["EU", "0.8KG", "Lilac"]
+        }
+      ]
+    },
+    {
+      "id": "15360883621997",
+      "handle": "flex-tpu-air-95a-filament",
+      "title": "Flex TPU Air 95A Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/flex-tpu-air-95a-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "67599833923693",
+          "sku": "ST3038",
+          "values": ["US", "1KG", "Black"]
+        }
+      ]
+    },
+    {
+      "id": "15376085450861",
+      "handle": "flex-tpu-95a-matte-filament",
+      "title": "Flex TPU 95A HF Matte Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/flex-tpu-95a-matte-filament",
+      "options": ["Ship to", "Size", "Color"],
+      "variants": [
+        {
+          "id": "67693049675885",
+          "sku": "ST3037",
+          "values": ["US", "1KG", "Matte Black"]
+        }
+      ],
+      "description_diameters": [1.75]
+    },
+    {
+      "id": "15421670719597",
+      "handle": "ppa-support-filament",
+      "title": "Fibreheart Support PPA Ivory Filament",
+      "type": "Filament",
+      "url": "https://siraya.tech/products/ppa-support-filament",
+      "options": ["Ship to", "Size"],
+      "variants": [
+        {
+          "id": "67932598206573",
+          "sku": "ST3043",
+          "values": ["US", "1KG"]
+        }
+      ]
+    },
+    {
+      "id": "15421676388461",
+      "handle": "siraya-tech-pet-support-filament",
+      "title": "Fibreheart Support PET Ivory Filament",
+      "type": "",
+      "url": "https://siraya.tech/products/siraya-tech-pet-support-filament",
+      "options": ["Ship to", "Size"],
+      "variants": [
+        {
+          "id": "67932614328429",
+          "sku": "ST3044",
+          "values": ["US", "1KG"]
+        }
+      ]
+    }
+  ]
+}
