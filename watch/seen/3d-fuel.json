@@ -3589,21 +3589,6 @@
       ]
     },
     {
-      "id": "10456775524668",
-      "handle": "tough-pro-pla-athens-blue-1-75mm",
-      "title": "Tough Pro PLA+, Athens Blue, 1.75mm",
-      "type": "Filament",
-      "url": "https://www.3dfuel.com/products/tough-pro-pla-athens-blue-1-75mm",
-      "options": ["Filament Material", "Filament Spool Size", "Filament Color"],
-      "variants": [
-        {
-          "id": "53996955042108",
-          "sku": "A3578",
-          "values": ["Tough Pro PLA+", "1kg 1.75mm Spool", "Athens Blue"]
-        }
-      ]
-    },
-    {
       "id": "10467949117756",
       "handle": "pro-pctg-fde-v2-1-75mm",
       "title": "Pro PCTG, FDE V2, 1.75mm",
