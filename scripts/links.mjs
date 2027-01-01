@@ -5,10 +5,13 @@
 // links set or blocked by hand.
 //
 //   node scripts/links.mjs [--out <file>] [--previous <file|url>]
-//     [--from <dir>] [--ofd <file|url>] [--spoolmandb <file|url>]
+//     [--reuse-days <days>] [--from <dir>] [--ofd <file|url>]
+//     [--spoolmandb <file|url>]
 //
 // --previous is the links.json published before: a shop that can't be read
-// keeps its links from there for a while (see KEEP_DAYS). --from reads
+// keeps its links from there for a while (see KEEP_DAYS). With --reuse-days,
+// previous links made less than that many days ago are used as they are, with
+// data/links.json applied again, and no shop is read. --from reads
 // <dir>/<brand slug>.json, a saved product list, instead of each shop.
 //
 // Exits 1, and writes nothing, when the catalogs or the previous links can't
@@ -18,7 +21,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { checkFile, jsonFilesUnder } from './lib/files.mjs';
-import { applyByHand, joinLinks, linksOf } from './lib/links.mjs';
+import { applyByHand, isRecent, joinLinks, linksOf } from './lib/links.mjs';
 import { slugify } from './lib/rules.mjs';
 import { fetchShop, savedProducts } from './lib/shops.mjs';
 import { loadUpstream } from './lib/upstream.mjs';
@@ -30,7 +33,7 @@ function parseArgs(argv) {
 	const opts = { out: 'dist/links.json' };
 	for (let i = 0; i < argv.length; i += 2) {
 		const name = argv[i].replace(/^--/, '');
-		const known = ['out', 'previous', 'from', 'ofd', 'spoolmandb'].includes(name);
+		const known = ['out', 'previous', 'reuse-days', 'from', 'ofd', 'spoolmandb'].includes(name);
 		if (!argv[i].startsWith('--') || !known || argv[i + 1] === undefined) {
 			console.error(`Unknown or incomplete argument: ${argv[i]}`);
 			process.exit(2);
@@ -40,14 +43,24 @@ function parseArgs(argv) {
 	return opts;
 }
 
-/** The links published before; none when there is no such file yet. */
-async function previousLinks(where) {
-	if (!where) return {};
-	if (!/^https?:/.test(where)) return readJson(where).links;
+/** The file published before; one with no links when there is none yet. */
+async function previousFile(where) {
+	const none = { generated_at: null, links: {} };
+	if (!where) return none;
+	if (!/^https?:/.test(where)) return readJson(where);
 	const res = await fetch(where, { signal: AbortSignal.timeout(30_000) });
-	if (res.status === 404) return {};
+	if (res.status === 404) return none;
 	if (!res.ok) throw new Error(`${where}: HTTP ${res.status}`);
-	return (await res.json()).links;
+	return res.json();
+}
+
+function write(out, generatedAt, links) {
+	mkdirSync(dirname(resolve(out)), { recursive: true });
+	writeFileSync(out, `${JSON.stringify({ generated_at: generatedAt, links })}\n`);
+	const all = Object.values(links);
+	console.log(
+		`Wrote ${out}: ${all.length} links, ${all.filter((l) => l.color_url).length} to the color.`
+	);
 }
 
 /** What one shop gives, or why it gives nothing. */
@@ -70,7 +83,15 @@ async function main(argv) {
 		throw new Error(problems.map((p) => `data/links.json: ${p.field} ${p.message}`).join('\n'));
 	}
 	const byHand = existsSync(handFile) ? readJson(handFile) : {};
-	const previous = await previousLinks(opts.previous);
+	const now = new Date();
+	const today = now.toISOString().slice(0, 10);
+	const previous = await previousFile(opts.previous);
+	if (opts['reuse-days'] && isRecent(previous.generated_at, Number(opts['reuse-days']), now)) {
+		console.log(`Using the links made on ${previous.generated_at}.`);
+		// Their own date stays: it says when the shops were read.
+		write(opts.out, previous.generated_at, applyByHand(previous.links, byHand, today));
+		return;
+	}
 	const records = await loadUpstream(opts);
 	for (const file of jsonFilesUnder(join(ROOT, 'data/additions'))) {
 		const path = relative(ROOT, file).replace(/\\/g, '/');
@@ -83,9 +104,7 @@ async function main(argv) {
 	const read = await Promise.all(shops.map((s) => readShop(s, opts.from, records)));
 	if (read.every((r) => r.failed)) throw new Error('No shop could be read.');
 
-	const now = new Date();
-	const today = now.toISOString().slice(0, 10);
-	const joined = joinLinks(read, previous, ids, today);
+	const joined = joinLinks(read, previous.links, ids, today);
 	const links = applyByHand(joined.links, byHand, today);
 
 	for (const { shop, links: found } of read) {
@@ -101,12 +120,7 @@ async function main(argv) {
 		if (!ids.has(id)) console.log(`data/links.json: ${id} is in no catalog any more`);
 	}
 
-	mkdirSync(dirname(resolve(opts.out)), { recursive: true });
-	writeFileSync(opts.out, `${JSON.stringify({ generated_at: now.toISOString(), links })}\n`);
-	const all = Object.values(links);
-	console.log(
-		`Wrote ${opts.out}: ${all.length} links, ${all.filter((l) => l.color_url).length} to the color.`
-	);
+	write(opts.out, now.toISOString(), links);
 }
 
 try {

@@ -2,7 +2,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { kindOf, readAndCheck } from '../scripts/lib/files.mjs';
-import { applyByHand, checkByHand, joinLinks, linksOf, wordsOf } from '../scripts/lib/links.mjs';
+import {
+	applyByHand,
+	checkByHand,
+	isRecent,
+	joinLinks,
+	linksOf,
+	wordsOf
+} from '../scripts/lib/links.mjs';
 
 const SHOP = { brand: 'Acme', url: 'https://acme.test' };
 const OFD_ID = 'c473a05c-0ab3-57a9-9d62-e091d85f2dea';
@@ -203,6 +210,14 @@ test('a shop that suddenly gives under half its links counts as failed', () => {
 	assert.match(few.notes[0], /only 4 links, down from 10/);
 	const half = joinLinks([{ shop: SHOP, links: some(5) }], previous, ids, '2027-01-11');
 	assert.equal(Object.keys(half.links).length, 5);
+});
+
+test('links are reused only while they are recent; no date is not', () => {
+	const now = new Date('2027-01-11T10:00:00Z');
+	assert.equal(isRecent('2027-01-06T10:00:00Z', 6, now), true);
+	assert.equal(isRecent('2027-01-05T10:00:00Z', 6, now), false);
+	assert.equal(isRecent(null, 6, now), false);
+	assert.equal(isRecent(undefined, 6, now), false);
 });
 
 test('links set or blocked by hand win', () => {

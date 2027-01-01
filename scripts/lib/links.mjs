@@ -207,6 +207,10 @@ export function linksOf(shop, products, records) {
 	return links;
 }
 
+/** Whether links made at this time are less than that many days old. */
+export const isRecent = (generatedAt, days, now) =>
+	now - Date.parse(generatedAt ?? '') < days * 86_400_000;
+
 const daysBetween = (from, to) => (Date.parse(to) - Date.parse(from)) / 86_400_000;
 const isFrom = (shop, url) => {
 	try {

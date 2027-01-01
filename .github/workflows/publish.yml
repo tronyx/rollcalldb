@@ -5,11 +5,23 @@ name: Publish
 # for its version. A push to main publishes; Run workflow does the same, and
 # only on main, so no other branch can publish.
 #
+# links.json, the makers' product pages, is published next to it. The Product
+# links workflow starts this one every Monday with links_only on: the shops
+# are read again, filaments.json stays the newest release's, and no release is
+# made. A push reuses links under 6 days old instead of reading the shops.
+# Links that can't be made never hold back filaments.json: the published ones
+# are published again.
+#
 # Pages has to be turned on once: Settings > Pages > Source: GitHub Actions.
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      links_only:
+        description: Only read the shops again for links.json, with no new filaments.json or release
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -39,6 +51,27 @@ jobs:
       - run: npm ci
       # Checks every file first, and writes nothing if one has a problem.
       - run: npm run build
+      # Built again, it would have today's version and no release to match.
+      - name: Keep the released filaments.json
+        if: inputs.links_only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release download --pattern filaments.json --dir dist --clobber
+      - name: Make links.json
+        env:
+          LINKS_ONLY: ${{ inputs.links_only }}
+          LINKS_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/links.json
+        run: |
+          args=(--previous "$LINKS_URL")
+          if [ "$LINKS_ONLY" != true ]; then args+=(--reuse-days 6); fi
+          if ! node scripts/links.mjs "${args[@]}"; then
+            echo "::warning::links.json could not be made. The published one is used again."
+            if ! curl -fsSL --retry 3 --max-time 60 -o dist/links.json "$LINKS_URL"; then
+              rm -f dist/links.json
+              echo "::warning::There is no published links.json to use, so none is published."
+            fi
+          fi
       - id: version
         name: Read the version
         run: |
@@ -74,6 +107,7 @@ jobs:
   release:
     name: Publish the release
     needs: [build, deploy]
+    if: ${{ !inputs.links_only }}
     runs-on: ubuntu-latest
     permissions:
       contents: write

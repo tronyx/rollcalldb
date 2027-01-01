@@ -1,0 +1,26 @@
+name: Product links
+
+# Mondays, has Publish read the makers' shops again and publish a new
+# links.json. Publish does the work because only main may publish to Pages,
+# and GitHub only runs a schedule on the default branch, develop, from its
+# copy of this file (and pauses it after 60 days without repository activity).
+#
+# To refresh by hand, run Publish on main with links_only on, or run this.
+on:
+  schedule:
+    - cron: '0 11 * * 1'
+  workflow_dispatch:
+
+permissions:
+  actions: write # start Publish
+
+jobs:
+  refresh:
+    name: Start Publish for the links
+    if: github.repository == 'tronyx/rollcalldb'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: gh workflow run publish.yml --ref main -f links_only=true
