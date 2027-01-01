@@ -4,6 +4,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { checkAddition, checkCorrection } from './rules.mjs';
 import { checkBrands } from './corrections.mjs';
+import { checkByHand } from './links.mjs';
 
 /** @typedef {import('./corrections.mjs').Problem} Problem */
 
@@ -17,19 +18,20 @@ export function jsonFilesUnder(dir) {
 	return found;
 }
 
-/** @returns {'addition' | 'correction' | 'brands' | null} by where the file is under data/ */
+/** @returns {'addition' | 'correction' | 'brands' | 'links' | null} by where the file is under data/ */
 export function kindOf(file) {
 	const p = file.replace(/\\/g, '/');
 	if (/(^|\/)data\/additions\//.test(p)) return 'addition';
 	if (/(^|\/)data\/corrections\//.test(p)) return 'correction';
 	if (/(^|\/)data\/brands\.json$/.test(p)) return 'brands';
+	if (/(^|\/)data\/links\.json$/.test(p)) return 'links';
 	return null;
 }
 
 /**
  * Reads a file and runs the offline checks for its kind.
  * @param {string} file
- * @param {'addition' | 'correction' | 'brands' | null} [kind] given when the caller knows it
+ * @param {'addition' | 'correction' | 'brands' | 'links' | null} [kind] given when the caller knows it
  * @returns {{ problems: Problem[], json?: any }} json is set when the file parsed
  */
 export function readAndCheck(file, kind = kindOf(file)) {
@@ -53,6 +55,7 @@ export function readAndCheck(file, kind = kindOf(file)) {
 		};
 	}
 	if (kind === 'brands') return { problems: checkBrands(obj, file), json: obj };
+	if (kind === 'links') return { problems: checkByHand(obj, file), json: obj };
 	const problems = kind === 'addition' ? checkAddition(obj, file) : checkCorrection(obj, file);
 	return { problems, json: obj };
 }
