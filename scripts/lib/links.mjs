@@ -196,7 +196,8 @@ export function linksOf(shop, products, records) {
 				// SpoolmanDB names no product line, only words in front of the color.
 				(r.source === 'spoolmandb' || p.key === productKey) &&
 				[...p.words].every((w) => all.has(w)) &&
-				[...all].every((w) => p.words.has(w) || !LINE_WORDS.test(w))
+				// A PC+ABS is neither the PC nor the ABS.
+				[...all].every((w) => p.words.has(w) || !(LINE_WORDS.test(w) || isMaterial(w)))
 		);
 		if (fits.length === 0) continue;
 		const most = Math.max(...fits.map((p) => p.words.size));

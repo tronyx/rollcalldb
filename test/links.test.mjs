@@ -85,12 +85,18 @@ test('another product line or material is never linked', () => {
 			['2', 'White']
 		])
 	];
+	const abs = product('Acme ABS Filament', [
+		['3', 'Black'],
+		['4', 'White']
+	]);
+	shop.push(abs);
 	for (const r of [
 		record('PLA Silk', 'Black'),
 		record('PLA+', 'Black'),
 		record('PETG', 'Black', { material: 'PETG' }),
 		record('PLA', 'Silk Black', { source: 'spoolmandb' }),
 		record('PLA-GF12', 'Black', { source: 'spoolmandb', material: 'PLA-GF12' }),
+		record('PC+ABS', 'Black', { source: 'spoolmandb', material: 'PC-ABS' }),
 		record('PLA', 'Black', { brand: 'Other' })
 	]) {
 		assert.equal(linkOf(shop, r), undefined, `${r.brand} ${r.product} ${r.color}`);
