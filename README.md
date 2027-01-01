@@ -27,6 +27,8 @@ Every merge to `main` rebuilds the database into one file:
 
 The same file is attached to each [release](https://github.com/tronyx/rollcalldb/releases). The release's tag is the file's version, such as `2026.12.14.14`.
 
+A second file, [`links.json`](https://tronyx.github.io/rollcalldb/links.json), holds each filament's page in its maker's own shop, and the link to its color where the shop has one. It's refreshed every Monday.
+
 ## 🤝 Contributing
 
 The quickest way is the **Share this filament** or **Suggest a correction** button in Rollcall. You can also fill in an issue form here, or open a pull request. The [contributing guide](.github/CONTRIBUTING.md) explains each way.

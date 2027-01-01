@@ -61,6 +61,7 @@
     "url": "https://us.elegoo.com",
     "platform": "shopify",
     "enabled": false,
+    "links": true,
     "diameter": 1.75,
     "note": "The 1 kg listings give no weight; only the 5 and 10 kg bulk listings do."
   },
@@ -69,6 +70,7 @@
     "url": "https://eryone3d.com",
     "platform": "shopify",
     "enabled": false,
+    "links": true,
     "note": "Colors carry product and weight text (\"High speed-solid black-1KG\"), and many titles leave no product name."
   },
   {
@@ -91,6 +93,7 @@
     "url": "https://www.flashforge.com",
     "platform": "shopify",
     "enabled": false,
+    "links": true,
     "diameter": 1.75,
     "note": "Most listings give no weight."
   },
@@ -99,6 +102,7 @@
     "url": "https://www.geeetech.com",
     "platform": "shopify",
     "enabled": false,
+    "links": true,
     "note": "Titles carry sales text (\"HS-PLA High Speed Neat Winding Fast Printing\"), so the product names come out wrong."
   },
   {
@@ -122,6 +126,7 @@
     "url": "https://kingroon.com",
     "platform": "shopify",
     "enabled": false,
+    "links": true,
     "note": "Mostly bulk and mixed-color listings, with colors such as \"5KG White PLA + 5KG Black PLA\"."
   },
   {
@@ -140,7 +145,8 @@
     "brand": "Polymaker",
     "url": "https://us.polymaker.com",
     "platform": "shopify",
-    "enabled": true
+    "enabled": true,
+    "brands": ["Fiberon", "Panchroma", "PolyLite", "PolyMax", "PolyMide", "PolySonic", "PolyTerra"]
   },
   {
     "brand": "Protopasta",
@@ -178,6 +184,7 @@
     "url": "https://store.sunlu.com",
     "platform": "shopify",
     "enabled": false,
+    "links": true,
     "diameter": 1.75,
     "note": "Titles mix several products (\"[Bigger Size, Longer Use, No Waste] 3KG & 5KG ...\"), and colors repeat the product (\"PLA+ 2.0 | 2.0\")."
   },
@@ -194,6 +201,7 @@
     "url": "https://ziro3d.com",
     "platform": "shopify",
     "enabled": false,
+    "links": true,
     "title": "^ZIRO\\s+(?<product>[^,]+?)\\s+Filament\\b[^,]*,\\s*(?<color>[^,]+)$",
     "colorOption": "(?!)",
     "note": "Most titles give no weight, so most filaments are skipped."

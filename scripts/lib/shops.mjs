@@ -11,7 +11,8 @@ const TIMEOUT_MS = 30_000;
 const MAX_PAGES = 40;
 
 /**
- * @typedef {{ id: string, sku: string, values: string[] }} ShopVariant
+ * @typedef {{ id: string, sku: string, values: string[], link?: string,
+ *   available?: boolean }} ShopVariant `link` is what opens the variant, after the product's address
  * @typedef {{ id: string, handle: string, title: string, type: string, url: string,
  *   body: string, options: string[], variants: ShopVariant[],
  *   description_diameters?: number[] }} ShopProduct
@@ -91,7 +92,9 @@ export function fromShopify(p, base) {
 		variants: (p.variants ?? []).map((v) => ({
 			id: str(v.id),
 			sku: str(v.sku).trim(),
-			values: options.map((_, i) => str(v[`option${i + 1}`]).trim())
+			values: options.map((_, i) => str(v[`option${i + 1}`]).trim()),
+			link: `?variant=${str(v.id)}`,
+			...(typeof v.available === 'boolean' ? { available: v.available } : {})
 		}))
 	};
 }
@@ -106,6 +109,18 @@ const decodeEntities = (s) =>
 		.replace(/&gt;/g, '>')
 		.replace(/&nbsp;/g, ' ')
 		.replace(/&amp;/g, '&');
+
+/** What selects a WooCommerce variation on its page: one parameter per attribute. */
+function variationLink(variation, attrs) {
+	const query = new URLSearchParams();
+	for (const x of variation.attributes ?? []) {
+		const name = decodeEntities(x.name).trim();
+		const attr = attrs.find((a) => decodeEntities(a.name).trim() === name);
+		const key = str(attr?.taxonomy) || name.toLowerCase().replace(/\s+/g, '-');
+		if (str(x.value)) query.set(`attribute_${key}`, str(x.value));
+	}
+	return query.size > 0 ? `?${query}` : '';
+}
 
 /**
  * The WooCommerce Store API's product as a ShopProduct. Its variations only
@@ -128,13 +143,15 @@ export function fromWooCommerce(p) {
 						const slug = str(hit?.value);
 						const term = (a.terms ?? []).find((t) => t.slug === slug);
 						return decodeEntities(term?.name ?? slug).trim();
-					})
+					}),
+					link: variationLink(v, attrs)
 				}))
 			: [
 					{
 						id: str(p.id),
 						sku: str(p.sku).trim(),
-						values: attrs.map((a) => decodeEntities(a.terms?.[0]?.name ?? '').trim())
+						values: attrs.map((a) => decodeEntities(a.terms?.[0]?.name ?? '').trim()),
+						link: ''
 					}
 				];
 	return {
@@ -147,6 +164,13 @@ export function fromWooCommerce(p) {
 		options,
 		variants
 	};
+}
+
+/** A shop's products from its saved answer: products.json, or the Store API's list. */
+export function savedProducts(shop, json) {
+	return shop.platform === 'shopify'
+		? (json.products ?? []).map((p) => fromShopify(p, shop.url.replace(/\/+$/, '')))
+		: json.map(fromWooCommerce);
 }
 
 async function getText(url, fetchImpl) {

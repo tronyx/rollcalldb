@@ -66,8 +66,8 @@ test('a Shopify product keeps names, options and variant values, not prices', ()
 	assert.equal(p.url, 'https://overture3d.com/products/overture-matte-pla');
 	assert.deepEqual(p.options, ['Color', 'Weight']);
 	assert.deepEqual(p.variants, [
-		{ id: '1', sku: 'M-BLK', values: ['Black', '1 kg'] },
-		{ id: '2', sku: 'M-WHT', values: ['White', '1 kg'] }
+		{ id: '1', sku: 'M-BLK', values: ['Black', '1 kg'], link: '?variant=1' },
+		{ id: '2', sku: 'M-WHT', values: ['White', '1 kg'], link: '?variant=2' }
 	]);
 	assert.equal(p.type, '3D Printer Filament');
 });
@@ -84,6 +84,7 @@ test('a WooCommerce product reads its variations through the attribute terms', (
 		attributes: [
 			{
 				name: 'Color',
+				taxonomy: 'pa_color',
 				has_variations: true,
 				terms: [
 					{ name: 'Pastel Mint', slug: 'pastel-mint' },
@@ -104,6 +105,7 @@ test('a WooCommerce product reads its variations through the attribute terms', (
 		['Pastel Pink', 'Pastel Mint']
 	);
 	assert.equal(p.url, 'https://azurefilm.com/product/petg-hs-pastel/');
+	assert.equal(p.variants[0].link, '?attribute_pa_color=pastel-pink');
 });
 
 test('a WooCommerce product without variations is one variant', () => {
@@ -114,7 +116,7 @@ test('a WooCommerce product without variations is one variant', () => {
 		attributes: [{ name: 'Weight', terms: [{ name: '1 kg', slug: '1-kg' }] }],
 		variations: []
 	});
-	assert.deepEqual(p.variants, [{ id: '8', sku: 'PLA-B', values: ['1 kg'] }]);
+	assert.deepEqual(p.variants, [{ id: '8', sku: 'PLA-B', values: ['1 kg'], link: '' }]);
 });
 
 test('fetchShop reads every page until an empty one, with a pause and the user agent', async () => {
@@ -189,6 +191,12 @@ test('watch/shops.json: every shop is complete and its patterns compile', () => 
 		for (const t of [s.title ?? []].flat()) {
 			assert.doesNotThrow(() => new RegExp(t, 'i'), `${s.brand} title`);
 		}
+		if (s.links !== undefined) assert.equal(typeof s.links, 'boolean', s.brand);
+		if (s.brands !== undefined)
+			assert.ok(
+				s.brands.every((b) => typeof b === 'string'),
+				s.brand
+			);
 		if (s.diameter !== undefined) assert.ok([1.75, 2.85, 3].includes(s.diameter), s.brand);
 	}
 });
