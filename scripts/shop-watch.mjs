@@ -22,7 +22,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import * as prettier from 'prettier';
 import { jsonFilesUnder } from './lib/files.mjs';
 import { slugify } from './lib/rules.mjs';
-import { fetchShop, fromShopify, fromWooCommerce } from './lib/shops.mjs';
+import { fetchShop, savedProducts } from './lib/shops.mjs';
 import { compare, pickDrafts, pullRequest, seenPath, whereListed } from './lib/shopWatch.mjs';
 import { loadUpstream } from './lib/upstream.mjs';
 
@@ -81,14 +81,6 @@ export function shopsFor(all, { only, backlog }) {
 	return all.filter((s) => s.enabled);
 }
 
-function savedProducts(dir, shop) {
-	const file = join(dir, `${slugify(shop.brand)}.json`);
-	const json = JSON.parse(readFileSync(file, 'utf8'));
-	return shop.platform === 'shopify'
-		? (json.products ?? []).map((p) => fromShopify(p, shop.url.replace(/\/+$/, '')))
-		: json.map(fromWooCommerce);
-}
-
 function readJson(file) {
 	return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
 }
@@ -135,7 +127,12 @@ async function main(argv) {
 		run.shops.push(entry);
 		let products;
 		try {
-			products = opts.from ? savedProducts(opts.from, shop) : await fetchShop(shop);
+			products = opts.from
+				? savedProducts(
+						shop,
+						JSON.parse(readFileSync(join(opts.from, `${slugify(shop.brand)}.json`), 'utf8'))
+					)
+				: await fetchShop(shop);
 		} catch (err) {
 			entry.failed = err.message;
 			console.error(`${shop.brand}: ${err.message}`);
