@@ -1,0 +1,22 @@
+{
+  "brand": "Marswork",
+  "material": "PLA",
+  "product": "PLA Basic",
+  "color": "Cyan",
+  "color_hex": "#00ADFF",
+  "density_g_cm3": 1.24,
+  "nozzle_temp_c": [190, 230],
+  "bed_temp_c": [45, 65],
+  "drying": {
+    "temp_c": 50,
+    "time_min": 480
+  },
+  "sizes": [
+    {
+      "weight_g": 250,
+      "diameter_mm": 1.75
+    }
+  ],
+  "source_url": "https://www.marswork3d.com/products/pla-basic?srsltid=AY6E962GgX5CL6Tqb5peoHgdQW381bkyeRvZTKFf2n43iKTbyVJHFrIN&variant=52194158870709",
+  "submitted_by": "TheOnlyPorto"
+}
